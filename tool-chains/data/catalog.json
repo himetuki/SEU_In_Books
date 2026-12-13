@@ -1,11 +1,12 @@
 {
   "root": "Course-Sharing",
   "totals": {
-    "dirs": 87,
-    "files": 5589,
-    "bytes": 8635907056
+    "dirs": 88,
+    "files": 5576,
+    "bytes": 8630195495
   },
   "categories": [
+    "学术英语阅读",
     "教务处",
     "数学",
     "机械",
@@ -18,6 +19,30 @@
     "马院"
   ],
   "courses": [
+    {
+      "college": "学术英语阅读",
+      "name": "presentation",
+      "files": 7,
+      "bytes": 38621810,
+      "human_bytes": "36.8 MB",
+      "exts": {
+        ".pdf": 5,
+        ".md": 1,
+        ".pptx": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "学术英语阅读",
+      "name": "课文",
+      "files": 6,
+      "bytes": 17570491,
+      "human_bytes": "16.8 MB",
+      "exts": {
+        ".pdf": 6
+      },
+      "subdirs": []
+    },
     {
       "college": "教务处",
       "name": "共享计划门户",
@@ -178,12 +203,12 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 58,
-      "bytes": 72317506,
+      "files": 57,
+      "bytes": 72317344,
       "human_bytes": "69.0 MB",
       "exts": {
         ".pdf": 43,
-        ".doc": 14,
+        ".doc": 13,
         ".md": 1
       },
       "subdirs": [
@@ -696,13 +721,13 @@
     {
       "college": "电子与信息",
       "name": "模拟电路实验",
-      "files": 138,
-      "bytes": 58861931,
+      "files": 137,
+      "bytes": 58861769,
       "human_bytes": "56.1 MB",
       "exts": {
         ".ms14": 64,
         ".ms14 (security copy)": 47,
-        ".docx": 17,
+        ".docx": 16,
         ".pdf": 7,
         ".md": 1,
         ".txt": 1,
@@ -1342,23 +1367,6 @@
       "subdirs": [
         "71115112_余泽晨",
         "zjd"
-      ]
-    },
-    {
-      "college": "通识",
-      "name": "学术英语阅读",
-      "files": 24,
-      "bytes": 61903538,
-      "human_bytes": "59.0 MB",
-      "exts": {
-        ".pdf": 13,
-        ".docx": 7,
-        ".md": 2,
-        ".pptx": 2
-      },
-      "subdirs": [
-        "presentation",
-        "课文"
       ]
     },
     {
