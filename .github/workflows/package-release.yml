@@ -59,10 +59,12 @@ jobs:
           set -euo pipefail
           tag="${{ steps.meta.outputs.tag }}"
           gh release create "$tag" \
+            --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --title "Repository snapshot ${tag}" \
             --notes "Automatic source archive packaged by GitHub Actions. Split into 1.8 GB parts; see the README asset for reassembly instructions."
           gh release upload "$tag" \
+            --repo "$GITHUB_REPOSITORY" \
             "repo-${tag}.tar.gz.part-"* \
             "repo-${tag}.SHA256SUMS" \
             "repo-${tag}.README.txt"
