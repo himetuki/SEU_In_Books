@@ -118,7 +118,7 @@ jobs:
             dist/*
 
   finalize:
-    needs: package
+    needs: [prepare, package]
     runs-on: ubuntu-latest
     steps:
       - name: Write Chinese category links
