@@ -6,12 +6,12 @@
   "source_archive": "Course-Sharing/教务处/来源说明",
   "toolchains": "tool-chains",
   "source_git": "tool-chains/source-git",
-  "last_update": "2024-02-21",
+  "last_update": "2025-06-30",
   "totals": {
     "categories": 11,
-    "courses": 87,
-    "files": 5594,
-    "bytes": 8636266624
+    "courses": 88,
+    "files": 6153,
+    "bytes": 10113723236
   },
   "categories": [
     {
@@ -23,14 +23,14 @@
     {
       "name": "数学",
       "courses": 11,
-      "files": 343,
+      "files": 342,
       "last_update": "2024-02-20"
     },
     {
       "name": "机械",
-      "courses": 10,
-      "files": 386,
-      "last_update": "2024-02-21"
+      "courses": 11,
+      "files": 947,
+      "last_update": "2025-06-30"
     },
     {
       "name": "物理",
@@ -41,7 +41,7 @@
     {
       "name": "电子与信息",
       "courses": 27,
-      "files": 648,
+      "files": 647,
       "last_update": "2023-03-20"
     },
     {
@@ -194,8 +194,8 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 58,
-      "bytes": 72317506,
+      "files": 57,
+      "bytes": 72317344,
       "last_update": "2024-02-20"
     },
     {
@@ -232,6 +232,13 @@
       "files": 63,
       "bytes": 106072202,
       "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "学习资料",
+      "files": 561,
+      "bytes": 1477456936,
+      "last_update": "2025-06-30"
     },
     {
       "college": "机械",
@@ -418,8 +425,8 @@
     {
       "college": "电子与信息",
       "name": "模拟电路实验",
-      "files": 138,
-      "bytes": 58861931,
+      "files": 137,
+      "bytes": 58861769,
       "last_update": "2023-03-20"
     },
     {

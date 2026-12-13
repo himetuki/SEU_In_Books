@@ -2,11 +2,10 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 88,
-    "files": 5576,
-    "bytes": 8630195495
+    "files": 6153,
+    "bytes": 10113723236
   },
   "categories": [
-    "学术英语阅读",
     "教务处",
     "数学",
     "机械",
@@ -19,30 +18,6 @@
     "马院"
   ],
   "courses": [
-    {
-      "college": "学术英语阅读",
-      "name": "presentation",
-      "files": 7,
-      "bytes": 38621810,
-      "human_bytes": "36.8 MB",
-      "exts": {
-        ".pdf": 5,
-        ".md": 1,
-        ".pptx": 1
-      },
-      "subdirs": []
-    },
-    {
-      "college": "学术英语阅读",
-      "name": "课文",
-      "files": 6,
-      "bytes": 17570491,
-      "human_bytes": "16.8 MB",
-      "exts": {
-        ".pdf": 6
-      },
-      "subdirs": []
-    },
     {
       "college": "教务处",
       "name": "共享计划门户",
@@ -300,6 +275,50 @@
     },
     {
       "college": "机械",
+      "name": "学习资料",
+      "files": 561,
+      "bytes": 1477456936,
+      "human_bytes": "1.4 GB",
+      "exts": {
+        ".pdf": 228,
+        ".sldprt": 67,
+        ".jpg": 65,
+        ".pptx": 34,
+        ".docx": 28,
+        ".png": 28,
+        ".doc": 26,
+        ".dwg": 11,
+        ".ppt": 10,
+        ".avi": 9,
+        ".swf": 9,
+        ".md": 8,
+        ".py": 5,
+        ".sldasm": 4,
+        ".txt": 4,
+        ".bak": 3,
+        ".c": 3,
+        ".h": 3,
+        ".hd": 3,
+        ".stl": 3,
+        ".001": 1,
+        ".002": 1,
+        ".2信号表述 时域频域pdf": 1,
+        ".cpp": 1,
+        ".csv": 1,
+        ".exe": 1,
+        ".ics": 1,
+        ".ini": 1,
+        ".json": 1,
+        ".pack": 1
+      },
+      "subdirs": [
+        "工作号资料",
+        "机械大三",
+        "机械大四"
+      ]
+    },
+    {
+      "college": "机械",
       "name": "工程创新体验",
       "files": 17,
       "bytes": 104590299,
@@ -399,15 +418,17 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 96,
-      "bytes": 477168428,
-      "human_bytes": "455.1 MB",
+      "files": 101,
+      "bytes": 477527996,
+      "human_bytes": "455.4 MB",
       "exts": {
         ".pdf": 56,
         ".dwg": 17,
         ".sldprt": 7,
         ".jpg": 6,
         ".ppt": 5,
+        ".bak": 3,
+        ".log": 2,
         ".doc": 1,
         ".docx": 1,
         ".sldasm": 1,
@@ -1367,6 +1388,23 @@
       "subdirs": [
         "71115112_余泽晨",
         "zjd"
+      ]
+    },
+    {
+      "college": "通识",
+      "name": "学术英语阅读",
+      "files": 24,
+      "bytes": 61903538,
+      "human_bytes": "59.0 MB",
+      "exts": {
+        ".pdf": 13,
+        ".docx": 7,
+        ".md": 2,
+        ".pptx": 2
+      },
+      "subdirs": [
+        "presentation",
+        "课文"
       ]
     },
     {
