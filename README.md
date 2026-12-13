@@ -165,6 +165,28 @@ python tool-chains/scripts/upload.py
 | [编译原理课程设计作业](https://github.com/Wolf-Tungsten/seu-compiler) | SEU 编译原理课程设计作业 | Wolf-Tungsten | 3 | 2022-07-07 | C++ · 无许可证 |
 <!-- END OPEN SOURCE INDEX -->
 
+## 其他未接入课程项目
+
+以下项目暂未复制内容到本仓库，仅在根自述保留出处链接。**README 中“欢迎分享/帮助”不等于许可证**；无许可证项目仍需作者明确授权后才能再分发。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
+
+| 项目 | 许可 | 未接入原因 |
+| --- | --- | --- |
+| [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | README 欢迎分享，但无许可证 |
+| [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | README 分享，但无许可证 |
+| [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | README 提供作业参考，但无许可证 |
+| [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 课程课件，无许可证 |
+| [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | README 表示为参考资料，但无许可证 |
+| [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 共享课程资料，但部分材料 README 明确限制传播 |
+| [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | README 分享实验报告，但无许可证 |
+| [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 个人课程内容，无许可证 |
+| [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 课程课件，无许可证 |
+| [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 个人归档，README 愿供参考，但无许可证 |
+| [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 图形学实验，无许可证 |
+| [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT | README 明确“法学院禁止传播” |
+| [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 图形学实验/教程，无许可证 |
+| [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 无 README、无许可证 |
+| [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 无 README、无许可证 |
+
 ## 工具、脚本与模板
 
 以下项目只做引用，不复制内容到本仓库：
@@ -205,7 +227,7 @@ python tool-chains/scripts/upload.py
 | 14 | [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | 未落地，仅引用 | 网安 |
 | 15 | [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 未落地，仅引用 | 自动化 |
 | 16 | [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | 未落地，仅引用 | 自动化 |
-| 17 | [southernEast/SEU_553](https://github.com/southernEast/SEU_553) | 无 | 未落地，仅引用 | 网安 |
+| 17 | [southernEast/SEU_553](https://github.com/southernEast/SEU_553) | 无 | 已落地 | 网安/SEU_553 |
 | 18 | [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 未落地，仅引用 | 计软智 |
 | 19 | [Andiii208/seu-handbook-skill](https://github.com/Andiii208/seu-handbook-skill) | MIT / NOASSERTION | 工具，仅引用 | 工具、脚本与模板 |
 | 20 | [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 未落地，仅引用 | 研究生院/软件学院 |

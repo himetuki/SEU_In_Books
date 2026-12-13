@@ -32,7 +32,7 @@
 | 14 | [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | 2024-03-17 | 仅外链 | 无许可证；个人作业/实验整理；不复制 |
 | 15 | [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 2025-10-17 | 仅外链 | 无许可证；README 有版权声明；不复制，`自动化` 引用 |
 | 16 | [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | 2026-07-10 | 仅外链 | 无许可证；README 声明仅供学习；不复制，`自动化` 引用 |
-| 17 | [southernEast/SEU_553](https://github.com/southernEast/SEU_553) | 无 | 2025-10-08 | 仅外链 | 无许可证；复试资料；不复制，`网安` 引用 |
+| 17 | [southernEast/SEU_553](https://github.com/southernEast/SEU_553) | 无 | 2025-10-08 | **已落地（分享意愿）** | README 欢迎学弟学妹参与、为后来人做贡献；无许可证，按来源不明仅存档，保留出处，不主张版权；`网安/SEU_553` |
 | 18 | [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 2025-07-03 | 仅外链 | 无许可证；个人 AI 课程内容；不复制，`计软智` 引用 |
 | 19 | [Andiii208/seu-handbook-skill](https://github.com/Andiii208/seu-handbook-skill) | MIT / NOASSERTION | 2026-10-09 | 工具类：仅引用 | 不落地；根自述“工具、脚本与模板”引用 |
 | 20 | [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 2020-12-08 | 仅外链 | 无许可证；课程课件；不复制，`研究生院` 引用 |
