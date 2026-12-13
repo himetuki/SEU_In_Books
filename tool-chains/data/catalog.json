@@ -1,9 +1,9 @@
 {
   "root": "Course-Sharing",
   "totals": {
-    "dirs": 69,
-    "files": 4537,
-    "bytes": 5092765737
+    "dirs": 87,
+    "files": 5096,
+    "bytes": 7886154928
   },
   "categories": [
     "教务处",
@@ -46,17 +46,18 @@
     {
       "college": "教务处",
       "name": "来源说明",
-      "files": 24,
-      "bytes": 2378562,
+      "files": 25,
+      "bytes": 2380938,
       "human_bytes": "2.3 MB",
       "exts": {
-        ".md": 14,
+        ".md": 15,
         ".png": 4,
         "(无扩展名)": 3,
         ".pdf": 2,
         ".json": 1
       },
       "subdirs": [
+        "Release-2024-02-20",
         "SEU_In_Books",
         "awesome-seu",
         "seucourseshare"
@@ -156,12 +157,32 @@
     },
     {
       "college": "数学",
-      "name": "概率论",
-      "files": 12,
-      "bytes": 51717012,
-      "human_bytes": "49.3 MB",
+      "name": "概率统计",
+      "files": 41,
+      "bytes": 64454492,
+      "human_bytes": "61.5 MB",
       "exts": {
-        ".pdf": 10,
+        ".pdf": 30,
+        ".xmind": 5,
+        ".doc": 3,
+        ".docx": 3
+      },
+      "subdirs": [
+        "习题解答",
+        "其他文献参考资料",
+        "笔记",
+        "试题",
+        "课件"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "概率论",
+      "files": 22,
+      "bytes": 62861167,
+      "human_bytes": "59.9 MB",
+      "exts": {
+        ".pdf": 20,
         ".md": 1,
         ".zip": 1
       },
@@ -184,17 +205,27 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 16,
-      "bytes": 37701739,
-      "human_bytes": "36.0 MB",
+      "files": 47,
+      "bytes": 69836295,
+      "human_bytes": "66.6 MB",
       "exts": {
-        ".pdf": 12,
+        ".pdf": 28,
+        ".xmind": 6,
         ".ipynb": 3,
+        ".jpg": 3,
+        ".doc": 2,
+        ".docx": 2,
+        ".zip": 2,
         ".md": 1
       },
       "subdirs": [
+        "2023-2024新",
         "exam",
-        "exp"
+        "exp",
+        "上机作业",
+        "笔记",
+        "试卷",
+        "课件"
       ]
     },
     {
@@ -224,14 +255,81 @@
     },
     {
       "college": "机械",
-      "name": "工程流体力学",
-      "files": 15,
-      "bytes": 22447633,
-      "human_bytes": "21.4 MB",
+      "name": "制造基础实践",
+      "files": 12,
+      "bytes": 105765822,
+      "human_bytes": "100.9 MB",
       "exts": {
-        ".pdf": 15
+        ".pdf": 8,
+        ".docx": 2,
+        ".ppt": 1,
+        ".zip": 1
       },
       "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "工程创新体验",
+      "files": 17,
+      "bytes": 104590299,
+      "human_bytes": "99.7 MB",
+      "exts": {
+        ".pdf": 6,
+        ".docx": 4,
+        ".pptx": 4,
+        ".png": 3
+      },
+      "subdirs": [
+        "上交材料",
+        "紫外杀菌装置智能控制技术研究与应用"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "工程制图",
+      "files": 11,
+      "bytes": 106825307,
+      "human_bytes": "101.9 MB",
+      "exts": {
+        ".pdf": 9,
+        ".xmind": 2
+      },
+      "subdirs": [
+        "笔记",
+        "课件"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "工程材料及成形",
+      "files": 8,
+      "bytes": 312193267,
+      "human_bytes": "297.7 MB",
+      "exts": {
+        ".pptx": 7,
+        ".xmind": 1
+      },
+      "subdirs": [
+        "课件"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "工程流体力学",
+      "files": 37,
+      "bytes": 92592474,
+      "human_bytes": "88.3 MB",
+      "exts": {
+        ".pdf": 30,
+        ".docx": 2,
+        ".png": 2,
+        ".avi": 1,
+        ".pptx": 1,
+        ".xmind": 1
+      },
+      "subdirs": [
+        "大作业"
+      ]
     },
     {
       "college": "机械",
@@ -250,25 +348,102 @@
       ]
     },
     {
-      "college": "物理",
-      "name": "大学物理",
-      "files": 64,
-      "bytes": 155543052,
-      "human_bytes": "148.3 MB",
+      "college": "机械",
+      "name": "机械设计",
+      "files": 13,
+      "bytes": 60759269,
+      "human_bytes": "57.9 MB",
+      "exts": {
+        ".pdf": 13
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机械设计原理与方法",
+      "files": 86,
+      "bytes": 334549647,
+      "human_bytes": "319.1 MB",
+      "exts": {
+        ".pdf": 43,
+        ".dwg": 14,
+        ".sldprt": 7,
+        ".jpg": 6,
+        ".ppt": 5,
+        ".bak": 3,
+        ".log": 2,
+        ".doc": 1,
+        ".docx": 1,
+        ".sldasm": 1,
+        ".url": 1,
+        ".xmind": 1,
+        ".zip": 1
+      },
+      "subdirs": [
+        "实验",
+        "练习",
+        "课件",
+        "资料"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "材料力学",
+      "files": 56,
+      "bytes": 218115951,
+      "human_bytes": "208.0 MB",
       "exts": {
         ".pdf": 47,
+        ".jpg": 8,
+        ".doc": 1
+      },
+      "subdirs": [
+        "实验",
+        "课件"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "理论力学",
+      "files": 39,
+      "bytes": 182020928,
+      "human_bytes": "173.6 MB",
+      "exts": {
+        ".pdf": 31,
+        ".xmind": 6,
+        ".doc": 1,
+        ".docx": 1
+      },
+      "subdirs": [
+        "笔记",
+        "试卷",
+        "课件"
+      ]
+    },
+    {
+      "college": "物理",
+      "name": "大学物理",
+      "files": 108,
+      "bytes": 625836182,
+      "human_bytes": "596.8 MB",
+      "exts": {
+        ".pdf": 51,
+        ".pptx": 31,
+        ".ppt": 10,
         ".jpg": 9,
-        ".ppt": 6,
+        ".xmind": 5,
         ".md": 1,
-        ".pptx": 1
+        ".pptm": 1
       },
       "subdirs": [
         "ppt",
         "大物1",
         "大物2",
+        "笔记",
         "第一学期",
         "第二学期",
-        "试卷"
+        "试卷",
+        "课件"
       ]
     },
     {
@@ -694,15 +869,66 @@
     },
     {
       "college": "电气",
-      "name": "电工电子学（下）",
-      "files": 2,
-      "bytes": 1571996,
-      "human_bytes": "1.5 MB",
+      "name": "电工学原理与应用",
+      "files": 30,
+      "bytes": 159878935,
+      "human_bytes": "152.5 MB",
       "exts": {
-        ".docx": 1,
-        ".pdf": 1
+        ".ppt": 9,
+        ".pdf": 8,
+        ".xmind": 7,
+        ".pptx": 6
+      },
+      "subdirs": [
+        "其他文献参考资料",
+        "电子书",
+        "笔记",
+        "试卷",
+        "课件"
+      ]
+    },
+    {
+      "college": "电气",
+      "name": "电工实验",
+      "files": 30,
+      "bytes": 115839919,
+      "human_bytes": "110.5 MB",
+      "exts": {
+        ".jpg": 27,
+        ".png": 2,
+        ".doc": 1
+      },
+      "subdirs": [
+        "实验报告"
+      ]
+    },
+    {
+      "college": "电气",
+      "name": "电工技术",
+      "files": 8,
+      "bytes": 23860375,
+      "human_bytes": "22.8 MB",
+      "exts": {
+        ".pptx": 8
       },
       "subdirs": []
+    },
+    {
+      "college": "电气",
+      "name": "电工电子学（下）",
+      "files": 13,
+      "bytes": 44194721,
+      "human_bytes": "42.1 MB",
+      "exts": {
+        ".ppt": 7,
+        ".pptx": 3,
+        ".docx": 1,
+        ".pdf": 1,
+        ".xmind": 1
+      },
+      "subdirs": [
+        "课件"
+      ]
     },
     {
       "college": "电气",
@@ -717,6 +943,25 @@
       },
       "subdirs": [
         "报告"
+      ]
+    },
+    {
+      "college": "电气",
+      "name": "电工电子实验基础",
+      "files": 33,
+      "bytes": 149619351,
+      "human_bytes": "142.7 MB",
+      "exts": {
+        ".pdf": 19,
+        ".pptx": 9,
+        ".doc": 3,
+        ".tmp": 1,
+        ".xlsx": 1
+      },
+      "subdirs": [
+        "实验报告",
+        "课件",
+        "金智楼仪器说明书2020"
       ]
     },
     {
@@ -1068,12 +1313,68 @@
     },
     {
       "college": "通识",
+      "name": "学术英语阅读",
+      "files": 24,
+      "bytes": 61903538,
+      "human_bytes": "59.0 MB",
+      "exts": {
+        ".pdf": 13,
+        ".docx": 7,
+        ".md": 2,
+        ".pptx": 2
+      },
+      "subdirs": [
+        "presentation",
+        "课文"
+      ]
+    },
+    {
+      "college": "通识",
       "name": "选修",
       "files": 1,
       "bytes": 1833,
       "human_bytes": "1.8 KB",
       "exts": {
         ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "马院",
+      "name": "习概",
+      "files": 11,
+      "bytes": 61789976,
+      "human_bytes": "58.9 MB",
+      "exts": {
+        ".docx": 5,
+        ".doc": 2,
+        ".pdf": 2,
+        ".pptx": 2
+      },
+      "subdirs": []
+    },
+    {
+      "college": "马院",
+      "name": "形势与政策（下）",
+      "files": 4,
+      "bytes": 9263467,
+      "human_bytes": "8.8 MB",
+      "exts": {
+        ".docx": 2,
+        ".pdf": 1,
+        ".pptx": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "马院",
+      "name": "新中国史",
+      "files": 6,
+      "bytes": 16718405,
+      "human_bytes": "15.9 MB",
+      "exts": {
+        ".pdf": 5,
+        ".docx": 1
       },
       "subdirs": []
     },
@@ -1090,6 +1391,20 @@
         ".md": 1
       },
       "subdirs": []
+    },
+    {
+      "college": "马院",
+      "name": "马原",
+      "files": 11,
+      "bytes": 78898460,
+      "human_bytes": "75.2 MB",
+      "exts": {
+        ".ppt": 9,
+        ".pptx": 2
+      },
+      "subdirs": [
+        "课件"
+      ]
     }
   ]
 }

@@ -28,12 +28,12 @@
 | 网安 | 5 | 2020-09-30 | [进入](Course-Sharing/网安/README.md) |
 | 电子与信息 | 27 | 2023-03-20 | [进入](Course-Sharing/电子与信息/README.md) |
 | 物理 | 3 | 2024-02-21 | [进入](Course-Sharing/物理/README.md) |
-| 数学 | 10 | 2023-03-20 | [进入](Course-Sharing/数学/README.md) |
-| 机械 | 2 | 2024-02-21 | [进入](Course-Sharing/机械/README.md) |
+| 数学 | 11 | 2024-02-20 | [进入](Course-Sharing/数学/README.md) |
+| 机械 | 10 | 2024-02-21 | [进入](Course-Sharing/机械/README.md) |
 | 能环 | 0 | — | [进入](Course-Sharing/能环/README.md) |
-| 马院 | 1 | 2023-03-20 | [进入](Course-Sharing/马院/README.md) |
-| 电气 | 2 | 2024-02-21 | [进入](Course-Sharing/电气/README.md) |
-| 通识 | 1 | 2018-10-17 | [进入](Course-Sharing/通识/README.md) |
+| 马院 | 5 | 2024-02-20 | [进入](Course-Sharing/马院/README.md) |
+| 电气 | 6 | 2024-02-21 | [进入](Course-Sharing/电气/README.md) |
+| 通识 | 2 | 2024-02-20 | [进入](Course-Sharing/通识/README.md) |
 | 教务处 | 5 | 2024-02-21 | [进入](Course-Sharing/教务处/README.md) |
 
 ### 来源项目
@@ -43,6 +43,7 @@
 | [preminstrel/awesome-seu](https://github.com/preminstrel/awesome-seu) | 课程资料主库 | `Course-Sharing/教务处/来源说明/awesome-seu/` | 2023-03-20 |
 | [himetuki/SEU_In_Books](https://github.com/himetuki/SEU_In_Books) | 机械学习资料、C++ 实验代码（3 个分支） | `Course-Sharing/教务处/来源说明/SEU_In_Books/` | 2024-02-21 |
 | [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | 各学院课程资料（10 个分支） | `Course-Sharing/教务处/来源说明/seucourseshare/` | 2020-09-30 |
+| [Release 2024-02-20](https://github.com/himetuki/SEU_In_Books/releases/tag/zip) | 机械大二上/下补充资料（a/b zip） | `Course-Sharing/教务处/来源说明/Release-2024-02-20/` | 2024-02-20 |
 
 三个来源仓库的课程资料已合并到 `Course-Sharing/`；原顶层仓库目录不再保留，README、许可证、分支说明归档在 `Course-Sharing/教务处/来源说明/`，`.git` 历史归档在 `tool-chains/source-git/`。
 

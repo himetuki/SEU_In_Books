@@ -4,36 +4,38 @@
   "generated_at": "2026-12-13",
   "course_root": "Course-Sharing",
   "source_archive": "Course-Sharing/教务处/来源说明",
+  "toolchains": "tool-chains",
+  "source_git": "tool-chains/source-git",
   "last_update": "2024-02-21",
   "totals": {
     "categories": 11,
-    "courses": 69,
-    "files": 4537,
-    "bytes": 5092765737
+    "courses": 87,
+    "files": 5096,
+    "bytes": 7886154417
   },
   "categories": [
     {
-      "name": "数学",
-      "courses": 10,
-      "files": 216,
-      "last_update": "2023-03-20"
-    },
-    {
       "name": "教务处",
       "courses": 5,
-      "files": 66,
+      "files": 67,
       "last_update": "2024-02-21"
     },
     {
+      "name": "数学",
+      "courses": 11,
+      "files": 298,
+      "last_update": "2024-02-20"
+    },
+    {
       "name": "机械",
-      "courses": 2,
-      "files": 47,
+      "courses": 10,
+      "files": 311,
       "last_update": "2024-02-21"
     },
     {
       "name": "物理",
       "courses": 3,
-      "files": 95,
+      "files": 139,
       "last_update": "2024-02-21"
     },
     {
@@ -44,8 +46,8 @@
     },
     {
       "name": "电气",
-      "courses": 2,
-      "files": 26,
+      "courses": 6,
+      "files": 138,
       "last_update": "2024-02-21"
     },
     {
@@ -68,15 +70,15 @@
     },
     {
       "name": "通识",
-      "courses": 1,
-      "files": 1,
-      "last_update": "2018-10-17"
+      "courses": 2,
+      "files": 25,
+      "last_update": "2024-02-20"
     },
     {
       "name": "马院",
-      "courses": 1,
-      "files": 18,
-      "last_update": "2023-03-20"
+      "courses": 5,
+      "files": 50,
+      "last_update": "2024-02-20"
     }
   ],
   "sources": [
@@ -99,9 +101,54 @@
       "archive": "Course-Sharing/教务处/来源说明/seucourseshare",
       "last_update": "2020-09-30",
       "branches": 10
+    },
+    {
+      "name": "Release 2024-02-20",
+      "url": "https://github.com/himetuki/SEU_In_Books/releases/tag/zip",
+      "archive": "Course-Sharing/教务处/来源说明/Release-2024-02-20",
+      "last_update": "2024-02-20",
+      "assets": [
+        "SEU-SME-2-a.zip",
+        "SEU-SME-2-b.zip"
+      ]
     }
   ],
   "courses": [
+    {
+      "college": "教务处",
+      "name": "共享计划门户",
+      "files": 5,
+      "bytes": 811128,
+      "last_update": "2019-07-18"
+    },
+    {
+      "college": "教务处",
+      "name": "培养方案",
+      "files": 33,
+      "bytes": 9187035,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "教务处",
+      "name": "来源说明",
+      "files": 25,
+      "bytes": 2380427,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "教务处",
+      "name": "竞赛栏",
+      "files": 1,
+      "bytes": 1833,
+      "last_update": "2018-10-17"
+    },
+    {
+      "college": "教务处",
+      "name": "转专业栏",
+      "files": 3,
+      "bytes": 1099734,
+      "last_update": "2019-05-07"
+    },
     {
       "college": "数学",
       "name": "几何与代数",
@@ -139,10 +186,17 @@
     },
     {
       "college": "数学",
+      "name": "概率统计",
+      "files": 41,
+      "bytes": 64454492,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "数学",
       "name": "概率论",
-      "files": 12,
-      "bytes": 51717012,
-      "last_update": "2023-03-20"
+      "files": 22,
+      "bytes": 62861167,
+      "last_update": "2024-02-20"
     },
     {
       "college": "数学",
@@ -154,9 +208,9 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 16,
-      "bytes": 37701739,
-      "last_update": "2023-03-20"
+      "files": 47,
+      "bytes": 69836295,
+      "last_update": "2024-02-20"
     },
     {
       "college": "数学",
@@ -173,45 +227,38 @@
       "last_update": "2019-10-24"
     },
     {
-      "college": "教务处",
-      "name": "共享计划门户",
-      "files": 5,
-      "bytes": 811128,
-      "last_update": "2019-07-18"
+      "college": "机械",
+      "name": "制造基础实践",
+      "files": 12,
+      "bytes": 105765822,
+      "last_update": "2024-02-20"
     },
     {
-      "college": "教务处",
-      "name": "培养方案",
-      "files": 33,
-      "bytes": 9187035,
-      "last_update": "2023-03-20"
+      "college": "机械",
+      "name": "工程创新体验",
+      "files": 17,
+      "bytes": 104590299,
+      "last_update": "2024-02-20"
     },
     {
-      "college": "教务处",
-      "name": "来源说明",
-      "files": 24,
-      "bytes": 2378562,
-      "last_update": "2024-02-21"
+      "college": "机械",
+      "name": "工程制图",
+      "files": 11,
+      "bytes": 106825307,
+      "last_update": "2024-02-20"
     },
     {
-      "college": "教务处",
-      "name": "竞赛栏",
-      "files": 1,
-      "bytes": 1833,
-      "last_update": "2018-10-17"
-    },
-    {
-      "college": "教务处",
-      "name": "转专业栏",
-      "files": 3,
-      "bytes": 1099734,
-      "last_update": "2019-05-07"
+      "college": "机械",
+      "name": "工程材料及成形",
+      "files": 8,
+      "bytes": 312193267,
+      "last_update": "2024-02-20"
     },
     {
       "college": "机械",
       "name": "工程流体力学",
-      "files": 15,
-      "bytes": 22447633,
+      "files": 37,
+      "bytes": 92592474,
       "last_update": "2024-02-21"
     },
     {
@@ -222,10 +269,38 @@
       "last_update": "2024-02-21"
     },
     {
+      "college": "机械",
+      "name": "机械设计",
+      "files": 13,
+      "bytes": 60759269,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "机械设计原理与方法",
+      "files": 86,
+      "bytes": 334549647,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "材料力学",
+      "files": 56,
+      "bytes": 218115951,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "理论力学",
+      "files": 39,
+      "bytes": 182020928,
+      "last_update": "2024-02-20"
+    },
+    {
       "college": "物理",
       "name": "大学物理",
-      "files": 64,
-      "bytes": 155543052,
+      "files": 108,
+      "bytes": 625836182,
       "last_update": "2024-02-21"
     },
     {
@@ -433,9 +508,30 @@
     },
     {
       "college": "电气",
+      "name": "电工学原理与应用",
+      "files": 30,
+      "bytes": 159878935,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "电气",
+      "name": "电工实验",
+      "files": 30,
+      "bytes": 115839919,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "电气",
+      "name": "电工技术",
+      "files": 8,
+      "bytes": 23860375,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "电气",
       "name": "电工电子学（下）",
-      "files": 2,
-      "bytes": 1571996,
+      "files": 13,
+      "bytes": 44194721,
       "last_update": "2024-02-21"
     },
     {
@@ -444,6 +540,13 @@
       "files": 24,
       "bytes": 35734522,
       "last_update": "2024-02-21"
+    },
+    {
+      "college": "电气",
+      "name": "电工电子实验基础",
+      "files": 33,
+      "bytes": 149619351,
+      "last_update": "2024-02-20"
     },
     {
       "college": "网安",
@@ -573,6 +676,13 @@
     },
     {
       "college": "通识",
+      "name": "学术英语阅读",
+      "files": 24,
+      "bytes": 61903538,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "通识",
       "name": "选修",
       "files": 1,
       "bytes": 1833,
@@ -580,12 +690,38 @@
     },
     {
       "college": "马院",
+      "name": "习概",
+      "files": 11,
+      "bytes": 61789976,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "马院",
+      "name": "形势与政策（下）",
+      "files": 4,
+      "bytes": 9263467,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "马院",
+      "name": "新中国史",
+      "files": 6,
+      "bytes": 16718405,
+      "last_update": "2024-02-20"
+    },
+    {
+      "college": "马院",
       "name": "毛概",
       "files": 18,
       "bytes": 10714247,
       "last_update": "2023-03-20"
+    },
+    {
+      "college": "马院",
+      "name": "马原",
+      "files": 11,
+      "bytes": 78898460,
+      "last_update": "2024-02-20"
     }
-  ],
-  "toolchains": "tool-chains",
-  "source_git": "tool-chains/source-git"
+  ]
 }

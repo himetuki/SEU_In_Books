@@ -7,3 +7,7 @@
 - `awesome-seu/`：preminstrel/awesome-seu
 - `SEU_In_Books/`：himetuki/SEU_In_Books（3 个分支）
 - `seucourseshare/`：zjdx1998/seucourseshare（10 个分支）
+
+## Release 2024-02-20
+
+- [Release-2024-02-20](Release-2024-02-20/README.md)
