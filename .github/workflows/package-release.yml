@@ -191,7 +191,7 @@ jobs:
             echo
             echo '> `网安`、`机械` 的细分项同样按子分类独立打包；不是整仓分片。'
             echo
-            echo "> 每个分发包内含 `LICENSE`、`LICENSE-SCOPE.md` 与 `LICENSES/`。"
+            echo '> 每个分发包内含 `LICENSE`、`LICENSE-SCOPE.md` 与 `LICENSES/`。'
           } > notes.md
           cat notes.md
           gh release edit "$TAG" \
