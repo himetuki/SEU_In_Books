@@ -192,6 +192,8 @@ python tool-chains/scripts/easy_pr.py --dir ~/Downloads/资料包 --course 电�
 ## 7. 版权与隐私
 
 - 资料版权归原作者/整理者所有；如有侵权，请联系维护者删除。
+- 本仓库采用分层许可：维护者原创的代码、工具链、文档与元数据按 AGPL-3.0 授权；来自 `awesome-seu` 的 GPL3 内容保留 GPL-3.0；`seucourseshare` 及第三方课程素材不纳入 AGPL3/GPL3 再许可。详见 [`LICENSE-SCOPE.md`](LICENSE-SCOPE.md)。
+- 提交原创内容即表示同意该原创部分按 AGPL-3.0 授权；提交第三方资料必须注明来源与许可，无法确认许可的资料不得声称适用 AGPL3/GPL3。
 - 教师课件仅在老师允许公开的前提下收录；不确定时请先通过 Issue 询问。
 - 提交前请删除姓名、学号、手机号、成绩单等个人信息。
 - 请勿将本仓库资料用于商业用途。

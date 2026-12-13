@@ -36,7 +36,7 @@ jobs:
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
             --title "课程分类分发包 ${tag}" \
-            --notes "按授课分类分别打包；每个分类一个独立 7z 压缩包。网安/机械因单个分类超过 GitHub 2 GB 附件限制，使用 1.9 GB 分卷（仅该分类分卷，不是整仓分片）。"
+            --notes "正在按授课分类打包，完成后本说明会替换为中文分类下载链接。"
 
   package:
     needs: prepare
@@ -85,6 +85,14 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq p7zip-full
 
+      - name: Prepare license files
+        run: |
+          set -euo pipefail
+          for f in LICENSE LICENSE-SCOPE.md LICENSES/README.md LICENSES/GPL-3.0.txt LICENSES/CC0-1.0.txt; do
+            mkdir -p "$(dirname "$f")"
+            git show "HEAD:$f" > "$f"
+          done
+
       - name: Package category
         env:
           CATEGORY: ${{ matrix.category }}
@@ -93,7 +101,9 @@ jobs:
           set -euo pipefail
           mkdir -p dist
           # 每个分类一个独立 7z；超过 1.9 GB 时仅该分类自动分卷
-          7z a -t7z -mx=5 -v1900m "dist/${SLUG}.7z" "Course-Sharing/${CATEGORY}"
+          7z a -t7z -mx=5 -v1900m "dist/${SLUG}.7z" \
+            "Course-Sharing/${CATEGORY}" \
+            LICENSE LICENSE-SCOPE.md LICENSES
           ls -lh dist
           sha256sum dist/* > "dist/${SLUG}.SHA256SUMS"
 
@@ -106,3 +116,49 @@ jobs:
           gh release upload "$TAG" \
             --repo "$GITHUB_REPOSITORY" \
             dist/*
+
+  finalize:
+    needs: package
+    runs-on: ubuntu-latest
+    steps:
+      - name: Write Chinese category links
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+        run: |
+          set -euo pipefail
+          slugs=(jiruanzhi wangan dianziyuxinxi wuli shuxue jixie nenghuan mayuan dianqi tongshi jiaowuchu waiguoyu)
+          labels=(计软智 网安 电子与信息 物理 数学 机械 能环 马院 电气 通识 教务处 外国语)
+          assets="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq -r '.assets[].name')"
+          {
+            echo "# 课程分类分发包"
+            echo
+            echo "每个授课分类一个独立压缩包；点击中文分类名下载。"
+            echo
+            echo "| 授课分类 | 下载 |"
+            echo "| --- | --- |"
+            for i in "${!slugs[@]}"; do
+              slug="${slugs[$i]}"
+              label="${labels[$i]}"
+              first="$(printf '%s\n' "$assets" | grep -E "^${slug}\.7z" | sort | head -n 1 || true)"
+              count="$(printf '%s\n' "$assets" | grep -cE "^${slug}\.7z" || true)"
+              if [ -z "$first" ]; then
+                echo "| ${label} | 未生成 |"
+                continue
+              fi
+              link="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${first}"
+              extra=""
+              if [ "$count" -gt 1 ]; then
+                extra="（分卷 001/${count}）"
+              fi
+              echo "| [${label}](${link}) | ${extra:-单包} |"
+            done
+            echo
+            echo '> `网安`、`机械` 因单个分类超过 GitHub 2 GB 附件限制，使用 1.9 GB 分卷（仅该分类分卷，不是整仓分片）。'
+            echo
+            echo "> 每个分发包内含 \`LICENSE\`、\`LICENSE-SCOPE.md\` 与 \`LICENSES/\`；许可范围见 \`LICENSE-SCOPE.md\`。"
+          } > notes.md
+          cat notes.md
+          gh release edit "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --notes-file notes.md
