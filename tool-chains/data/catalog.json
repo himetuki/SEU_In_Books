@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 87,
-    "files": 5091,
-    "bytes": 7885795360
+    "files": 5172,
+    "bytes": 8056651485
   },
   "categories": [
     "教务处",
@@ -47,7 +47,7 @@
       "college": "教务处",
       "name": "来源说明",
       "files": 25,
-      "bytes": 2380938,
+      "bytes": 2381668,
       "human_bytes": "2.3 MB",
       "exts": {
         ".md": 15,
@@ -205,11 +205,11 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 47,
-      "bytes": 69836295,
-      "human_bytes": "66.6 MB",
+      "files": 58,
+      "bytes": 74106566,
+      "human_bytes": "70.7 MB",
       "exts": {
-        ".pdf": 28,
+        ".pdf": 39,
         ".xmind": 6,
         ".ipynb": 3,
         ".jpg": 3,
@@ -256,16 +256,22 @@
     {
       "college": "机械",
       "name": "制造基础实践",
-      "files": 12,
-      "bytes": 105765822,
-      "human_bytes": "100.9 MB",
+      "files": 64,
+      "bytes": 128790170,
+      "human_bytes": "122.8 MB",
       "exts": {
+        ".sldprt": 34,
+        ".jpg": 9,
         ".pdf": 8,
+        ".png": 6,
+        ".sldasm": 3,
         ".docx": 2,
         ".ppt": 1,
         ".zip": 1
       },
-      "subdirs": []
+      "subdirs": [
+        "装配体"
+      ]
     },
     {
       "college": "机械",
@@ -361,15 +367,17 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 81,
-      "bytes": 334190079,
-      "human_bytes": "318.7 MB",
+      "files": 95,
+      "bytes": 477398184,
+      "human_bytes": "455.3 MB",
       "exts": {
-        ".pdf": 43,
+        ".pdf": 52,
         ".dwg": 14,
         ".sldprt": 7,
         ".jpg": 6,
         ".ppt": 5,
+        ".bak": 3,
+        ".log": 2,
         ".doc": 1,
         ".docx": 1,
         ".sldasm": 1,
@@ -378,6 +386,7 @@
         ".zip": 1
       },
       "subdirs": [
+        "作业",
         "实验",
         "练习",
         "课件",
@@ -447,15 +456,17 @@
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 15,
-      "bytes": 34593327,
-      "human_bytes": "33.0 MB",
+      "files": 19,
+      "bytes": 34945998,
+      "human_bytes": "33.3 MB",
       "exts": {
         ".jpg": 10,
         ".pdf": 4,
+        ".svg": 4,
         ".zip": 1
       },
       "subdirs": [
+        "太阳能电池实验曲线图",
         "液体折射率的测定"
       ]
     },

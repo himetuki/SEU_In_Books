@@ -10,8 +10,8 @@
   "totals": {
     "categories": 11,
     "courses": 87,
-    "files": 5096,
-    "bytes": 7886154417
+    "files": 5172,
+    "bytes": 8056651485
   },
   "categories": [
     {
@@ -23,19 +23,19 @@
     {
       "name": "数学",
       "courses": 11,
-      "files": 298,
+      "files": 309,
       "last_update": "2024-02-20"
     },
     {
       "name": "机械",
       "courses": 10,
-      "files": 311,
+      "files": 372,
       "last_update": "2024-02-21"
     },
     {
       "name": "物理",
       "courses": 3,
-      "files": 139,
+      "files": 143,
       "last_update": "2024-02-21"
     },
     {
@@ -132,7 +132,7 @@
       "college": "教务处",
       "name": "来源说明",
       "files": 25,
-      "bytes": 2380427,
+      "bytes": 2381668,
       "last_update": "2024-02-21"
     },
     {
@@ -208,8 +208,8 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 47,
-      "bytes": 69836295,
+      "files": 58,
+      "bytes": 74106566,
       "last_update": "2024-02-20"
     },
     {
@@ -229,8 +229,8 @@
     {
       "college": "机械",
       "name": "制造基础实践",
-      "files": 12,
-      "bytes": 105765822,
+      "files": 64,
+      "bytes": 128790170,
       "last_update": "2024-02-20"
     },
     {
@@ -278,8 +278,8 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 86,
-      "bytes": 334549647,
+      "files": 95,
+      "bytes": 477398184,
       "last_update": "2024-02-20"
     },
     {
@@ -306,8 +306,8 @@
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 15,
-      "bytes": 34593327,
+      "files": 19,
+      "bytes": 34945998,
       "last_update": "2024-02-21"
     },
     {
