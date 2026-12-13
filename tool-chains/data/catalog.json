@@ -3,7 +3,7 @@
   "totals": {
     "dirs": 87,
     "files": 5167,
-    "bytes": 8056291917
+    "bytes": 8056291883
   },
   "categories": [
     "教务处",
@@ -47,7 +47,7 @@
       "college": "教务处",
       "name": "来源说明",
       "files": 25,
-      "bytes": 2381668,
+      "bytes": 2381634,
       "human_bytes": "2.3 MB",
       "exts": {
         ".md": 15,
