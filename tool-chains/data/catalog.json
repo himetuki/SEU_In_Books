@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 91,
-    "files": 7450,
-    "bytes": 11186843632
+    "files": 7442,
+    "bytes": 11186105095
   },
   "categories": [
     "外国语",
@@ -292,8 +292,8 @@
     {
       "college": "机械",
       "name": "学习资料",
-      "files": 511,
-      "bytes": 1360337928,
+      "files": 508,
+      "bytes": 1359958959,
       "human_bytes": "1.3 GB",
       "exts": {
         ".pdf": 212,
@@ -310,7 +310,6 @@
         ".md": 8,
         ".sys": 6,
         ".txt": 4,
-        ".bak": 3,
         ".c": 3,
         ".h": 3,
         ".py": 3,
@@ -333,7 +332,6 @@
         ".vxd": 1
       },
       "subdirs": [
-        "工作号资料",
         "机械大三",
         "机械大四"
       ]
@@ -439,17 +437,15 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 92,
-      "bytes": 368485532,
-      "human_bytes": "351.4 MB",
+      "files": 87,
+      "bytes": 368125964,
+      "human_bytes": "351.1 MB",
       "exts": {
         ".pdf": 50,
         ".dwg": 14,
         ".sldprt": 7,
         ".jpg": 6,
         ".ppt": 5,
-        ".bak": 3,
-        ".log": 2,
         ".doc": 1,
         ".docx": 1,
         ".sldasm": 1,
