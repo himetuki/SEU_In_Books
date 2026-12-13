@@ -123,7 +123,11 @@ def group_courses(courses: list[dict]) -> OrderedDict[str, list[dict]]:
 
 def render_college_index(college: str, courses: list[dict]) -> str:
     if not courses:
-        return f"# {college}\n\n当前来源中暂无对应课程。\n"
+        text = f"# {college}\n\n当前来源中暂无对应课程。\n"
+        sidecar = COURSE_ROOT / college / "README--sources.md"
+        if sidecar.exists():
+            text += "\n" + sidecar.read_text(encoding="utf-8").strip() + "\n"
+        return text
     lines = [
         f"# {college}",
         "",
@@ -136,6 +140,9 @@ def render_college_index(college: str, courses: list[dict]) -> str:
             f"| {course_last_update(course)} | {course['files']} |"
         )
     lines.append("")
+    sidecar = COURSE_ROOT / college / "README--sources.md"
+    if sidecar.exists():
+        lines += [sidecar.read_text(encoding="utf-8").strip(), ""]
     return "\n".join(lines)
 
 
@@ -143,7 +150,7 @@ def render_course_sharing_index(groups: OrderedDict[str, list[dict]]) -> str:
     lines = [
         "# Course-Sharing 课程总览",
         "",
-        "课程按**授课学院**分类，课程内资料直接合并，不设仓库名子目录。",
+        "课程按**授课学院**分类；单个课程资料直接合并；第三方项目保留独立项目根目录。",
         "",
         "| 分类 | 课程数 | 最后更新 |",
         "| --- | ---: | --- |",

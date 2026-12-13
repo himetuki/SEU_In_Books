@@ -28,3 +28,6 @@ ehthumbs.db
 
 # 源仓库 Git 历史仅本地保留，不推送
 /tool-chains/source-git/
+
+# 查重清理项（不删除，仅本地暂存）
+duplicates/

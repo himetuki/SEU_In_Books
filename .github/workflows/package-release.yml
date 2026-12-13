@@ -51,6 +51,7 @@ jobs:
             slug: jiruanzhi
           - category: 网安
             slug: wangan
+            split: true
           - category: 电子与信息
             slug: dianziyuxinxi
           - category: 物理
@@ -59,6 +60,11 @@ jobs:
             slug: shuxue
           - category: 机械
             slug: jixie
+            split: true
+          - category: 自动化
+            slug: zidonghua
+          - category: 集成电路
+            slug: jichengdianlu
           - category: 能环
             slug: nenghuan
           - category: 马院
@@ -67,10 +73,16 @@ jobs:
             slug: dianqi
           - category: 通识
             slug: tongshi
-          - category: 教务处
-            slug: jiaowuchu
           - category: 外国语
             slug: waiguoyu
+          - category: 教务处
+            slug: jiaowuchu
+          - category: 研究生院
+            slug: yanjiushengyuan
+          - category: 法学院
+            slug: faxueyuan
+          - category: 工具与模板
+            slug: gongjuyumuban
     steps:
       - name: Checkout category
         uses: actions/checkout@v4
@@ -88,7 +100,7 @@ jobs:
       - name: Prepare license files
         run: |
           set -euo pipefail
-          for f in LICENSE LICENSE-SCOPE.md LICENSES/README.md LICENSES/GPL-3.0.txt LICENSES/CC0-1.0.txt; do
+          for f in LICENSE LICENSE-SCOPE.md LICENSES/README.md LICENSES/GPL-3.0.txt LICENSES/CC0-1.0.txt LICENSES/MIT.txt; do
             mkdir -p "$(dirname "$f")"
             git show "HEAD:$f" > "$f"
           done
@@ -97,15 +109,41 @@ jobs:
         env:
           CATEGORY: ${{ matrix.category }}
           SLUG: ${{ matrix.slug }}
+          SPLIT: ${{ matrix.split || 'false' }}
         run: |
           set -euo pipefail
           mkdir -p dist
-          # 每个分类一个独立 7z；超过 1.9 GB 时仅该分类自动分卷
-          7z a -t7z -mx=5 -v1900m "dist/${SLUG}.7z" \
-            "Course-Sharing/${CATEGORY}" \
-            LICENSE LICENSE-SCOPE.md LICENSES
+          add_archive() {
+            local path="$1" asset="$2" label="$3"
+            local first
+            7z a -t7z -mx=5 -v1900m "dist/${asset}.7z" \
+              "$path" LICENSE LICENSE-SCOPE.md LICENSES >/dev/null
+            first="$(ls "dist/${asset}.7z".* 2>/dev/null | sort | head -n 1 || true)"
+            [ -n "$first" ] || first="dist/${asset}.7z"
+            printf '%s|%s\n' "$(basename "$first")" "$label" >> "dist/${SLUG}.manifest.tsv"
+          }
+          if [ "${SPLIT}" != "true" ]; then
+            add_archive "Course-Sharing/${CATEGORY}" "${SLUG}" "${CATEGORY}"
+          else
+            i=0
+            for sub in "Course-Sharing/${CATEGORY}"/*; do
+              [ -d "$sub" ] || continue
+              i=$((i+1)); n=$(printf '%02d' "$i")
+              name="$(basename "$sub")"
+              if [ "$(du -sk "$sub" | cut -f1)" -gt 1900000 ]; then
+                j=0
+                for sub2 in "$sub"/*; do
+                  [ -d "$sub2" ] || continue
+                  j=$((j+1)); m=$(printf '%02d' "$j")
+                  add_archive "$sub2" "${SLUG}-${n}-${m}" "${CATEGORY}/${name}/$(basename "$sub2")"
+                done
+              else
+                add_archive "$sub" "${SLUG}-${n}" "${CATEGORY}/${name}"
+              fi
+            done
+          fi
+          sha256sum dist/*.7z* > "dist/${SLUG}.SHA256SUMS"
           ls -lh dist
-          sha256sum dist/* > "dist/${SLUG}.SHA256SUMS"
 
       - name: Upload category assets
         env:
@@ -127,36 +165,33 @@ jobs:
           TAG: ${{ needs.prepare.outputs.tag }}
         run: |
           set -euo pipefail
-          slugs=(jiruanzhi wangan dianziyuxinxi wuli shuxue jixie nenghuan mayuan dianqi tongshi jiaowuchu waiguoyu)
-          labels=(计软智 网安 电子与信息 物理 数学 机械 能环 马院 电气 通识 教务处 外国语)
-          assets="$(gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq -r '.assets[].name')"
+          mkdir -p manifests
+          gh release download "$TAG" \
+            --repo "$GITHUB_REPOSITORY" \
+            --pattern '*.manifest.tsv' \
+            --dir manifests \
+            --clobber
           {
             echo "# 课程分类分发包"
             echo
-            echo "每个授课分类一个独立压缩包；点击中文分类名下载。"
+            echo "每个授课分类一个独立压缩包；超过 2 GB 的分类按子分类再拆包。点击中文名下载。"
             echo
-            echo "| 授课分类 | 下载 |"
+            echo "| 中文名 | 下载 |"
             echo "| --- | --- |"
-            for i in "${!slugs[@]}"; do
-              slug="${slugs[$i]}"
-              label="${labels[$i]}"
-              first="$(printf '%s\n' "$assets" | grep -E "^${slug}\.7z" | sort | head -n 1 || true)"
-              count="$(printf '%s\n' "$assets" | grep -cE "^${slug}\.7z" || true)"
-              if [ -z "$first" ]; then
-                echo "| ${label} | 未生成 |"
-                continue
-              fi
-              link="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${first}"
-              extra=""
-              if [ "$count" -gt 1 ]; then
-                extra="（分卷 001/${count}）"
-              fi
-              echo "| [${label}](${link}) | ${extra:-单包} |"
+            slugs=(jiruanzhi wangan dianziyuxinxi wuli shuxue jixie zidonghua jichengdianlu nenghuan mayuan dianqi tongshi waiguoyu jiaowuchu yanjiushengyuan faxueyuan gongjuyumuban)
+            for slug in "${slugs[@]}"; do
+              f="manifests/${slug}.manifest.tsv"
+              [ -f "$f" ] || continue
+              while IFS='|' read -r asset label; do
+                [ -n "$asset" ] || continue
+                link="https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${asset}"
+                echo "| [${label}](${link}) | 单包 |"
+              done < "$f"
             done
             echo
-            echo '> `网安`、`机械` 因单个分类超过 GitHub 2 GB 附件限制，使用 1.9 GB 分卷（仅该分类分卷，不是整仓分片）。'
+            echo '> `网安`、`机械` 的细分项同样按子分类独立打包；不是整仓分片。'
             echo
-            echo "> 每个分发包内含 \`LICENSE\`、\`LICENSE-SCOPE.md\` 与 \`LICENSES/\`；许可范围见 \`LICENSE-SCOPE.md\`。"
+            echo "> 每个分发包内含 `LICENSE`、`LICENSE-SCOPE.md` 与 `LICENSES/`。"
           } > notes.md
           cat notes.md
           gh release edit "$TAG" \

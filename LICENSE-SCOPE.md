@@ -51,6 +51,20 @@
 | `Course-Sharing/教务处/来源说明/Release-2024-02-20/**` | 说明文字 AGPL-3.0；其中引用的原始课程资料按各自权利 |
 | `Course-Sharing/**` 第三方教材/课件/试卷/图片/软件及 `.7z.001` 等分卷 | 原权利人保留权利；不在 AGPL3/GPL3 再许可范围内 |
 
+## 本次新增第三方项目（2026-12-13）
+
+本次接入的第三方项目不并入 AGPL-3.0：
+
+| 项目 | 许可 | 处理 |
+| --- | --- | --- |
+| [WCY-dt/SEU-CyberSecurity-courses](https://github.com/WCY-dt/SEU-CyberSecurity-courses) | MIT | 已落地；保留原 MIT 许可，不纳入 AGPL3 |
+| [MoonOutCloudBack/SEUCSE_undergraduate_materials](https://github.com/MoonOutCloudBack/SEUCSE_undergraduate_materials) | MIT | 已落地；保留原 MIT 许可，不纳入 AGPL3 |
+| [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT，但 README 明确“法学院禁止传播” | 仅外链，不复制内容 |
+| 其余新增资料源 | 无许可证或来源不明 | 仅外链引用，不复制内容；不纳入 AGPL3 |
+| 工具 / 模板类 | 各自许可 | 仅根 README 引用，不复制内容 |
+
+新增 MIT 许可证文本见 [`LICENSES/MIT.txt`](LICENSES/MIT.txt)。第三方项目目录内的原始 `LICENSE` 与 README 保持不变。
+
 ## 贡献者
 
 提交原创内容即表示同意该原创部分按 **AGPL-3.0** 授权。提交第三方资料时必须在课程 README 或来源说明中标注来源与许可；无法确认许可的资料不得声称适用 AGPL3/GPL3。

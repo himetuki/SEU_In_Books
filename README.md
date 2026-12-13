@@ -24,18 +24,23 @@
 
 | 分类 | 课程数 | 最后更新 | 入口 |
 | --- | ---: | --- | --- |
-| 计软智 | 13 | 2023-08-12 | [进入](Course-Sharing/计软智/README.md) |
-| 网安 | 5 | 2020-09-30 | [进入](Course-Sharing/网安/README.md) |
-| 电子与信息 | 27 | 2023-03-20 | [进入](Course-Sharing/电子与信息/README.md) |
-| 物理 | 3 | 2024-02-21 | [进入](Course-Sharing/物理/README.md) |
+| 外国语 | 1 | 2024-02-20 | [进入](Course-Sharing/外国语/README.md) |
+| 教务处 | 5 | 2024-02-21 | [进入](Course-Sharing/教务处/README.md) |
 | 数学 | 11 | 2024-02-20 | [进入](Course-Sharing/数学/README.md) |
 | 机械 | 11 | 2025-06-30 | [进入](Course-Sharing/机械/README.md) |
-| 能环 | 0 | — | [进入](Course-Sharing/能环/README.md) |
-| 马院 | 5 | 2024-02-20 | [进入](Course-Sharing/马院/README.md) |
+| 物理 | 3 | 2024-02-21 | [进入](Course-Sharing/物理/README.md) |
+| 电子与信息 | 27 | 2023-03-20 | [进入](Course-Sharing/电子与信息/README.md) |
 | 电气 | 6 | 2024-02-21 | [进入](Course-Sharing/电气/README.md) |
+| 研究生院 | 1 | 2024-12-23 | [进入](Course-Sharing/研究生院/README.md) |
+| 网安 | 6 | 2020-09-30 | [进入](Course-Sharing/网安/README.md) |
+| 计软智 | 14 | 2023-08-12 | [进入](Course-Sharing/计软智/README.md) |
 | 通识 | 1 | 2018-10-17 | [进入](Course-Sharing/通识/README.md) |
-| 教务处 | 5 | 2024-02-21 | [进入](Course-Sharing/教务处/README.md) |
-| 外国语 | 1 | 2024-02-20 | [进入](Course-Sharing/外国语/README.md) |
+| 马院 | 5 | 2024-02-20 | [进入](Course-Sharing/马院/README.md) |
+| 工具与模板 | 0 | — | [进入](Course-Sharing/工具与模板/README.md) |
+| 法学院 | 0 | — | [进入](Course-Sharing/法学院/README.md) |
+| 能环 | 0 | — | [进入](Course-Sharing/能环/README.md) |
+| 自动化 | 0 | — | [进入](Course-Sharing/自动化/README.md) |
+| 集成电路 | 0 | — | [进入](Course-Sharing/集成电路/README.md) |
 
 ### 来源项目
 
@@ -52,12 +57,12 @@
 
 ## 课程目录规则
 
-课程目录位于 `Course-Sharing/<授课学院>/<课程>/`：
+课程目录位于 `Course-Sharing/<授课学院>/<课程>/`；接入的第三方项目保留独立项目根目录 `Course-Sharing/<授课学院>/<项目>/`：
 
-- **顶层只按课程的授课学院区分**，次顶层按课程区分；
+- **顶层只按课程的授课学院区分**，次顶层按课程或项目区分；
 - 只按“这门课由哪个学院开设/授课”归类，**不按哪些学院需要修读这门课来拆分或复制目录**；
 - 同一门课只在一个授课学院下建立一个课程目录，多个来源的同一课程资料直接合并到该目录，来源写入课程根 `README.md`；
-- 课程目录内只放资料，不按仓库名再分子目录；
+- 单个课程目录内只放资料，不按仓库名再分子目录；第三方项目保留独立项目根目录及其原始目录层次，不把不同项目内容混合平铺；
 - 带班号后缀的课程保留原班号作为课程内子目录（如 `高等数学/高等数学(A)/`、`几何与代数/几何与代数(B)/`），不把不同班号资料混在一起；
 - 各级 README 都显示最后更新时间：课程 README 列出来源与整体时间，分类 README 列出课程时间，`Course-Sharing/README.md` 列出分类时间，根自述给出全库最新时间。
 
@@ -159,6 +164,22 @@ python tool-chains/scripts/upload.py
 | [小猴偷米 PWA 版](https://github.com/HeraldStudio/herald-web) | 小猴偷米 PWA 版 | HeraldStudio | 9 | 2023-01-10 | Vue · 无许可证 |
 | [编译原理课程设计作业](https://github.com/Wolf-Tungsten/seu-compiler) | SEU 编译原理课程设计作业 | Wolf-Tungsten | 3 | 2022-07-07 | C++ · 无许可证 |
 <!-- END OPEN SOURCE INDEX -->
+
+## 工具、脚本与模板
+
+以下项目只做引用，不复制内容到本仓库：
+
+- [SEU-Master-LaTeX-Template](https://github.com/WCY-dt/SEU-Master-LaTeX-Template)：硕士论文 LaTeX 模板。
+- [SEU-Auth](https://github.com/Golevka2001/SEU-Auth)：新版身份认证登录流程参考。
+- [SEU-Beamer-Slide](https://github.com/TouchFishPioneer/SEU-Beamer-Slide)：东南大学 Beamer 幻灯片模板。
+- [seu-bachelor-thesis-2022](https://github.com/SuikaXhq/seu-bachelor-thesis-2022)：本科毕业设计 XeLaTeX 模板（GPL-3.0）。
+- [seu-handbook-skill](https://github.com/Andiii208/seu-handbook-skill)：大学生手册 Agent Skill（MIT）。
+- [seu_utils](https://github.com/harkerhand/seu_utils)：东南大学学生工具集合。
+
+## 常用网址
+
+- [seucseweb.github.io](https://seucseweb.github.io/)：计软智常用网址导航。
+
 
 ---
 
