@@ -6,6 +6,7 @@
     "bytes": 10113723236
   },
   "categories": [
+    "外国语",
     "教务处",
     "数学",
     "机械",
@@ -18,6 +19,23 @@
     "马院"
   ],
   "courses": [
+    {
+      "college": "外国语",
+      "name": "学术英语阅读",
+      "files": 24,
+      "bytes": 61903538,
+      "human_bytes": "59.0 MB",
+      "exts": {
+        ".pdf": 13,
+        ".docx": 7,
+        ".md": 2,
+        ".pptx": 2
+      },
+      "subdirs": [
+        "presentation",
+        "课文"
+      ]
+    },
     {
       "college": "教务处",
       "name": "共享计划门户",
@@ -1388,23 +1406,6 @@
       "subdirs": [
         "71115112_余泽晨",
         "zjd"
-      ]
-    },
-    {
-      "college": "通识",
-      "name": "学术英语阅读",
-      "files": 24,
-      "bytes": 61903538,
-      "human_bytes": "59.0 MB",
-      "exts": {
-        ".pdf": 13,
-        ".docx": 7,
-        ".md": 2,
-        ".pptx": 2
-      },
-      "subdirs": [
-        "presentation",
-        "课文"
       ]
     },
     {

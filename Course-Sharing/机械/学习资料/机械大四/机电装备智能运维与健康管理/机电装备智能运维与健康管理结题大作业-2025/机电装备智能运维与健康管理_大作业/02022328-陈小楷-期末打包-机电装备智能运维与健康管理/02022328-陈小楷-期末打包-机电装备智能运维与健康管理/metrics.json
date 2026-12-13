@@ -1,0 +1,7 @@
+{
+  "accuracy": 0.983957219251337,
+  "macro_f1": 0.9832406685144308,
+  "label_scheme": "binary",
+  "test_size": 0.2,
+  "seed": 42
+}

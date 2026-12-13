@@ -33,8 +33,9 @@
 | 能环 | 0 | — | [进入](Course-Sharing/能环/README.md) |
 | 马院 | 5 | 2024-02-20 | [进入](Course-Sharing/马院/README.md) |
 | 电气 | 6 | 2024-02-21 | [进入](Course-Sharing/电气/README.md) |
-| 通识 | 2 | 2024-02-20 | [进入](Course-Sharing/通识/README.md) |
+| 通识 | 1 | 2018-10-17 | [进入](Course-Sharing/通识/README.md) |
 | 教务处 | 5 | 2024-02-21 | [进入](Course-Sharing/教务处/README.md) |
+| 外国语 | 1 | 2024-02-20 | [进入](Course-Sharing/外国语/README.md) |
 
 ### 来源项目
 

@@ -8,12 +8,18 @@
   "source_git": "tool-chains/source-git",
   "last_update": "2025-06-30",
   "totals": {
-    "categories": 11,
+    "categories": 12,
     "courses": 88,
     "files": 6153,
     "bytes": 10113723236
   },
   "categories": [
+    {
+      "name": "外国语",
+      "courses": 1,
+      "files": 24,
+      "last_update": "2024-02-20"
+    },
     {
       "name": "教务处",
       "courses": 5,
@@ -70,9 +76,9 @@
     },
     {
       "name": "通识",
-      "courses": 2,
-      "files": 25,
-      "last_update": "2024-02-20"
+      "courses": 1,
+      "files": 1,
+      "last_update": "2018-10-17"
     },
     {
       "name": "马院",
@@ -114,6 +120,13 @@
     }
   ],
   "courses": [
+    {
+      "college": "外国语",
+      "name": "学术英语阅读",
+      "files": 24,
+      "bytes": 61903538,
+      "last_update": "2024-02-20"
+    },
     {
       "college": "教务处",
       "name": "共享计划门户",
@@ -680,13 +693,6 @@
       "files": 240,
       "bytes": 2518928,
       "last_update": "2019-10-24"
-    },
-    {
-      "college": "通识",
-      "name": "学术英语阅读",
-      "files": 24,
-      "bytes": 61903538,
-      "last_update": "2024-02-20"
     },
     {
       "college": "通识",

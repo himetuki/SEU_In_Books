@@ -69,6 +69,8 @@ jobs:
             slug: tongshi
           - category: 教务处
             slug: jiaowuchu
+          - category: 外国语
+            slug: waiguoyu
     steps:
       - name: Checkout category
         uses: actions/checkout@v4
