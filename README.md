@@ -167,25 +167,25 @@ python tool-chains/scripts/upload.py
 
 ## 其他未接入课程项目
 
-以下项目暂未复制内容到本仓库，仅在根自述保留出处链接。**README 中“欢迎分享/帮助”不等于许可证**；无许可证项目仍需作者明确授权后才能再分发。 下载失败或未完成的项目按决定不再重试，全部保留外链。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
+以下项目暂未入库，仅在根自述保留出处链接；后续可视情况接入。**README 中“欢迎分享/帮助”不等于许可证**，无许可证项目仍需作者明确授权后才能再分发。
 
-| 项目 | 许可 | 未接入原因 |
-| --- | --- | --- |
-| [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | README 欢迎分享；下载中断，按决定保留外链 |
-| [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | README 分享；体量大/下载中断，保留外链 |
-| [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | README 提供作业参考；下载包损坏未完成，保留外链 |
-| [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 课程课件，无许可证 |
-| [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | README 表示为参考资料；下载未完成，保留外链 |
-| [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | README 共享但部分材料限制传播；下载未完成，保留外链 |
-| [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | README 分享实验报告；下载未完成，保留外链 |
-| [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 个人课程内容，无许可证 |
-| [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 课程课件，无许可证 |
-| [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 个人归档，README 愿供参考；下载未完成，保留外链 |
-| [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 图形学实验，无许可证 |
-| [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT | README 明确“法学院禁止传播” |
-| [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 图形学实验/教程，无许可证 |
-| [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 无 README、无许可证 |
-| [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 无 README、无许可证 |
+| 项目 | 许可 | 状态 | 说明 |
+| --- | --- | --- | --- |
+| [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | 未入库 | README 欢迎分享，但无许可证 |
+| [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | 未入库 | README 分享，但无许可证 |
+| [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | 未入库 | README 提供作业参考，但无许可证 |
+| [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 未入库 | 课程课件，无许可证 |
+| [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | 未入库 | README 表示为参考资料，但无许可证 |
+| [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 未入库 | 共享课程资料，但部分材料 README 明确限制传播 |
+| [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | 未入库 | README 分享实验报告，但无许可证 |
+| [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 未入库 | 个人课程内容，无许可证 |
+| [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 未入库 | 课程课件，无许可证 |
+| [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 未入库 | 个人归档，README 愿供参考，但无许可证 |
+| [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 未入库 | 图形学实验，无许可证 |
+| [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT | 未入库 | README 明确“法学院禁止传播” |
+| [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 未入库 | 图形学实验/教程，无许可证 |
+| [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 未入库 | 无 README、无许可证 |
+| [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 未入库 | 无 README、无许可证 |
 
 ## 工具、脚本与模板
 
@@ -207,37 +207,37 @@ python tool-chains/scripts/upload.py
 
 ## 新增来源清单
 
-以下为本次评估的全部 27 项来源。**未落地不等于不引用**：未拉取的项目均在此保留出处链接，正文不复制内容；可拉取项已在对应分类落地。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
+以下为本次评估的全部 27 项来源。**未入库不等于不引用**：未入库项目均保留出处链接，正文不复制内容；可拉取项已在对应分类落地。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
 
 | 序号 | 项目 | 许可 | 状态 | 落位 / 引用位置 |
 | ---: | --- | --- | --- | --- |
 | 1 | [WCY-dt/SEU-CyberSecurity-courses](https://github.com/WCY-dt/SEU-CyberSecurity-courses) | MIT | 已落地 | 网安；研究生公共课→研究生院/公共课 |
-| 2 | [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | 未落地，仅引用 | 研究生院 |
+| 2 | [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | 未入库 | 研究生院 |
 | 3 | 第 1 项研究生部分 | — | 已移入研究生院 | 研究生院/公共课 |
 | 4 | [MoonOutCloudBack/SEUCSE_undergraduate_materials](https://github.com/MoonOutCloudBack/SEUCSE_undergraduate_materials) | MIT | 已落地 | 计软智 |
-| 5 | [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | 未落地，仅引用 | 计软智 |
+| 5 | [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | 未入库 | 计软智 |
 | 6 | [WCY-dt/SEU-Master-LaTeX-Template](https://github.com/WCY-dt/SEU-Master-LaTeX-Template) | 无 | 工具，仅引用 | 工具、脚本与模板 |
 | 7 | 工具与模板分类 | — | 空分类 | 工具与模板 |
 | 8 | [seucseweb.github.io](https://seucseweb.github.io/) | — | 网址，仅引用 | 常用网址 |
 | 9 | [Golevka2001/SEU-Auth](https://github.com/Golevka2001/SEU-Auth) | GPL-3.0 | 工具，仅引用 | 工具、脚本与模板 |
 | 10 | [TouchFishPioneer/SEU-Beamer-Slide](https://github.com/TouchFishPioneer/SEU-Beamer-Slide) | GPL-3.0 | 工具，仅引用 | 工具、脚本与模板 |
-| 11 | [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | 未落地，仅引用 | 计软智 |
-| 12 | [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 未落地，仅引用 | 研究生院 |
+| 11 | [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | 未入库 | 计软智 |
+| 12 | [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 未入库 | 研究生院 |
 | 13 | [SuikaXhq/seu-bachelor-thesis-2022](https://github.com/SuikaXhq/seu-bachelor-thesis-2022) | GPL-3.0 | 工具，仅引用 | 工具、脚本与模板 |
-| 14 | [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | 未落地，仅引用 | 网安 |
-| 15 | [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 未落地，仅引用 | 自动化 |
-| 16 | [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | 未落地，仅引用 | 自动化 |
+| 14 | [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | 未入库 | 网安 |
+| 15 | [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 未入库 | 自动化 |
+| 16 | [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | 未入库 | 自动化 |
 | 17 | [southernEast/SEU_553](https://github.com/southernEast/SEU_553) | 无 | 已落地 | 网安/SEU_553 |
-| 18 | [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 未落地，仅引用 | 计软智 |
+| 18 | [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 未入库 | 计软智 |
 | 19 | [Andiii208/seu-handbook-skill](https://github.com/Andiii208/seu-handbook-skill) | MIT / NOASSERTION | 工具，仅引用 | 工具、脚本与模板 |
-| 20 | [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 未落地，仅引用 | 研究生院/软件学院 |
+| 20 | [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 未入库 | 研究生院/软件学院 |
 | 21 | [harkerhand/seu_utils](https://github.com/harkerhand/seu_utils) | 无 | 工具，仅引用 | 工具、脚本与模板 |
-| 22 | [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 未落地，仅引用 | 电子与信息 |
-| 23 | [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 未落地，仅引用 | 计软智 |
-| 24 | [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT（README 禁止传播） | 未落地，仅引用 | 法学院 |
-| 25 | [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 未落地，仅引用 | 计软智 |
-| 26 | [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 未落地，仅引用 | 集成电路 |
-| 27 | [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 未落地，仅引用 | 计软智 |
+| 22 | [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 未入库 | 电子与信息 |
+| 23 | [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 未入库 | 计软智 |
+| 24 | [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT（README 禁止传播） | 未入库 | 法学院 |
+| 25 | [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 未入库 | 计软智 |
+| 26 | [taro3y6947/Integrated-Circuit-Academy-review-database](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无 | 未入库 | 集成电路 |
+| 27 | [open-courseware-cn/seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware) | 无 | 未入库 | 计软智 |
 
 > 第 24 项虽然标注 MIT，但上游 README 明确写有“法学院禁止传播”，因此只外链、不落地。
 
