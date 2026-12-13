@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag（留空自动生成 repo-YYYYMMDD-HHMMSS）"
+        description: "Release tag（留空自动生成 categories-YYYYMMDD-HHMMSS）"
         required: false
         type: string
 
@@ -16,55 +16,80 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  package:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 360
+    outputs:
+      tag: ${{ steps.meta.outputs.tag }}
     steps:
-      - name: Prepare tag
+      - name: Prepare tag and release
         id: meta
-        run: |
-          set -euo pipefail
-          tag="${{ inputs.tag }}"
-          if [ -z "$tag" ]; then
-            tag="repo-$(date -u +%Y%m%d-%H%M%S)"
-          fi
-          echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          echo "Release tag: $tag"
-
-      - name: Stream source archive and split
-        run: |
-          set -euo pipefail
-          tag="${{ steps.meta.outputs.tag }}"
-          curl -L --fail --retry 8 --retry-delay 5 \
-            "https://github.com/${GITHUB_REPOSITORY}/archive/refs/heads/${GITHUB_REF_NAME}.tar.gz" \
-            | split -b 1800M -d --additional-suffix=.part - "repo-${tag}.tar.gz.part-"
-          ls -lh "repo-${tag}.tar.gz.part-"*
-          sha256sum "repo-${tag}.tar.gz.part-"* > "repo-${tag}.SHA256SUMS"
-          {
-            echo "SEU-Sharing / SEU_In_Books repository snapshot"
-            echo "Tag: ${tag}"
-            echo "Commit: ${GITHUB_SHA}"
-            echo ""
-            echo "Assets are split parts of a tar.gz archive."
-            echo "Reassemble and extract:"
-            echo "  cat repo-${tag}.tar.gz.part-* > repo-${tag}.tar.gz"
-            echo "  sha256sum -c repo-${tag}.SHA256SUMS"
-            echo "  tar -xzf repo-${tag}.tar.gz"
-          } > "repo-${tag}.README.txt"
-
-      - name: Create release and upload parts
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag="${{ steps.meta.outputs.tag }}"
+          tag="${{ inputs.tag }}"
+          if [ -z "$tag" ]; then
+            tag="categories-$(date -u +%Y%m%d-%H%M%S)"
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
           gh release create "$tag" \
             --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" \
-            --title "Repository snapshot ${tag}" \
-            --notes "Automatic source archive packaged by GitHub Actions. Split into 1.8 GB parts; see the README asset for reassembly instructions."
-          gh release upload "$tag" \
+            --title "课程分类分发包 ${tag}" \
+            --notes "按授课分类分别打包；每个分类一个独立 7z 压缩包。网安/机械因单个分类超过 GitHub 2 GB 附件限制，使用 1.9 GB 分卷（仅该分类分卷，不是整仓分片）。"
+
+  package:
+    needs: prepare
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        category:
+          - 计软智
+          - 网安
+          - 电子与信息
+          - 物理
+          - 数学
+          - 机械
+          - 能环
+          - 马院
+          - 电气
+          - 通识
+          - 教务处
+    steps:
+      - name: Checkout category
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            Course-Sharing/${{ matrix.category }}
+
+      - name: Install 7z
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq p7zip-full
+
+      - name: Package category
+        env:
+          CATEGORY: ${{ matrix.category }}
+        run: |
+          set -euo pipefail
+          mkdir -p dist
+          # 每个分类一个独立 7z；超过 1.9 GB 时仅该分类自动分卷
+          7z a -t7z -mx=5 -v1900m "dist/${CATEGORY}.7z" "Course-Sharing/${CATEGORY}"
+          ls -lh dist
+          sha256sum dist/* > "dist/${CATEGORY}.SHA256SUMS"
+
+      - name: Upload category assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ needs.prepare.outputs.tag }}
+          CATEGORY: ${{ matrix.category }}
+        run: |
+          set -euo pipefail
+          gh release upload "$TAG" \
             --repo "$GITHUB_REPOSITORY" \
-            "repo-${tag}.tar.gz.part-"* \
-            "repo-${tag}.SHA256SUMS" \
-            "repo-${tag}.README.txt"
+            dist/*
