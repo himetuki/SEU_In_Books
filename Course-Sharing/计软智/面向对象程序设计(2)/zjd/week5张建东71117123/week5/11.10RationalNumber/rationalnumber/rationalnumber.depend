@@ -1,0 +1,18 @@
+# depslib dependency file v1.0
+1522604448 source:c:\users\kjero\desktop\week5\11.10rationalnumber\main.cpp
+	"RationalNumber.cpp"
+	<cstdlib>
+
+1522604696 c:\users\kjero\desktop\week5\11.10rationalnumber\rationalnumber.h
+	<iostream>
+
+1522605149 c:\users\kjero\desktop\week5\11.10rationalnumber\rationalnumber.cpp
+	"RationalNumber.h"
+	<cstdio>
+	<iomanip>
+
+1522604822 source:c:\users\kjero\desktop\week5\11.10rationalnumber\rationalnumber.cpp
+	"RationalNumber.h"
+	<cstdio>
+	<iomanip>
+

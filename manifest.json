@@ -10,8 +10,8 @@
   "totals": {
     "categories": 11,
     "courses": 87,
-    "files": 5172,
-    "bytes": 8056651485
+    "files": 5594,
+    "bytes": 8636266624
   },
   "categories": [
     {
@@ -23,25 +23,25 @@
     {
       "name": "数学",
       "courses": 11,
-      "files": 309,
+      "files": 343,
       "last_update": "2024-02-20"
     },
     {
       "name": "机械",
       "courses": 10,
-      "files": 372,
+      "files": 386,
       "last_update": "2024-02-21"
     },
     {
       "name": "物理",
       "courses": 3,
-      "files": 143,
+      "files": 142,
       "last_update": "2024-02-21"
     },
     {
       "name": "电子与信息",
       "courses": 27,
-      "files": 596,
+      "files": 648,
       "last_update": "2023-03-20"
     },
     {
@@ -65,7 +65,7 @@
     {
       "name": "计软智",
       "courses": 13,
-      "files": 536,
+      "files": 859,
       "last_update": "2023-08-12"
     },
     {
@@ -132,7 +132,7 @@
       "college": "教务处",
       "name": "来源说明",
       "files": 25,
-      "bytes": 2381668,
+      "bytes": 2381581,
       "last_update": "2024-02-21"
     },
     {
@@ -194,8 +194,8 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 22,
-      "bytes": 62861167,
+      "files": 58,
+      "bytes": 72317506,
       "last_update": "2024-02-20"
     },
     {
@@ -208,8 +208,8 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 58,
-      "bytes": 74106566,
+      "files": 56,
+      "bytes": 68004015,
       "last_update": "2024-02-20"
     },
     {
@@ -229,8 +229,8 @@
     {
       "college": "机械",
       "name": "制造基础实践",
-      "files": 64,
-      "bytes": 128790170,
+      "files": 63,
+      "bytes": 106072202,
       "last_update": "2024-02-20"
     },
     {
@@ -250,15 +250,15 @@
     {
       "college": "机械",
       "name": "工程材料及成形",
-      "files": 8,
-      "bytes": 312193267,
+      "files": 12,
+      "bytes": 556016159,
       "last_update": "2024-02-20"
     },
     {
       "college": "机械",
       "name": "工程流体力学",
-      "files": 37,
-      "bytes": 92592474,
+      "files": 42,
+      "bytes": 409155811,
       "last_update": "2024-02-21"
     },
     {
@@ -278,8 +278,8 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 95,
-      "bytes": 477398184,
+      "files": 101,
+      "bytes": 477527996,
       "last_update": "2024-02-20"
     },
     {
@@ -306,8 +306,8 @@
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 19,
-      "bytes": 34945998,
+      "files": 18,
+      "bytes": 34864446,
       "last_update": "2024-02-21"
     },
     {
@@ -348,8 +348,8 @@
     {
       "college": "电子与信息",
       "name": "信息通信网络概论",
-      "files": 14,
-      "bytes": 79337984,
+      "files": 53,
+      "bytes": 115961763,
       "last_update": "2020-09-30"
     },
     {
@@ -439,8 +439,8 @@
     {
       "college": "电子与信息",
       "name": "电子器件",
-      "files": 2,
-      "bytes": 25482816,
+      "files": 9,
+      "bytes": 25530817,
       "last_update": "2023-03-20"
     },
     {
@@ -467,8 +467,8 @@
     {
       "college": "电子与信息",
       "name": "电磁场理论",
-      "files": 50,
-      "bytes": 34439655,
+      "files": 56,
+      "bytes": 33900578,
       "last_update": "2023-03-20"
     },
     {
@@ -607,8 +607,8 @@
     {
       "college": "计软智",
       "name": "微机原理",
-      "files": 29,
-      "bytes": 146250896,
+      "files": 31,
+      "bytes": 146309401,
       "last_update": "2023-03-20"
     },
     {
@@ -628,22 +628,22 @@
     {
       "college": "计软智",
       "name": "数据结构",
-      "files": 49,
-      "bytes": 93736267,
+      "files": 109,
+      "bytes": 93837822,
       "last_update": "2019-10-24"
     },
     {
       "college": "计软智",
       "name": "算法分析与设计",
-      "files": 7,
-      "bytes": 9066019,
+      "files": 38,
+      "bytes": 9106840,
       "last_update": "2019-10-24"
     },
     {
       "college": "计软智",
       "name": "计算机组成原理",
-      "files": 72,
-      "bytes": 93252935,
+      "files": 77,
+      "bytes": 93256422,
       "last_update": "2020-09-30"
     },
     {
@@ -656,8 +656,8 @@
     {
       "college": "计软智",
       "name": "软件工程",
-      "files": 2,
-      "bytes": 11139614,
+      "files": 9,
+      "bytes": 12432929,
       "last_update": "2019-10-24"
     },
     {
@@ -670,8 +670,8 @@
     {
       "college": "计软智",
       "name": "面向对象程序设计(2)",
-      "files": 22,
-      "bytes": 1604397,
+      "files": 240,
+      "bytes": 2518928,
       "last_update": "2019-10-24"
     },
     {
