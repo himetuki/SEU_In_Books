@@ -1,0 +1,10 @@
+# 默认维护者
+* @himetuki
+
+# 工具链、自动化与元数据：改动需维护者审核
+/tool-chains/scripts/   @himetuki
+/.github/               @himetuki
+/tool-chains/data/      @himetuki
+/tool-chains/docs/      @himetuki
+
+# 课程资料目录由 PR 作者与维护者共同确认

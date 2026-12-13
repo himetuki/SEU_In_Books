@@ -1,0 +1,127 @@
+{
+  "source": "https://github.com/zjdx1998/seucourseshare",
+  "extracted_at": "2026-12-13T10:09:53.181834+08:00",
+  "method": "逐分支 git fetch --depth 1（仅最新提交）；git cat-file --batch 读取原始 blob 到 <branch>/",
+  "branches": [
+    {
+      "name": "04-信息科学与工程学院",
+      "commit": "b4c825efcb35b7fc27a039dbdd679520676c9edb",
+      "files": 409,
+      "bytes": 404908468,
+      "renames": []
+    },
+    {
+      "name": "09-计算机科学与工程学院",
+      "commit": "8f514f7be4e186fd9f2d2b3421fd6dcd352883b0",
+      "files": 1,
+      "bytes": 764,
+      "renames": []
+    },
+    {
+      "name": "57-网络空间安全学院",
+      "commit": "5786d81a86c940ba3c52ab016d0c1c79dd7de824",
+      "files": 3007,
+      "bytes": 2963329696,
+      "renames": [
+        {
+          "from": "参考书籍/程序语言/计算机网络/TCP:IP详解卷一/TCP-IP详解卷1：协议.pdf",
+          "to": "参考书籍/程序语言/计算机网络/TCP_IP详解卷一/TCP-IP详解卷1：协议.pdf"
+        },
+        {
+          "from": "参考书籍/程序语言/计算机网络/TCP:IP详解卷一/TCPIP Illustrated, Volume 1.pdf",
+          "to": "参考书籍/程序语言/计算机网络/TCP_IP详解卷一/TCPIP Illustrated, Volume 1.pdf"
+        }
+      ]
+    },
+    {
+      "name": "71-软件学院",
+      "commit": "badacc4875cc6c62ca3475ece02240c8fe33c8bf",
+      "files": 331,
+      "bytes": 344419512,
+      "renames": []
+    },
+    {
+      "name": "master",
+      "commit": "ac18d65aafbcee7bf3b863b00bebd52181a63a2e",
+      "files": 5,
+      "bytes": 811128,
+      "renames": []
+    },
+    {
+      "name": "大类通识基础(数学)",
+      "commit": "4db0458483240248249608917a0ff281e5c39451",
+      "files": 18,
+      "bytes": 148341216,
+      "renames": []
+    },
+    {
+      "name": "大类通识基础(物理)",
+      "commit": "545baf0dfe3dc614de46e46cfe5e9154abcd5824",
+      "files": 15,
+      "bytes": 108203468,
+      "renames": []
+    },
+    {
+      "name": "校级竞赛类",
+      "commit": "b06cecdc136017aced50f7d54ff91c1dca968961",
+      "files": 1,
+      "bytes": 1833,
+      "renames": []
+    },
+    {
+      "name": "转专业专栏",
+      "commit": "b4e5a69ae53c3000abf6e50858d0003825e7e959",
+      "files": 3,
+      "bytes": 1099734,
+      "renames": []
+    },
+    {
+      "name": "选修",
+      "commit": "b06cecdc136017aced50f7d54ff91c1dca968961",
+      "files": 1,
+      "bytes": 1833,
+      "renames": []
+    }
+  ],
+  "conflicts": {
+    "ascii_colon_renamed_to_underscore": [
+      {
+        "branch": "57-网络空间安全学院",
+        "from": "参考书籍/程序语言/计算机网络/TCP:IP详解卷一/TCP-IP详解卷1：协议.pdf",
+        "to": "参考书籍/程序语言/计算机网络/TCP_IP详解卷一/TCP-IP详解卷1：协议.pdf"
+      },
+      {
+        "branch": "57-网络空间安全学院",
+        "from": "参考书籍/程序语言/计算机网络/TCP:IP详解卷一/TCPIP Illustrated, Volume 1.pdf",
+        "to": "参考书籍/程序语言/计算机网络/TCP_IP详解卷一/TCPIP Illustrated, Volume 1.pdf"
+      }
+    ],
+    "case_only_collisions": [],
+    "unresolved_submodules": [
+      {
+        "branch": "71-软件学院",
+        "path": "branch",
+        "commit": "d9844589b7292d3e750ebbb231930f8663567608"
+      }
+    ],
+    "long_paths": {
+      "max_relative_length": 242,
+      "over_240": 1,
+      "long_paths_enabled": true
+    },
+    "ascii_colon_renamed_directories": [
+      {
+        "branch": "57-网络空间安全学院",
+        "from": "参考书籍/程序语言/计算机网络/TCP:IP详解卷一",
+        "to": "参考书籍/程序语言/计算机网络/TCP_IP详解卷一",
+        "reason": "ASCII 冒号在 Windows 文件名中非法；仅替换目录名，目录内文件内容与文件名（除父路径）不变"
+      }
+    ]
+  },
+  "totals": {
+    "branches": 10,
+    "files": 3791,
+    "bytes": 3971117652,
+    "unresolved_submodules": 1
+  }
+}

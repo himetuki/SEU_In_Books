@@ -1,0 +1,30 @@
+# 调研元数据与临时文件，不入库
+.tmp/
+
+# 脚本缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 贡献临时目录（上传中转区；只保留占位文件）
+upload/*
+!upload/.gitkeep
+
+# 本地临时文件
+*.log
+*.bak
+
+# 系统垃圾文件
+Thumbs.db
+Desktop.ini
+.DS_Store
+ehthumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+
+# 源仓库 Git 历史仅本地保留，不推送
+/tool-chains/source-git/

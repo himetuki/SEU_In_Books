@@ -1,0 +1,66 @@
+name: 贡献资料
+description: 提交一份东南大学课程资料（不熟悉 Git 也可以用这个表单）
+title: "[贡献] "
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢贡献！提交前请先阅读 [CONTRIBUTING.md](https://github.com/himetuki/SEU-Sharing/blob/master/CONTRIBUTING.md)。
+        如果资料可以公开分享，维护者会协助放入仓库；请勿提交付费课程、盗版教材或个人隐私内容。
+
+  - type: input
+    id: course
+    attributes:
+      label: 课程 / 资料目录
+      description: 例如“信号与系统”“工科数分”“C++”
+      placeholder: 信号与系统
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 资料类型
+      options:
+        - 试卷
+        - 课件
+        - 作业
+        - 实验
+        - 复习
+        - 教材
+        - 笔记
+        - 其他
+    validations:
+      required: true
+
+  - type: input
+    id: year
+    attributes:
+      label: 年份 / 学期（可选）
+      placeholder: 2024 春
+
+  - type: input
+    id: link
+    attributes:
+      label: 资料链接
+      description: 网盘链接、GitHub 链接或附件说明；大文件请用网盘
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: 内容说明
+      description: 资料包含什么、来源、是否允许公开分享
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: license
+    attributes:
+      label: 授权确认
+      options:
+        - label: 我确认该资料可以公开分享，且不包含付费课程、盗版教材或个人隐私
+          required: true

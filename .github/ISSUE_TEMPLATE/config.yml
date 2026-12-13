@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 贡献指南
+    url: https://github.com/himetuki/SEU-Sharing/blob/master/CONTRIBUTING.md
+    about: 提交资料前请先阅读贡献指南
+  - name: 讨论区 / 提问
+    url: https://github.com/himetuki/SEU-Sharing/issues
+    about: 不确定如何贡献时，先开一个 issue 询问

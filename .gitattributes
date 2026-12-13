@@ -1,0 +1,52 @@
+# 本仓库以“原样归档”为优先：默认禁止 Git 做换行转换，保留原始字节
+* -text
+
+# 文本类仍按文本 diff，但不转换换行
+*.md    diff
+*.txt   diff
+*.py    diff
+*.yml   diff
+*.yaml  diff
+*.json  diff
+*.ts    diff
+*.js    diff
+*.c     diff
+*.h     diff
+*.cpp   diff
+*.hpp   diff
+*.tex   diff
+*.bib   diff
+
+# 二进制资料：禁止文本 diff
+*.pdf  binary
+*.doc  binary
+*.docx binary
+*.ppt  binary
+*.pptx binary
+*.xls  binary
+*.xlsx binary
+*.zip  binary
+*.rar  binary
+*.7z   binary
+*.tar  binary
+*.gz   binary
+*.bz2  binary
+*.xz   binary
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.bmp  binary
+*.ico  binary
+*.mp4  binary
+*.mkv  binary
+*.avi  binary
+*.mov  binary
+*.mp3  binary
+*.wav  binary
+*.flac binary
+*.ttf  binary
+*.otf  binary
+*.woff binary
+*.woff2 binary
+*.eot  binary
