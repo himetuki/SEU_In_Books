@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 87,
-    "files": 5167,
-    "bytes": 8056291883
+    "files": 5594,
+    "bytes": 8636266624
   },
   "categories": [
     "教务处",
@@ -47,7 +47,7 @@
       "college": "教务处",
       "name": "来源说明",
       "files": 25,
-      "bytes": 2381634,
+      "bytes": 2381581,
       "human_bytes": "2.3 MB",
       "exts": {
         ".md": 15,
@@ -178,15 +178,17 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 22,
-      "bytes": 62861167,
-      "human_bytes": "59.9 MB",
+      "files": 58,
+      "bytes": 72317506,
+      "human_bytes": "69.0 MB",
       "exts": {
-        ".pdf": 20,
-        ".md": 1,
-        ".zip": 1
+        ".pdf": 43,
+        ".doc": 14,
+        ".md": 1
       },
-      "subdirs": []
+      "subdirs": [
+        "概率论试卷集"
+      ]
     },
     {
       "college": "数学",
@@ -205,9 +207,9 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 58,
-      "bytes": 74106566,
-      "human_bytes": "70.7 MB",
+      "files": 56,
+      "bytes": 68004015,
+      "human_bytes": "64.9 MB",
       "exts": {
         ".pdf": 39,
         ".xmind": 6,
@@ -215,7 +217,6 @@
         ".jpg": 3,
         ".doc": 2,
         ".docx": 2,
-        ".zip": 2,
         ".md": 1
       },
       "subdirs": [
@@ -256,9 +257,9 @@
     {
       "college": "机械",
       "name": "制造基础实践",
-      "files": 64,
-      "bytes": 128790170,
-      "human_bytes": "122.8 MB",
+      "files": 63,
+      "bytes": 106072202,
+      "human_bytes": "101.2 MB",
       "exts": {
         ".sldprt": 34,
         ".jpg": 9,
@@ -266,8 +267,7 @@
         ".png": 6,
         ".sldasm": 3,
         ".docx": 2,
-        ".ppt": 1,
-        ".zip": 1
+        ".ppt": 1
       },
       "subdirs": [
         "装配体"
@@ -308,11 +308,15 @@
     {
       "college": "机械",
       "name": "工程材料及成形",
-      "files": 8,
-      "bytes": 312193267,
-      "human_bytes": "297.7 MB",
+      "files": 12,
+      "bytes": 556016159,
+      "human_bytes": "530.3 MB",
       "exts": {
         ".pptx": 7,
+        ".001": 1,
+        ".002": 1,
+        ".003": 1,
+        ".md": 1,
         ".xmind": 1
       },
       "subdirs": [
@@ -322,14 +326,17 @@
     {
       "college": "机械",
       "name": "工程流体力学",
-      "files": 37,
-      "bytes": 92592474,
-      "human_bytes": "88.3 MB",
+      "files": 42,
+      "bytes": 409155811,
+      "human_bytes": "390.2 MB",
       "exts": {
         ".pdf": 30,
+        ".001": 2,
+        ".002": 2,
         ".docx": 2,
         ".png": 2,
         ".avi": 1,
+        ".md": 1,
         ".pptx": 1,
         ".xmind": 1
       },
@@ -367,21 +374,22 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 90,
-      "bytes": 477038616,
-      "human_bytes": "454.9 MB",
+      "files": 101,
+      "bytes": 477527996,
+      "human_bytes": "455.4 MB",
       "exts": {
-        ".pdf": 52,
-        ".dwg": 14,
+        ".pdf": 56,
+        ".dwg": 17,
         ".sldprt": 7,
         ".jpg": 6,
         ".ppt": 5,
+        ".bak": 3,
+        ".log": 2,
         ".doc": 1,
         ".docx": 1,
         ".sldasm": 1,
         ".url": 1,
-        ".xmind": 1,
-        ".zip": 1
+        ".xmind": 1
       },
       "subdirs": [
         "作业",
@@ -454,14 +462,13 @@
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 19,
-      "bytes": 34945998,
-      "human_bytes": "33.3 MB",
+      "files": 18,
+      "bytes": 34864446,
+      "human_bytes": "33.2 MB",
       "exts": {
         ".jpg": 10,
         ".pdf": 4,
-        ".svg": 4,
-        ".zip": 1
+        ".svg": 4
       },
       "subdirs": [
         "太阳能电池实验曲线图",
@@ -549,17 +556,18 @@
     {
       "college": "电子与信息",
       "name": "信息通信网络概论",
-      "files": 14,
-      "bytes": 79337984,
-      "human_bytes": "75.7 MB",
+      "files": 53,
+      "bytes": 115961763,
+      "human_bytes": "110.6 MB",
       "exts": {
+        ".ppt": 40,
         ".png": 8,
         ".pdf": 3,
-        ".7z": 1,
         ".docx": 1,
         ".py": 1
       },
       "subdirs": [
+        "《计算机网络》国防科大PPT",
         "试卷"
       ]
     },
@@ -733,14 +741,16 @@
     {
       "college": "电子与信息",
       "name": "电子器件",
-      "files": 2,
-      "bytes": 25482816,
+      "files": 9,
+      "bytes": 25530817,
       "human_bytes": "24.3 MB",
       "exts": {
-        ".pdf": 1,
-        ".zip": 1
+        ".jpg": 8,
+        ".pdf": 1
       },
-      "subdirs": []
+      "subdirs": [
+        "半开卷整理"
+      ]
     },
     {
       "college": "电子与信息",
@@ -791,18 +801,19 @@
     {
       "college": "电子与信息",
       "name": "电磁场理论",
-      "files": 50,
-      "bytes": 34439655,
-      "human_bytes": "32.8 MB",
+      "files": 56,
+      "bytes": 33900578,
+      "human_bytes": "32.3 MB",
       "exts": {
         ".pdf": 47,
+        ".swf": 7,
         ".docx": 1,
-        ".md": 1,
-        ".zip": 1
+        ".md": 1
       },
       "subdirs": [
         "exam",
         "homework",
+        "动画",
         "课件"
       ]
     },
@@ -1156,16 +1167,16 @@
     {
       "college": "计软智",
       "name": "微机原理",
-      "files": 29,
-      "bytes": 146250896,
+      "files": 31,
+      "bytes": 146309401,
       "human_bytes": "139.5 MB",
       "exts": {
-        ".pdf": 26,
-        ".md": 2,
-        ".rar": 1
+        ".pdf": 29,
+        ".md": 2
       },
       "subdirs": [
-        "exam"
+        "exam",
+        "微机试卷"
       ]
     },
     {
@@ -1195,16 +1206,18 @@
     {
       "college": "计软智",
       "name": "数据结构",
-      "files": 49,
-      "bytes": 93736267,
-      "human_bytes": "89.4 MB",
+      "files": 109,
+      "bytes": 93837822,
+      "human_bytes": "89.5 MB",
       "exts": {
+        ".cpp": 32,
+        ".h": 19,
         ".pptx": 19,
+        ".docx": 16,
         ".pdf": 13,
         ".jpg": 7,
-        ".zip": 7,
         ".ppt": 2,
-        ".docx": 1
+        ".xlsx": 1
       },
       "subdirs": [
         "作业",
@@ -1216,13 +1229,15 @@
     {
       "college": "计软智",
       "name": "算法分析与设计",
-      "files": 7,
-      "bytes": 9066019,
-      "human_bytes": "8.6 MB",
+      "files": 38,
+      "bytes": 9106840,
+      "human_bytes": "8.7 MB",
       "exts": {
-        ".zip": 5,
-        ".pdf": 1,
-        ".tex": 1
+        ".h": 14,
+        ".cpp": 8,
+        ".txt": 8,
+        ".pdf": 6,
+        ".tex": 2
       },
       "subdirs": [
         "作业"
@@ -1231,21 +1246,21 @@
     {
       "college": "计软智",
       "name": "计算机组成原理",
-      "files": 72,
-      "bytes": 93252935,
+      "files": 77,
+      "bytes": 93256422,
       "human_bytes": "88.9 MB",
       "exts": {
         ".pdf": 32,
         ".pptx": 12,
+        ".jpg": 11,
         ".ppt": 10,
-        ".jpg": 7,
+        ".png": 5,
         ".doc": 4,
-        ".docx": 3,
-        ".png": 3,
-        ".zip": 1
+        ".docx": 3
       },
       "subdirs": [
         "ppt",
+        "计算机系统组成期末考试试卷及题型",
         "计组复习",
         "课件"
       ]
@@ -1272,14 +1287,17 @@
     {
       "college": "计软智",
       "name": "软件工程",
-      "files": 2,
-      "bytes": 11139614,
-      "human_bytes": "10.6 MB",
+      "files": 9,
+      "bytes": 12432929,
+      "human_bytes": "11.9 MB",
       "exts": {
-        ".pptx": 1,
-        ".rar": 1
+        ".pdf": 7,
+        ".ppt": 1,
+        ".pptx": 1
       },
-      "subdirs": []
+      "subdirs": [
+        "软件工程导论"
+      ]
     },
     {
       "college": "计软智",
@@ -1307,11 +1325,21 @@
     {
       "college": "计软智",
       "name": "面向对象程序设计(2)",
-      "files": 22,
-      "bytes": 1604397,
-      "human_bytes": "1.5 MB",
+      "files": 240,
+      "bytes": 2518928,
+      "human_bytes": "2.4 MB",
       "exts": {
-        ".zip": 22
+        ".java": 125,
+        ".cpp": 46,
+        "(无扩展名)": 30,
+        ".h": 29,
+        ".txt": 3,
+        ".o": 2,
+        ".bat": 1,
+        ".cbp": 1,
+        ".depend": 1,
+        ".jar": 1,
+        ".layout": 1
       },
       "subdirs": [
         "71115112_余泽晨",
