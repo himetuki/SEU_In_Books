@@ -68,11 +68,13 @@ def is_hidden(name: str) -> bool:
 
 
 def iter_course_files(course_dir: Path):
-    """遍历一个课程目录下的所有文件（跳过隐藏文件/目录）。"""
+    """遍历一个课程目录下的所有文件（跳过隐藏文件/目录与本地临时文件）。"""
     for dirpath, dirnames, filenames in os.walk(course_dir):
         dirnames[:] = [d for d in dirnames if not is_hidden(d)]
         for filename in filenames:
             if is_hidden(filename):
+                continue
+            if filename.lower().endswith((".bak", ".log")):
                 continue
             yield Path(dirpath) / filename
 
