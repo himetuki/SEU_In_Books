@@ -1,0 +1,591 @@
+{
+  "workspace": "E:\\22600\\Agent\\ForALL\\SEU-Sharing",
+  "layout_rule": "Course-Sharing/<授课学院>/<课程>/<资料>；课程内不设仓库名子目录；带班号课程保留班号子目录",
+  "generated_at": "2026-12-13",
+  "course_root": "Course-Sharing",
+  "source_archive": "Course-Sharing/教务处/来源说明",
+  "last_update": "2024-02-21",
+  "totals": {
+    "categories": 11,
+    "courses": 69,
+    "files": 4537,
+    "bytes": 5092765737
+  },
+  "categories": [
+    {
+      "name": "数学",
+      "courses": 10,
+      "files": 216,
+      "last_update": "2023-03-20"
+    },
+    {
+      "name": "教务处",
+      "courses": 5,
+      "files": 66,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "机械",
+      "courses": 2,
+      "files": 47,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "物理",
+      "courses": 3,
+      "files": 95,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "电子与信息",
+      "courses": 27,
+      "files": 596,
+      "last_update": "2023-03-20"
+    },
+    {
+      "name": "电气",
+      "courses": 2,
+      "files": 26,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "网安",
+      "courses": 5,
+      "files": 2936,
+      "last_update": "2020-09-30"
+    },
+    {
+      "name": "能环",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "计软智",
+      "courses": 13,
+      "files": 536,
+      "last_update": "2023-08-12"
+    },
+    {
+      "name": "通识",
+      "courses": 1,
+      "files": 1,
+      "last_update": "2018-10-17"
+    },
+    {
+      "name": "马院",
+      "courses": 1,
+      "files": 18,
+      "last_update": "2023-03-20"
+    }
+  ],
+  "sources": [
+    {
+      "name": "preminstrel/awesome-seu",
+      "url": "https://github.com/preminstrel/awesome-seu",
+      "archive": "Course-Sharing/教务处/来源说明/awesome-seu",
+      "last_update": "2023-03-20"
+    },
+    {
+      "name": "himetuki/SEU_In_Books",
+      "url": "https://github.com/himetuki/SEU_In_Books",
+      "archive": "Course-Sharing/教务处/来源说明/SEU_In_Books",
+      "last_update": "2024-02-21",
+      "branches": 3
+    },
+    {
+      "name": "zjdx1998/seucourseshare",
+      "url": "https://github.com/zjdx1998/seucourseshare",
+      "archive": "Course-Sharing/教务处/来源说明/seucourseshare",
+      "last_update": "2020-09-30",
+      "branches": 10
+    }
+  ],
+  "courses": [
+    {
+      "college": "数学",
+      "name": "几何与代数",
+      "files": 7,
+      "bytes": 2920004,
+      "last_update": "2018-10-18"
+    },
+    {
+      "college": "数学",
+      "name": "几何与代数实验",
+      "files": 3,
+      "bytes": 1271383,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "数学",
+      "name": "工科数分",
+      "files": 91,
+      "bytes": 150924756,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "数学",
+      "name": "数学建模",
+      "files": 25,
+      "bytes": 3064910,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "数学",
+      "name": "数学物理方法",
+      "files": 28,
+      "bytes": 9819953,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "数学",
+      "name": "概率论",
+      "files": 12,
+      "bytes": 51717012,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "数学",
+      "name": "线性代数",
+      "files": 23,
+      "bytes": 27061321,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "数学",
+      "name": "计算方法",
+      "files": 16,
+      "bytes": 37701739,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "数学",
+      "name": "高等数学",
+      "files": 9,
+      "bytes": 145419601,
+      "last_update": "2018-10-18"
+    },
+    {
+      "college": "数学",
+      "name": "高等数学实验",
+      "files": 2,
+      "bytes": 1354733,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "教务处",
+      "name": "共享计划门户",
+      "files": 5,
+      "bytes": 811128,
+      "last_update": "2019-07-18"
+    },
+    {
+      "college": "教务处",
+      "name": "培养方案",
+      "files": 33,
+      "bytes": 9187035,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "教务处",
+      "name": "来源说明",
+      "files": 24,
+      "bytes": 2378562,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "教务处",
+      "name": "竞赛栏",
+      "files": 1,
+      "bytes": 1833,
+      "last_update": "2018-10-17"
+    },
+    {
+      "college": "教务处",
+      "name": "转专业栏",
+      "files": 3,
+      "bytes": 1099734,
+      "last_update": "2019-05-07"
+    },
+    {
+      "college": "机械",
+      "name": "工程流体力学",
+      "files": 15,
+      "bytes": 22447633,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "机械",
+      "name": "机械原理",
+      "files": 32,
+      "bytes": 12309584,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "物理",
+      "name": "大学物理",
+      "files": 64,
+      "bytes": 155543052,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "物理",
+      "name": "大学物理实验",
+      "files": 15,
+      "bytes": 34593327,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "物理",
+      "name": "现代光学基础",
+      "files": 16,
+      "bytes": 26299386,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "MATLAB实践",
+      "files": 69,
+      "bytes": 1712872,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "VLSI基础",
+      "files": 20,
+      "bytes": 14035131,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "信号与系统",
+      "files": 21,
+      "bytes": 61024931,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "信号与系统实验",
+      "files": 5,
+      "bytes": 1637124,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "信息通信网络概论",
+      "files": 14,
+      "bytes": 79337984,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "半导体物理基础",
+      "files": 28,
+      "bytes": 97663666,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "固体物理基础",
+      "files": 9,
+      "bytes": 12552015,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "实验报告模板",
+      "files": 2,
+      "bytes": 425783,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字模拟集成电路课程设计",
+      "files": 7,
+      "bytes": 1965594,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字电路",
+      "files": 29,
+      "bytes": 106033043,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字通信",
+      "files": 7,
+      "bytes": 8867211,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字集成电路设计",
+      "files": 24,
+      "bytes": 47449559,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "无线通讯模拟集成电路设计研讨课（全英文）",
+      "files": 21,
+      "bytes": 40614259,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "模拟电路",
+      "files": 14,
+      "bytes": 31168583,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "模拟电路实验",
+      "files": 138,
+      "bytes": 58861931,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "生产实习",
+      "files": 3,
+      "bytes": 17209342,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子信息新生研讨课",
+      "files": 2,
+      "bytes": 1260676,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子器件",
+      "files": 2,
+      "bytes": 25482816,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子器件可靠性",
+      "files": 3,
+      "bytes": 16080140,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子电路综合实验",
+      "files": 34,
+      "bytes": 13225301,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子线路基础",
+      "files": 1,
+      "bytes": 7274592,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电磁场理论",
+      "files": 50,
+      "bytes": 34439655,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电路基础",
+      "files": 5,
+      "bytes": 4973150,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "电路实验",
+      "files": 9,
+      "bytes": 7863009,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "通信原理",
+      "files": 38,
+      "bytes": 90153642,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电子与信息",
+      "name": "通信电子线路",
+      "files": 14,
+      "bytes": 16692395,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "电子与信息",
+      "name": "集成电路CAD",
+      "files": 27,
+      "bytes": 44395797,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "电气",
+      "name": "电工电子学（下）",
+      "files": 2,
+      "bytes": 1571996,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "电气",
+      "name": "电工电子学（下）实验",
+      "files": 24,
+      "bytes": 35734522,
+      "last_update": "2024-02-21"
+    },
+    {
+      "college": "网安",
+      "name": "信息安全",
+      "files": 15,
+      "bytes": 107281661,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "网安",
+      "name": "参考书籍",
+      "files": 2915,
+      "bytes": 2745074753,
+      "last_update": "2019-08-08"
+    },
+    {
+      "college": "网安",
+      "name": "网络空间安全数学基础I",
+      "files": 3,
+      "bytes": 436649,
+      "last_update": "2019-08-08"
+    },
+    {
+      "college": "网安",
+      "name": "网络空间安全数学基础II",
+      "files": 1,
+      "bytes": 1771329,
+      "last_update": "2019-08-08"
+    },
+    {
+      "college": "网安",
+      "name": "语言课程设计",
+      "files": 2,
+      "bytes": 3662891,
+      "last_update": "2019-08-08"
+    },
+    {
+      "college": "计软智",
+      "name": "C++",
+      "files": 173,
+      "bytes": 140348572,
+      "last_update": "2023-08-12"
+    },
+    {
+      "college": "计软智",
+      "name": "IO实验",
+      "files": 46,
+      "bytes": 1859844,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "UML",
+      "files": 29,
+      "bytes": 24552461,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "微机原理",
+      "files": 29,
+      "bytes": 146250896,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "计软智",
+      "name": "微机实验",
+      "files": 4,
+      "bytes": 13994184,
+      "last_update": "2023-03-20"
+    },
+    {
+      "college": "计软智",
+      "name": "操作系统",
+      "files": 5,
+      "bytes": 825776,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "数据结构",
+      "files": 49,
+      "bytes": 93736267,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "算法分析与设计",
+      "files": 7,
+      "bytes": 9066019,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "计算机组成原理",
+      "files": 72,
+      "bytes": 93252935,
+      "last_update": "2020-09-30"
+    },
+    {
+      "college": "计软智",
+      "name": "计算机网络",
+      "files": 30,
+      "bytes": 110254774,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "软件工程",
+      "files": 2,
+      "bytes": 11139614,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "软件结构与体系设计",
+      "files": 68,
+      "bytes": 1303230,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "计软智",
+      "name": "面向对象程序设计(2)",
+      "files": 22,
+      "bytes": 1604397,
+      "last_update": "2019-10-24"
+    },
+    {
+      "college": "通识",
+      "name": "选修",
+      "files": 1,
+      "bytes": 1833,
+      "last_update": "2018-10-17"
+    },
+    {
+      "college": "马院",
+      "name": "毛概",
+      "files": 18,
+      "bytes": 10714247,
+      "last_update": "2023-03-20"
+    }
+  ],
+  "toolchains": "tool-chains",
+  "source_git": "tool-chains/source-git"
+}

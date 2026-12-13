@@ -1,0 +1,178 @@
+# 📚 SEU-Sharing 东南大学课程资料共享
+
+> 东南大学课程资料与开源项目索引，参考 [FDU-Sharing](https://github.com/victkk/FDU-Sharing) 的多人贡献机制。
+
+本项目按“授课学院 → 课程”整理东南大学的学习资料、试卷、复习笔记与实验代码，并提供上传脚本、目录索引和贡献流程。课程资料位于 `Course-Sharing/`，项目工具链位于工作区根目录。
+
+---
+
+## 目录说明
+
+| 路径 | 内容 | 最后更新 |
+| --- | --- | --- |
+| `Course-Sharing/` | 课程资料，按授课学院 → 课程组织 | 2024-02-21 |
+| `Course-Sharing/教务处/来源说明/` | 来源仓库 README、许可证、图片、分支说明 | 2024-02-21 |
+| `tool-chains/source-git/` | 来源仓库 `.git` 历史归档（仅本地保留，不推送） | 2024-02-21 |
+| `tool-chains/scripts/` | 上传、索引、校验与 PR 辅助脚本 | — |
+| `tool-chains/data/` | 课程清单与开源项目索引数据 | — |
+| `tool-chains/docs/` | 工作流、命名、贡献指南、整理方案与迁移报告 | — |
+| `AGENTS.md` | 协作者与 AI Agent 的仓库常驻规则 | — |
+| `.github/` | CI 校验与索引工作流 | — |
+| `upload/` | 上传中转目录 | — |
+
+### 课程分类
+
+| 分类 | 课程数 | 最后更新 | 入口 |
+| --- | ---: | --- | --- |
+| 计软智 | 13 | 2023-08-12 | [进入](Course-Sharing/计软智/README.md) |
+| 网安 | 5 | 2020-09-30 | [进入](Course-Sharing/网安/README.md) |
+| 电子与信息 | 27 | 2023-03-20 | [进入](Course-Sharing/电子与信息/README.md) |
+| 物理 | 3 | 2024-02-21 | [进入](Course-Sharing/物理/README.md) |
+| 数学 | 10 | 2023-03-20 | [进入](Course-Sharing/数学/README.md) |
+| 机械 | 2 | 2024-02-21 | [进入](Course-Sharing/机械/README.md) |
+| 能环 | 0 | — | [进入](Course-Sharing/能环/README.md) |
+| 马院 | 1 | 2023-03-20 | [进入](Course-Sharing/马院/README.md) |
+| 电气 | 2 | 2024-02-21 | [进入](Course-Sharing/电气/README.md) |
+| 通识 | 1 | 2018-10-17 | [进入](Course-Sharing/通识/README.md) |
+| 教务处 | 5 | 2024-02-21 | [进入](Course-Sharing/教务处/README.md) |
+
+### 来源项目
+
+| 来源项目 | 内容 | 本地归档 | 最后更新 |
+| --- | --- | --- | --- |
+| [preminstrel/awesome-seu](https://github.com/preminstrel/awesome-seu) | 课程资料主库 | `Course-Sharing/教务处/来源说明/awesome-seu/` | 2023-03-20 |
+| [himetuki/SEU_In_Books](https://github.com/himetuki/SEU_In_Books) | 机械学习资料、C++ 实验代码（3 个分支） | `Course-Sharing/教务处/来源说明/SEU_In_Books/` | 2024-02-21 |
+| [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | 各学院课程资料（10 个分支） | `Course-Sharing/教务处/来源说明/seucourseshare/` | 2020-09-30 |
+
+三个来源仓库的课程资料已合并到 `Course-Sharing/`；原顶层仓库目录不再保留，README、许可证、分支说明归档在 `Course-Sharing/教务处/来源说明/`，`.git` 历史归档在 `tool-chains/source-git/`。
+
+---
+
+## 课程目录规则
+
+课程目录位于 `Course-Sharing/<授课学院>/<课程>/`：
+
+- **顶层只按课程的授课学院区分**，次顶层按课程区分；
+- 只按“这门课由哪个学院开设/授课”归类，**不按哪些学院需要修读这门课来拆分或复制目录**；
+- 同一门课只在一个授课学院下建立一个课程目录，多个来源的同一课程资料直接合并到该目录，来源写入课程根 `README.md`；
+- 课程目录内只放资料，不按仓库名再分子目录；
+- 带班号后缀的课程保留原班号作为课程内子目录（如 `高等数学/高等数学(A)/`、`几何与代数/几何与代数(B)/`），不把不同班号资料混在一起；
+- 各级 README 都显示最后更新时间：课程 README 列出来源与整体时间，分类 README 列出课程时间，`Course-Sharing/README.md` 列出分类时间，根自述给出全库最新时间。
+
+例如：大学物理归入 `物理`，高等数学归入 `数学`，毛概归入 `马院`；不会因为多个学院都修读而在多个学院下重复建同一门课。
+
+> 全库最后更新：**2024-02-21**（按来源分支最后提交时间统计；各课程时间见课程 README）。
+
+---
+
+## 快速开始
+
+- **找课程资料**：查看 [课程总览](Course-Sharing/README.md)，或直接进入 `Course-Sharing/<分类>/<课程>/`；
+- **找东南大学优秀开源项目**：查看下方[开源项目索引](#东南大学优秀开源项目)；
+- **贡献资料**：见下方“如何贡献”。
+
+---
+
+## 如何贡献
+
+### 🚀 上传脚本（推荐）
+
+1. Fork 并克隆本仓库；
+2. 把资料放入根目录 `upload/`（可以带子目录）；
+3. 运行上传脚本：
+
+```bash
+pip install -r tool-chains/scripts/requirements.txt
+python tool-chains/scripts/upload.py
+```
+
+4. 按提示选择分类、课程与资料类型，脚本会自动归位并更新索引；
+5. 提交 Pull Request。
+
+### 🔧 手动 PR
+
+1. Fork 本仓库；
+2. 把资料放入 `Course-Sharing/<分类>/<课程>/<资料类型>/`；
+3. 运行 `python tool-chains/scripts/build_index.py` 更新索引；
+4. 提交 Pull Request。
+
+### 🤖 AI Agent 辅助
+
+把 [`AGENTS.md`](AGENTS.md) 或 [`tool-chains/docs/AGENT_GUIDE.md`](tool-chains/docs/AGENT_GUIDE.md) 交给 AI 编程助手，按根规则与贡献流程完成资料放置、索引更新与 PR。
+
+---
+
+## 脚本说明
+
+| 脚本 | 作用 |
+| --- | --- |
+| `tool-chains/scripts/upload.py` | 上传脚本：扫描 `upload/`，按提示归位资料并更新索引 |
+| `tool-chains/scripts/easy_pr.py` | 交互式贡献助手：单文件/整目录导入，可选创建 PR |
+| `tool-chains/scripts/build_index.py` | 生成课程索引、开源项目索引与 `tool-chains/data/catalog.json` |
+| `tool-chains/scripts/validate_repo.py` | 校验目录、命名、体积、重复文件与索引 |
+
+支持脚本的 GitHub Actions：
+
+- `validate.yml`：PR/push 时只读校验；
+- `update-index.yml`：合并后自动重建索引。
+
+---
+
+## 东南大学优秀开源项目
+
+> 筛选口径：GitHub 最近一次推送时间（`pushed_at`）不早于 **2022-05-01**；只列源目录索引，不复制项目内容。数据来自 [seuite/awesome-seu](https://github.com/seuite/awesome-seu) 与 GitHub API 元数据。
+
+<!-- BEGIN OPEN SOURCE INDEX -->
+> 筛选条件：GitHub `pushed_at` ≥ **2022-05-01**；共 **7** 个项目。元数据快照见 `data/open-source-projects.json`，来源 [seuite/awesome-seu](https://github.com/seuite/awesome-seu)。
+
+### 资源整合
+
+| 项目 | 说明 | 作者 | Stars | 最近更新 | 语言 · 许可证 |
+| --- | --- | --- | ---: | --- | --- |
+| [复习资料](https://github.com/lyMeiSEU/ly_schoolhelper) | SEU_schoolhelper | lyMeiSEU | 10 | 2023-07-20 | C++ · Apache-2.0 |
+
+### 社团专供
+
+| 项目 | 说明 | 作者 | Stars | 最近更新 | 语言 · 许可证 |
+| --- | --- | --- | ---: | --- | --- |
+| [小猴偷米后端代码](https://github.com/HeraldStudio/herald-webservice) | 小猴偷米 WebService3 使用 NodeJS + Koa 构建 | HeraldStudio | 44 | 2022-09-15 | JavaScript · MIT |
+
+### 快乐学习
+
+| 项目 | 说明 | 作者 | Stars | 最近更新 | 语言 · 许可证 |
+| --- | --- | --- | ---: | --- | --- |
+| [课表导出](https://github.com/NN708/SEU-Curriculum-Export) | 东南大学课程表导出工具 Southeast University Curriculum Export Tool | NN708 | 20 | 2023-04-24 | Python · MIT |
+
+### 各式脚本
+
+| 项目 | 说明 | 作者 | Stars | 最近更新 | 语言 · 许可证 |
+| --- | --- | --- | ---: | --- | --- |
+| [新版 seu-wlan 登录脚本](https://github.com/NN708/seu-wlan-login) | 新版东南大学 seu-wlan 一键登录脚本（包括 iOS 脚本） | NN708 | 26 | 2023-04-24 | Python · MIT |
+| [seu-wlan 自动登录脚本](https://github.com/higuoxing/seu-wlan) | Login seu-wlan automatically（上游清单标注为 Go 版；GitHub 现识别为 Python） | higuoxing | 6 | 2022-05-10 | Python · BSD-3-Clause |
+
+### 项目参考
+
+| 项目 | 说明 | 作者 | Stars | 最近更新 | 语言 · 许可证 |
+| --- | --- | --- | ---: | --- | --- |
+| [小猴偷米 PWA 版](https://github.com/HeraldStudio/herald-web) | 小猴偷米 PWA 版 | HeraldStudio | 9 | 2023-01-10 | Vue · 无许可证 |
+| [编译原理课程设计作业](https://github.com/Wolf-Tungsten/seu-compiler) | SEU 编译原理课程设计作业 | Wolf-Tungsten | 3 | 2022-07-07 | C++ · 无许可证 |
+<!-- END OPEN SOURCE INDEX -->
+
+---
+
+## 文件规范
+
+- 目录：`Course-Sharing/<分类>/<课程>/<资料类型>/`；带班号课程为 `Course-Sharing/<分类>/<课程>/<班号>/<资料类型>/`；
+- 类型建议 `试卷`、`课件`、`作业`、`实验`、`复习`、`教材`、`笔记`、`其他`；
+- 文件：`<年份>-<类型>-<简述>.<扩展名>`，空格用 `-`；
+- 单文件不超过 100 MB；超过请压缩或改用网盘链接；
+- 不收录付费课程、盗版教材、个人隐私或未授权课件。
+
+---
+
+## 免责声明
+
+- 所有资料仅供学习交流使用；
+- 资料版权归原作者/整理者所有；
+- 如有侵权，请联系维护者删除；
+- 请勿将资料用于商业用途。

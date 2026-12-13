@@ -1,0 +1,6 @@
+# SEU-Sharing 脚本依赖
+#
+# 本项目的脚本刻意只使用 Python 3.10+ 标准库，无需安装任何第三方包。
+# 保留本文件是为了兼容 FDU-Sharing 风格的贡献流程：
+#     pip install -r scripts/requirements.txt
+# 该命令会成功执行但不下载任何东西。

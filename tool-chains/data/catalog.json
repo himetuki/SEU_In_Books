@@ -1,0 +1,1095 @@
+{
+  "root": "Course-Sharing",
+  "totals": {
+    "dirs": 69,
+    "files": 4537,
+    "bytes": 5092765737
+  },
+  "categories": [
+    "教务处",
+    "数学",
+    "机械",
+    "物理",
+    "电子与信息",
+    "电气",
+    "网安",
+    "计软智",
+    "通识",
+    "马院"
+  ],
+  "courses": [
+    {
+      "college": "教务处",
+      "name": "共享计划门户",
+      "files": 5,
+      "bytes": 811128,
+      "human_bytes": "792.1 KB",
+      "exts": {
+        ".png": 3,
+        ".md": 2
+      },
+      "subdirs": [
+        "readme.assets"
+      ]
+    },
+    {
+      "college": "教务处",
+      "name": "培养方案",
+      "files": 33,
+      "bytes": 9187035,
+      "human_bytes": "8.8 MB",
+      "exts": {
+        ".pdf": 33
+      },
+      "subdirs": []
+    },
+    {
+      "college": "教务处",
+      "name": "来源说明",
+      "files": 24,
+      "bytes": 2378562,
+      "human_bytes": "2.3 MB",
+      "exts": {
+        ".md": 14,
+        ".png": 4,
+        "(无扩展名)": 3,
+        ".pdf": 2,
+        ".json": 1
+      },
+      "subdirs": [
+        "SEU_In_Books",
+        "awesome-seu",
+        "seucourseshare"
+      ]
+    },
+    {
+      "college": "教务处",
+      "name": "竞赛栏",
+      "files": 1,
+      "bytes": 1833,
+      "human_bytes": "1.8 KB",
+      "exts": {
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "教务处",
+      "name": "转专业栏",
+      "files": 3,
+      "bytes": 1099734,
+      "human_bytes": "1.0 MB",
+      "exts": {
+        ".pdf": 2,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "数学",
+      "name": "几何与代数",
+      "files": 7,
+      "bytes": 2920004,
+      "human_bytes": "2.8 MB",
+      "exts": {
+        ".pdf": 7
+      },
+      "subdirs": [
+        "几何与代数(B)"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "几何与代数实验",
+      "files": 3,
+      "bytes": 1271383,
+      "human_bytes": "1.2 MB",
+      "exts": {
+        ".docx": 2,
+        ".m": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "数学",
+      "name": "工科数分",
+      "files": 91,
+      "bytes": 150924756,
+      "human_bytes": "143.9 MB",
+      "exts": {
+        ".pdf": 88,
+        ".md": 3
+      },
+      "subdirs": [
+        "第一学期",
+        "第二学期"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "数学建模",
+      "files": 25,
+      "bytes": 3064910,
+      "human_bytes": "2.9 MB",
+      "exts": {
+        ".doc": 23,
+        ".docx": 1,
+        ".pdf": 1
+      },
+      "subdirs": [
+        "试卷"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "数学物理方法",
+      "files": 28,
+      "bytes": 9819953,
+      "human_bytes": "9.4 MB",
+      "exts": {
+        ".pdf": 27,
+        ".md": 1
+      },
+      "subdirs": [
+        "exam"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "概率论",
+      "files": 12,
+      "bytes": 51717012,
+      "human_bytes": "49.3 MB",
+      "exts": {
+        ".pdf": 10,
+        ".md": 1,
+        ".zip": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "数学",
+      "name": "线性代数",
+      "files": 23,
+      "bytes": 27061321,
+      "human_bytes": "25.8 MB",
+      "exts": {
+        ".pdf": 22,
+        ".md": 1
+      },
+      "subdirs": [
+        "exam"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "计算方法",
+      "files": 16,
+      "bytes": 37701739,
+      "human_bytes": "36.0 MB",
+      "exts": {
+        ".pdf": 12,
+        ".ipynb": 3,
+        ".md": 1
+      },
+      "subdirs": [
+        "exam",
+        "exp"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "高等数学",
+      "files": 9,
+      "bytes": 145419601,
+      "human_bytes": "138.7 MB",
+      "exts": {
+        ".pdf": 9
+      },
+      "subdirs": [
+        "高等数学(A)"
+      ]
+    },
+    {
+      "college": "数学",
+      "name": "高等数学实验",
+      "files": 2,
+      "bytes": 1354733,
+      "human_bytes": "1.3 MB",
+      "exts": {
+        ".doc": 1,
+        ".nb": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "工程流体力学",
+      "files": 15,
+      "bytes": 22447633,
+      "human_bytes": "21.4 MB",
+      "exts": {
+        ".pdf": 15
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机械原理",
+      "files": 32,
+      "bytes": 12309584,
+      "human_bytes": "11.7 MB",
+      "exts": {
+        ".pdf": 28,
+        ".jpg": 3,
+        ".docx": 1
+      },
+      "subdirs": [
+        "实验",
+        "练习卷"
+      ]
+    },
+    {
+      "college": "物理",
+      "name": "大学物理",
+      "files": 64,
+      "bytes": 155543052,
+      "human_bytes": "148.3 MB",
+      "exts": {
+        ".pdf": 47,
+        ".jpg": 9,
+        ".ppt": 6,
+        ".md": 1,
+        ".pptx": 1
+      },
+      "subdirs": [
+        "ppt",
+        "大物1",
+        "大物2",
+        "第一学期",
+        "第二学期",
+        "试卷"
+      ]
+    },
+    {
+      "college": "物理",
+      "name": "大学物理实验",
+      "files": 15,
+      "bytes": 34593327,
+      "human_bytes": "33.0 MB",
+      "exts": {
+        ".jpg": 10,
+        ".pdf": 4,
+        ".zip": 1
+      },
+      "subdirs": [
+        "液体折射率的测定"
+      ]
+    },
+    {
+      "college": "物理",
+      "name": "现代光学基础",
+      "files": 16,
+      "bytes": 26299386,
+      "human_bytes": "25.1 MB",
+      "exts": {
+        ".pdf": 16
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "MATLAB实践",
+      "files": 69,
+      "bytes": 1712872,
+      "human_bytes": "1.6 MB",
+      "exts": {
+        ".m": 34,
+        ".png": 34,
+        ".docx": 1
+      },
+      "subdirs": [
+        "作业一",
+        "作业三1",
+        "作业三2",
+        "作业二1",
+        "作业二2",
+        "考试",
+        "补充习题"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "VLSI基础",
+      "files": 20,
+      "bytes": 14035131,
+      "human_bytes": "13.4 MB",
+      "exts": {
+        ".pdf": 19,
+        ".md": 1
+      },
+      "subdirs": [
+        "homework",
+        "quiz",
+        "review"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "信号与系统",
+      "files": 21,
+      "bytes": 61024931,
+      "human_bytes": "58.2 MB",
+      "exts": {
+        ".pdf": 17,
+        ".jpg": 2,
+        ".md": 1,
+        ".png": 1
+      },
+      "subdirs": [
+        "final",
+        "midterm"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "信号与系统实验",
+      "files": 5,
+      "bytes": 1637124,
+      "human_bytes": "1.6 MB",
+      "exts": {
+        ".pdf": 3,
+        ".jpg": 1,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "信息通信网络概论",
+      "files": 14,
+      "bytes": 79337984,
+      "human_bytes": "75.7 MB",
+      "exts": {
+        ".png": 8,
+        ".pdf": 3,
+        ".7z": 1,
+        ".docx": 1,
+        ".py": 1
+      },
+      "subdirs": [
+        "试卷"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "半导体物理基础",
+      "files": 28,
+      "bytes": 97663666,
+      "human_bytes": "93.1 MB",
+      "exts": {
+        ".pdf": 27,
+        ".md": 1
+      },
+      "subdirs": [
+        "半导体物理知识点"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "固体物理基础",
+      "files": 9,
+      "bytes": 12552015,
+      "human_bytes": "12.0 MB",
+      "exts": {
+        ".pdf": 8,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "实验报告模板",
+      "files": 2,
+      "bytes": 425783,
+      "human_bytes": "415.8 KB",
+      "exts": {
+        ".md": 1,
+        ".pdf": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字模拟集成电路课程设计",
+      "files": 7,
+      "bytes": 1965594,
+      "human_bytes": "1.9 MB",
+      "exts": {
+        ".md": 4,
+        ".pdf": 3
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字电路",
+      "files": 29,
+      "bytes": 106033043,
+      "human_bytes": "101.1 MB",
+      "exts": {
+        ".pdf": 14,
+        ".ppt": 11,
+        ".docx": 4
+      },
+      "subdirs": [
+        "实验",
+        "试卷",
+        "课件"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字通信",
+      "files": 7,
+      "bytes": 8867211,
+      "human_bytes": "8.5 MB",
+      "exts": {
+        ".pdf": 7
+      },
+      "subdirs": [
+        "期末试卷"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "数字集成电路设计",
+      "files": 24,
+      "bytes": 47449559,
+      "human_bytes": "45.3 MB",
+      "exts": {
+        ".pdf": 21,
+        ".jpg": 2,
+        ".png": 1
+      },
+      "subdirs": [
+        "homework",
+        "课堂总结"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "无线通讯模拟集成电路设计研讨课（全英文）",
+      "files": 21,
+      "bytes": 40614259,
+      "human_bytes": "38.7 MB",
+      "exts": {
+        ".pdf": 21
+      },
+      "subdirs": [
+        "课件"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "模拟电路",
+      "files": 14,
+      "bytes": 31168583,
+      "human_bytes": "29.7 MB",
+      "exts": {
+        ".pdf": 13,
+        ".md": 1
+      },
+      "subdirs": [
+        "exam",
+        "homework"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "模拟电路实验",
+      "files": 138,
+      "bytes": 58861931,
+      "human_bytes": "56.1 MB",
+      "exts": {
+        ".ms14": 64,
+        ".ms14 (security copy)": 47,
+        ".docx": 17,
+        ".pdf": 7,
+        ".md": 1,
+        ".txt": 1,
+        ".xlsx": 1
+      },
+      "subdirs": [
+        "ZYF"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "生产实习",
+      "files": 3,
+      "bytes": 17209342,
+      "human_bytes": "16.4 MB",
+      "exts": {
+        ".pdf": 2,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子信息新生研讨课",
+      "files": 2,
+      "bytes": 1260676,
+      "human_bytes": "1.2 MB",
+      "exts": {
+        ".md": 1,
+        ".pdf": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子器件",
+      "files": 2,
+      "bytes": 25482816,
+      "human_bytes": "24.3 MB",
+      "exts": {
+        ".pdf": 1,
+        ".zip": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子器件可靠性",
+      "files": 3,
+      "bytes": 16080140,
+      "human_bytes": "15.3 MB",
+      "exts": {
+        ".pdf": 3
+      },
+      "subdirs": [
+        "电子器件可靠性笔记"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子电路综合实验",
+      "files": 34,
+      "bytes": 13225301,
+      "human_bytes": "12.6 MB",
+      "exts": {
+        ".ms14": 19,
+        ".pdf": 8,
+        ".doc": 3,
+        ".docx": 3,
+        ".slx": 1
+      },
+      "subdirs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "电子线路基础",
+      "files": 1,
+      "bytes": 7274592,
+      "human_bytes": "6.9 MB",
+      "exts": {
+        ".pdf": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "电磁场理论",
+      "files": 50,
+      "bytes": 34439655,
+      "human_bytes": "32.8 MB",
+      "exts": {
+        ".pdf": 47,
+        ".docx": 1,
+        ".md": 1,
+        ".zip": 1
+      },
+      "subdirs": [
+        "exam",
+        "homework",
+        "课件"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "电路基础",
+      "files": 5,
+      "bytes": 4973150,
+      "human_bytes": "4.7 MB",
+      "exts": {
+        ".pdf": 4,
+        ".md": 1
+      },
+      "subdirs": [
+        "exam"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "电路实验",
+      "files": 9,
+      "bytes": 7863009,
+      "human_bytes": "7.5 MB",
+      "exts": {
+        ".pdf": 8,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "通信原理",
+      "files": 38,
+      "bytes": 90153642,
+      "human_bytes": "86.0 MB",
+      "exts": {
+        ".pdf": 31,
+        ".ppt": 4,
+        ".pptx": 3
+      },
+      "subdirs": [
+        "exam",
+        "homework"
+      ]
+    },
+    {
+      "college": "电子与信息",
+      "name": "通信电子线路",
+      "files": 14,
+      "bytes": 16692395,
+      "human_bytes": "15.9 MB",
+      "exts": {
+        ".pdf": 14
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电子与信息",
+      "name": "集成电路CAD",
+      "files": 27,
+      "bytes": 44395797,
+      "human_bytes": "42.3 MB",
+      "exts": {
+        ".pdf": 26,
+        ".md": 1
+      },
+      "subdirs": [
+        "exp",
+        "课件"
+      ]
+    },
+    {
+      "college": "电气",
+      "name": "电工电子学（下）",
+      "files": 2,
+      "bytes": 1571996,
+      "human_bytes": "1.5 MB",
+      "exts": {
+        ".docx": 1,
+        ".pdf": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "电气",
+      "name": "电工电子学（下）实验",
+      "files": 24,
+      "bytes": 35734522,
+      "human_bytes": "34.1 MB",
+      "exts": {
+        ".pdf": 16,
+        ".docx": 7,
+        ".doc": 1
+      },
+      "subdirs": [
+        "报告"
+      ]
+    },
+    {
+      "college": "网安",
+      "name": "信息安全",
+      "files": 15,
+      "bytes": 107281661,
+      "human_bytes": "102.3 MB",
+      "exts": {
+        ".pdf": 15
+      },
+      "subdirs": []
+    },
+    {
+      "college": "网安",
+      "name": "参考书籍",
+      "files": 2915,
+      "bytes": 2745074753,
+      "human_bytes": "2.6 GB",
+      "exts": {
+        ".c": 492,
+        ".h": 322,
+        ".cpp": 196,
+        ".lc": 177,
+        ".m": 139,
+        ".pdf": 129,
+        ".mjs": 110,
+        ".txt": 91,
+        ".asm": 87,
+        ".filters": 87,
+        ".sln": 87,
+        ".vcxproj": 87,
+        ".js": 79,
+        ".hbs": 74,
+        "(无扩展名)": 66,
+        ".1": 64,
+        ".plist": 58,
+        ".pbxproj": 57,
+        ".xcworkspacedata": 56,
+        ".tex": 54,
+        ".xcscheme": 54,
+        ".xcuserstate": 54,
+        ".pch": 52,
+        ".yaml": 34,
+        ".json": 30,
+        ".css": 23,
+        ".sh": 21,
+        ".ps1": 18,
+        ".scss": 14,
+        ".sql": 12,
+        ".epub": 9,
+        ".xcsettings": 7,
+        ".2": 6,
+        ".bmp": 6,
+        ".cnf": 6,
+        ".in": 5,
+        ".lh": 5,
+        ".png": 5,
+        ".xib": 5,
+        ".yml": 5,
+        ".inc": 4,
+        ".strings": 4,
+        ".user": 3,
+        ".xcbkptlist": 3,
+        ".3": 1,
+        ".4": 1,
+        ".6": 1,
+        ".bad": 1,
+        ".bib": 1,
+        ".example01": 1,
+        ".example02": 1,
+        ".getaddrinfo": 1,
+        ".guess": 1,
+        ".html": 1,
+        ".m4": 1,
+        ".md": 1,
+        ".rtf": 1,
+        ".siocgifconf": 1,
+        ".solaris": 1,
+        ".sub": 1,
+        ".tar": 1,
+        ".tcpd": 1
+      },
+      "subdirs": [
+        "CTF",
+        "初等数论",
+        "密码学",
+        "程序语言"
+      ]
+    },
+    {
+      "college": "网安",
+      "name": "网络空间安全数学基础I",
+      "files": 3,
+      "bytes": 436649,
+      "human_bytes": "426.4 KB",
+      "exts": {
+        ".pdf": 3
+      },
+      "subdirs": [
+        "笔记"
+      ]
+    },
+    {
+      "college": "网安",
+      "name": "网络空间安全数学基础II",
+      "files": 1,
+      "bytes": 1771329,
+      "human_bytes": "1.7 MB",
+      "exts": {
+        ".pdf": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "网安",
+      "name": "语言课程设计",
+      "files": 2,
+      "bytes": 3662891,
+      "human_bytes": "3.5 MB",
+      "exts": {
+        ".chm": 1,
+        ".pptx": 1
+      },
+      "subdirs": [
+        "课件"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "C++",
+      "files": 173,
+      "bytes": 140348572,
+      "human_bytes": "133.8 MB",
+      "exts": {
+        ".cpp": 97,
+        ".pdf": 35,
+        ".doc": 28,
+        ".docx": 6,
+        ".h": 4,
+        ".md": 3
+      },
+      "subdirs": [
+        "不同编译器创建并编译C++的方式",
+        "第一学期",
+        "第二学期",
+        "课件",
+        "近年上机题目"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "IO实验",
+      "files": 46,
+      "bytes": 1859844,
+      "human_bytes": "1.8 MB",
+      "exts": {
+        ".asm": 15,
+        ".exe": 15,
+        ".dsn": 7,
+        ".obj": 7,
+        ".doc": 2
+      },
+      "subdirs": [
+        "接口",
+        "汇编"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "UML",
+      "files": 29,
+      "bytes": 24552461,
+      "human_bytes": "23.4 MB",
+      "exts": {
+        ".ppt": 13,
+        ".pdf": 12,
+        ".docx": 4
+      },
+      "subdirs": [
+        "OOUML2016",
+        "OOUML中文课件2016"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "微机原理",
+      "files": 29,
+      "bytes": 146250896,
+      "human_bytes": "139.5 MB",
+      "exts": {
+        ".pdf": 26,
+        ".md": 2,
+        ".rar": 1
+      },
+      "subdirs": [
+        "exam"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "微机实验",
+      "files": 4,
+      "bytes": 13994184,
+      "human_bytes": "13.3 MB",
+      "exts": {
+        ".pdf": 3,
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "计软智",
+      "name": "操作系统",
+      "files": 5,
+      "bytes": 825776,
+      "human_bytes": "806.4 KB",
+      "exts": {
+        ".docx": 3,
+        ".cpp": 2
+      },
+      "subdirs": []
+    },
+    {
+      "college": "计软智",
+      "name": "数据结构",
+      "files": 49,
+      "bytes": 93736267,
+      "human_bytes": "89.4 MB",
+      "exts": {
+        ".pptx": 19,
+        ".pdf": 13,
+        ".jpg": 7,
+        ".zip": 7,
+        ".ppt": 2,
+        ".docx": 1
+      },
+      "subdirs": [
+        "作业",
+        "数据结构试卷",
+        "考点(每年都不一样）",
+        "课件"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "算法分析与设计",
+      "files": 7,
+      "bytes": 9066019,
+      "human_bytes": "8.6 MB",
+      "exts": {
+        ".zip": 5,
+        ".pdf": 1,
+        ".tex": 1
+      },
+      "subdirs": [
+        "作业"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "计算机组成原理",
+      "files": 72,
+      "bytes": 93252935,
+      "human_bytes": "88.9 MB",
+      "exts": {
+        ".pdf": 32,
+        ".pptx": 12,
+        ".ppt": 10,
+        ".jpg": 7,
+        ".doc": 4,
+        ".docx": 3,
+        ".png": 3,
+        ".zip": 1
+      },
+      "subdirs": [
+        "ppt",
+        "计组复习",
+        "课件"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "计算机网络",
+      "files": 30,
+      "bytes": 110254774,
+      "human_bytes": "105.1 MB",
+      "exts": {
+        ".ppt": 16,
+        ".pdf": 8,
+        ".docx": 3,
+        ".png": 2,
+        ".pkt": 1
+      },
+      "subdirs": [
+        "吴国新版ppt",
+        "程光版ppt",
+        "计网实验"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "软件工程",
+      "files": 2,
+      "bytes": 11139614,
+      "human_bytes": "10.6 MB",
+      "exts": {
+        ".pptx": 1,
+        ".rar": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "计软智",
+      "name": "软件结构与体系设计",
+      "files": 68,
+      "bytes": 1303230,
+      "human_bytes": "1.2 MB",
+      "exts": {
+        ".png": 23,
+        ".xml": 13,
+        ".java": 9,
+        ".gradle": 6,
+        ".docx": 5,
+        ".properties": 4,
+        "(无扩展名)": 2,
+        ".bat": 2,
+        ".jar": 2,
+        ".pro": 2
+      },
+      "subdirs": [
+        "NGDCal-master",
+        "Player"
+      ]
+    },
+    {
+      "college": "计软智",
+      "name": "面向对象程序设计(2)",
+      "files": 22,
+      "bytes": 1604397,
+      "human_bytes": "1.5 MB",
+      "exts": {
+        ".zip": 22
+      },
+      "subdirs": [
+        "71115112_余泽晨",
+        "zjd"
+      ]
+    },
+    {
+      "college": "通识",
+      "name": "选修",
+      "files": 1,
+      "bytes": 1833,
+      "human_bytes": "1.8 KB",
+      "exts": {
+        ".md": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "马院",
+      "name": "毛概",
+      "files": 18,
+      "bytes": 10714247,
+      "human_bytes": "10.2 MB",
+      "exts": {
+        ".png": 9,
+        ".pdf": 7,
+        ".jpg": 1,
+        ".md": 1
+      },
+      "subdirs": []
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "source": "seuite/awesome-seu",
+  "source_url": "https://github.com/seuite/awesome-seu",
+  "source_note": "上游清单最后一次推送为 2020-01-07，已归档；本文件只保留其中 pushed_at ≥ 2022-05-01 的东南大学项目，元数据由 GitHub API 于 2026-12-13 复核",
+  "cutoff": "2022-05-01",
+  "snapshot_at": "2026-12-13",
+  "category_order": [
+    "资源整合",
+    "社团专供",
+    "快乐学习",
+    "各式脚本",
+    "项目参考"
+  ],
+  "projects": [
+    {
+      "name": "复习资料",
+      "url": "https://github.com/lyMeiSEU/ly_schoolhelper",
+      "author": "lyMeiSEU",
+      "category": "资源整合",
+      "description": "SEU_schoolhelper",
+      "stars": 10,
+      "pushed_at": "2023-07-20T22:33:38Z",
+      "language": "C++",
+      "license": "Apache-2.0",
+      "archived": false,
+      "source_name": "复习资料"
+    },
+    {
+      "name": "小猴偷米后端代码",
+      "url": "https://github.com/HeraldStudio/herald-webservice",
+      "author": "HeraldStudio",
+      "category": "社团专供",
+      "description": "小猴偷米 WebService3 使用 NodeJS + Koa 构建",
+      "stars": 44,
+      "pushed_at": "2022-09-15T08:29:56Z",
+      "language": "JavaScript",
+      "license": "MIT",
+      "archived": false,
+      "source_name": "小猴偷米后端代码"
+    },
+    {
+      "name": "课表导出",
+      "url": "https://github.com/NN708/SEU-Curriculum-Export",
+      "author": "NN708",
+      "category": "快乐学习",
+      "description": "东南大学课程表导出工具 Southeast University Curriculum Export Tool",
+      "stars": 20,
+      "pushed_at": "2023-04-24T06:29:02Z",
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "source_name": "课表导出"
+    },
+    {
+      "name": "新版 seu-wlan 登录脚本",
+      "url": "https://github.com/NN708/seu-wlan-login",
+      "author": "NN708",
+      "category": "各式脚本",
+      "description": "新版东南大学 seu-wlan 一键登录脚本（包括 iOS 脚本）",
+      "stars": 26,
+      "pushed_at": "2023-04-24T06:29:20Z",
+      "language": "Python",
+      "license": "MIT",
+      "archived": false,
+      "source_name": "新版seu-wlan登录脚本(Python/iOS)"
+    },
+    {
+      "name": "seu-wlan 自动登录脚本",
+      "url": "https://github.com/higuoxing/seu-wlan",
+      "author": "higuoxing",
+      "category": "各式脚本",
+      "description": "Login seu-wlan automatically（上游清单标注为 Go 版；GitHub 现识别为 Python）",
+      "stars": 6,
+      "pushed_at": "2022-05-10T05:32:12Z",
+      "language": "Python",
+      "license": "BSD-3-Clause",
+      "archived": false,
+      "source_name": "SeuWlan脚本(3)(Go)",
+      "note": "上游清单记录为 vgxbj/seu-wlan，现已转移到 higuoxing/seu-wlan；GitHub 识别语言为 Python"
+    },
+    {
+      "name": "编译原理课程设计作业",
+      "url": "https://github.com/Wolf-Tungsten/seu-compiler",
+      "author": "Wolf-Tungsten",
+      "category": "项目参考",
+      "description": "SEU 编译原理课程设计作业",
+      "stars": 3,
+      "pushed_at": "2022-07-07T05:51:48Z",
+      "language": "C++",
+      "license": null,
+      "archived": false,
+      "source_name": "编译原理课程设计作业"
+    },
+    {
+      "name": "小猴偷米 PWA 版",
+      "url": "https://github.com/HeraldStudio/herald-web",
+      "author": "HeraldStudio",
+      "category": "项目参考",
+      "description": "小猴偷米 PWA 版",
+      "stars": 9,
+      "pushed_at": "2023-01-10T02:30:11Z",
+      "language": "Vue",
+      "license": null,
+      "archived": false,
+      "source_name": "小猴偷米 PWA 版"
+    }
+  ]
+}
