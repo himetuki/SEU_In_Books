@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 88,
-    "files": 6153,
-    "bytes": 10113723236
+    "files": 6146,
+    "bytes": 10087721377
   },
   "categories": [
     "外国语",
@@ -294,20 +294,20 @@
     {
       "college": "机械",
       "name": "学习资料",
-      "files": 561,
-      "bytes": 1477456936,
+      "files": 554,
+      "bytes": 1451455077,
       "human_bytes": "1.4 GB",
       "exts": {
         ".pdf": 228,
         ".sldprt": 67,
         ".jpg": 65,
-        ".pptx": 34,
+        ".pptx": 29,
         ".docx": 28,
         ".png": 28,
-        ".doc": 26,
+        ".doc": 25,
         ".dwg": 11,
-        ".ppt": 10,
         ".avi": 9,
+        ".ppt": 9,
         ".swf": 9,
         ".md": 8,
         ".py": 5,
