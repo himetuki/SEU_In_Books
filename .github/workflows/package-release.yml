@@ -46,18 +46,29 @@ jobs:
       fail-fast: false
       max-parallel: 3
       matrix:
-        category:
-          - 计软智
-          - 网安
-          - 电子与信息
-          - 物理
-          - 数学
-          - 机械
-          - 能环
-          - 马院
-          - 电气
-          - 通识
-          - 教务处
+        include:
+          - category: 计软智
+            slug: jiruanzhi
+          - category: 网安
+            slug: wangan
+          - category: 电子与信息
+            slug: dianziyuxinxi
+          - category: 物理
+            slug: wuli
+          - category: 数学
+            slug: shuxue
+          - category: 机械
+            slug: jixie
+          - category: 能环
+            slug: nenghuan
+          - category: 马院
+            slug: mayuan
+          - category: 电气
+            slug: dianqi
+          - category: 通识
+            slug: tongshi
+          - category: 教务处
+            slug: jiaowuchu
     steps:
       - name: Checkout category
         uses: actions/checkout@v4
@@ -75,19 +86,19 @@ jobs:
       - name: Package category
         env:
           CATEGORY: ${{ matrix.category }}
+          SLUG: ${{ matrix.slug }}
         run: |
           set -euo pipefail
           mkdir -p dist
           # 每个分类一个独立 7z；超过 1.9 GB 时仅该分类自动分卷
-          7z a -t7z -mx=5 -v1900m "dist/${CATEGORY}.7z" "Course-Sharing/${CATEGORY}"
+          7z a -t7z -mx=5 -v1900m "dist/${SLUG}.7z" "Course-Sharing/${CATEGORY}"
           ls -lh dist
-          sha256sum dist/* > "dist/${CATEGORY}.SHA256SUMS"
+          sha256sum dist/* > "dist/${SLUG}.SHA256SUMS"
 
       - name: Upload category assets
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.prepare.outputs.tag }}
-          CATEGORY: ${{ matrix.category }}
         run: |
           set -euo pipefail
           gh release upload "$TAG" \
