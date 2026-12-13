@@ -167,20 +167,20 @@ python tool-chains/scripts/upload.py
 
 ## 其他未接入课程项目
 
-以下项目暂未复制内容到本仓库，仅在根自述保留出处链接。**README 中“欢迎分享/帮助”不等于许可证**；无许可证项目仍需作者明确授权后才能再分发。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
+以下项目暂未复制内容到本仓库，仅在根自述保留出处链接。**README 中“欢迎分享/帮助”不等于许可证**；无许可证项目仍需作者明确授权后才能再分发。 下载失败或未完成的项目按决定不再重试，全部保留外链。详细判断见 [`tool-chains/docs/PULL-DECISIONS.md`](tool-chains/docs/PULL-DECISIONS.md)。
 
 | 项目 | 许可 | 未接入原因 |
 | --- | --- | --- |
-| [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | README 欢迎分享，但无许可证 |
-| [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | README 分享，但无许可证 |
-| [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | README 提供作业参考，但无许可证 |
+| [oneman233/seu-master](https://github.com/oneman233/seu-master) | 无 | README 欢迎分享；下载中断，按决定保留外链 |
+| [ChangWinde/SouthEastUniversity](https://github.com/ChangWinde/SouthEastUniversity) | 无 | README 分享；体量大/下载中断，保留外链 |
+| [Kamichanw/SEU-Course-Homework](https://github.com/Kamichanw/SEU-Course-Homework) | 无 | README 提供作业参考；下载包损坏未完成，保留外链 |
 | [npubird/KnowledgeGraphCourse](https://github.com/npubird/KnowledgeGraphCourse) | 无 | 课程课件，无许可证 |
-| [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | README 表示为参考资料，但无许可证 |
-| [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | 共享课程资料，但部分材料 README 明确限制传播 |
-| [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | README 分享实验报告，但无许可证 |
+| [Golevka2001/Experiments-and-Homework-in-SEU](https://github.com/Golevka2001/Experiments-and-Homework-in-SEU) | 无 | README 表示为参考资料；下载未完成，保留外链 |
+| [JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource](https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource) | 无 | README 共享但部分材料限制传播；下载未完成，保留外链 |
+| [tangsongyunhai/southeast_university_automation_lab_course_resources](https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources) | 无 | README 分享实验报告；下载未完成，保留外链 |
 | [TartyKisser/SEU-AI_Labwork](https://github.com/TartyKisser/SEU-AI_Labwork) | 无 | 个人课程内容，无许可证 |
 | [npubird/softwaretesting](https://github.com/npubird/softwaretesting) | 无 | 课程课件，无许可证 |
-| [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 个人归档，README 愿供参考，但无许可证 |
+| [JunlinWu-R/SEU-sophomore-2026](https://github.com/JunlinWu-R/SEU-sophomore-2026) | 无 | 个人归档，README 愿供参考；下载未完成，保留外链 |
 | [z0gSh1u/typed-webgl](https://github.com/z0gSh1u/typed-webgl) | 无 | 图形学实验，无许可证 |
 | [WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law](https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law) | MIT | README 明确“法学院禁止传播” |
 | [KevinZhou6/Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics) | 无 | 图形学实验/教程，无许可证 |
