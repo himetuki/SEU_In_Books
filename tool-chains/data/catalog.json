@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 87,
-    "files": 5594,
-    "bytes": 8636266624
+    "files": 5589,
+    "bytes": 8635907056
   },
   "categories": [
     "教务处",
@@ -374,17 +374,15 @@
     {
       "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 101,
-      "bytes": 477527996,
-      "human_bytes": "455.4 MB",
+      "files": 96,
+      "bytes": 477168428,
+      "human_bytes": "455.1 MB",
       "exts": {
         ".pdf": 56,
         ".dwg": 17,
         ".sldprt": 7,
         ".jpg": 6,
         ".ppt": 5,
-        ".bak": 3,
-        ".log": 2,
         ".doc": 1,
         ".docx": 1,
         ".sldasm": 1,
