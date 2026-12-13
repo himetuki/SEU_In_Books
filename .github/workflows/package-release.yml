@@ -1,0 +1,68 @@
+name: package-release
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "Release tag（留空自动生成 repo-YYYYMMDD-HHMMSS）"
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: package-release
+  cancel-in-progress: false
+
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - name: Prepare tag
+        id: meta
+        run: |
+          set -euo pipefail
+          tag="${{ inputs.tag }}"
+          if [ -z "$tag" ]; then
+            tag="repo-$(date -u +%Y%m%d-%H%M%S)"
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "Release tag: $tag"
+
+      - name: Stream source archive and split
+        run: |
+          set -euo pipefail
+          tag="${{ steps.meta.outputs.tag }}"
+          curl -L --fail --retry 8 --retry-delay 5 \
+            "https://github.com/${GITHUB_REPOSITORY}/archive/refs/heads/${GITHUB_REF_NAME}.tar.gz" \
+            | split -b 1800M -d --additional-suffix=.part - "repo-${tag}.tar.gz.part-"
+          ls -lh "repo-${tag}.tar.gz.part-"*
+          sha256sum "repo-${tag}.tar.gz.part-"* > "repo-${tag}.SHA256SUMS"
+          {
+            echo "SEU-Sharing / SEU_In_Books repository snapshot"
+            echo "Tag: ${tag}"
+            echo "Commit: ${GITHUB_SHA}"
+            echo ""
+            echo "Assets are split parts of a tar.gz archive."
+            echo "Reassemble and extract:"
+            echo "  cat repo-${tag}.tar.gz.part-* > repo-${tag}.tar.gz"
+            echo "  sha256sum -c repo-${tag}.SHA256SUMS"
+            echo "  tar -xzf repo-${tag}.tar.gz"
+          } > "repo-${tag}.README.txt"
+
+      - name: Create release and upload parts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="${{ steps.meta.outputs.tag }}"
+          gh release create "$tag" \
+            --target "$GITHUB_SHA" \
+            --title "Repository snapshot ${tag}" \
+            --notes "Automatic source archive packaged by GitHub Actions. Split into 1.8 GB parts; see the README asset for reassembly instructions."
+          gh release upload "$tag" \
+            "repo-${tag}.tar.gz.part-"* \
+            "repo-${tag}.SHA256SUMS" \
+            "repo-${tag}.README.txt"
