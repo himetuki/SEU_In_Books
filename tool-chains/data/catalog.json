@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 112,
-    "files": 8091,
-    "bytes": 12566340618
+    "files": 8087,
+    "bytes": 12565981007
   },
   "categories": [
     "外国语",
@@ -442,13 +442,12 @@
     {
       "college": "机械",
       "name": "机器人实验",
-      "files": 30,
-      "bytes": 16748112,
-      "human_bytes": "16.0 MB",
+      "files": 26,
+      "bytes": 16388501,
+      "human_bytes": "15.6 MB",
       "exts": {
         ".dll": 6,
         ".py": 4,
-        ".pyc": 4,
         ".docx": 3,
         ".pdf": 3,
         ".m": 2,
