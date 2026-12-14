@@ -4,7 +4,11 @@ on:
   workflow_dispatch:
     inputs:
       tag:
-        description: "Release tag（留空自动生成 categories-YYYYMMDD-HHMMSS）"
+        description: "已有 Release tag；留空使用最新 Release，没有再新建"
+        required: false
+        type: string
+      categories:
+        description: "只重打包的顶层分类，逗号分隔（留空自动取本次提交变更的 Course-Sharing 顶层目录）"
         required: false
         type: string
 
@@ -20,23 +24,39 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       tag: ${{ steps.meta.outputs.tag }}
+      categories: ${{ steps.meta.outputs.categories }}
     steps:
-      - name: Prepare tag and release
+      - name: Prepare tag and changed categories
         id: meta
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
+          categories="${{ inputs.categories }}"
+          if [ -z "$categories" ]; then
+            categories="$(gh api "repos/${GITHUB_REPOSITORY}/commits/${GITHUB_SHA}" \
+              --jq '.files[].filename' \
+              | awk -F/ '$1=="Course-Sharing" && $2!="" {print $2}' \
+              | sort -u | paste -sd, -)"
+          fi
+          categories="$(printf '%s' "$categories" | tr -d '[:space:]')"
+          echo "categories=$categories" >> "$GITHUB_OUTPUT"
           tag="${{ inputs.tag }}"
           if [ -z "$tag" ]; then
+            tag="$(gh release list --repo "$GITHUB_REPOSITORY" --limit 1 --json tagName --jq '.[0].tagName // empty')"
+          fi
+          if [ -z "$tag" ]; then
             tag="categories-$(date -u +%Y%m%d-%H%M%S)"
+            gh release create "$tag" \
+              --repo "$GITHUB_REPOSITORY" \
+              --target "$GITHUB_SHA" \
+              --title "课程分类分发包 ${tag}" \
+              --notes "正在按授课分类打包，完成后本说明会替换为中文分类下载链接。"
+          else
+            gh release view "$tag" --repo "$GITHUB_REPOSITORY" >/dev/null
           fi
           echo "tag=$tag" >> "$GITHUB_OUTPUT"
-          gh release create "$tag" \
-            --repo "$GITHUB_REPOSITORY" \
-            --target "$GITHUB_SHA" \
-            --title "课程分类分发包 ${tag}" \
-            --notes "正在按授课分类打包，完成后本说明会替换为中文分类下载链接。"
+          echo "增量分类：$categories；Release：$tag"
 
   package:
     needs: prepare
@@ -85,6 +105,7 @@ jobs:
             slug: gongjuyumuban
     steps:
       - name: Checkout category
+        if: ${{ needs.prepare.outputs.categories != '' && contains(format(',{0},', needs.prepare.outputs.categories), format(',{0},', matrix.category)) }}
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
@@ -92,12 +113,14 @@ jobs:
             Course-Sharing/${{ matrix.category }}
 
       - name: Install 7z
+        if: ${{ needs.prepare.outputs.categories != '' && contains(format(',{0},', needs.prepare.outputs.categories), format(',{0},', matrix.category)) }}
         run: |
           set -euo pipefail
           sudo apt-get update -qq
           sudo apt-get install -y -qq p7zip-full
 
       - name: Prepare license files
+        if: ${{ needs.prepare.outputs.categories != '' && contains(format(',{0},', needs.prepare.outputs.categories), format(',{0},', matrix.category)) }}
         run: |
           set -euo pipefail
           for f in LICENSE LICENSE-SCOPE.md LICENSES/README.md LICENSES/GPL-3.0.txt LICENSES/CC0-1.0.txt LICENSES/MIT.txt; do
@@ -106,6 +129,7 @@ jobs:
           done
 
       - name: Package category
+        if: ${{ needs.prepare.outputs.categories != '' && contains(format(',{0},', needs.prepare.outputs.categories), format(',{0},', matrix.category)) }}
         env:
           CATEGORY: ${{ matrix.category }}
           SLUG: ${{ matrix.slug }}
@@ -146,6 +170,7 @@ jobs:
           ls -lh dist
 
       - name: Upload category assets
+        if: ${{ needs.prepare.outputs.categories != '' && contains(format(',{0},', needs.prepare.outputs.categories), format(',{0},', matrix.category)) }}
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ needs.prepare.outputs.tag }}
@@ -153,6 +178,7 @@ jobs:
           set -euo pipefail
           gh release upload "$TAG" \
             --repo "$GITHUB_REPOSITORY" \
+            --clobber \
             dist/*
 
   finalize:
