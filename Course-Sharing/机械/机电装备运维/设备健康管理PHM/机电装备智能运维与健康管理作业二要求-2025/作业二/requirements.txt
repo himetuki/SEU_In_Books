@@ -1,0 +1,5 @@
+numpy==2.4.0
+scipy==1.16.3
+scikit-learn==1.8.0
+xlrd==2.0.2
+svgwrite==1.4.3

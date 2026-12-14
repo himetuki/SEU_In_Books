@@ -1,9 +1,9 @@
 {
   "root": "Course-Sharing",
   "totals": {
-    "dirs": 92,
-    "files": 7555,
-    "bytes": 11186627714
+    "dirs": 112,
+    "files": 8091,
+    "bytes": 12566340618
   },
   "categories": [
     "外国语",
@@ -223,23 +223,24 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 52,
-      "bytes": 66098201,
-      "human_bytes": "63.0 MB",
+      "files": 54,
+      "bytes": 66153762,
+      "human_bytes": "63.1 MB",
       "exts": {
         ".pdf": 35,
         ".xmind": 6,
+        ".doc": 3,
         ".ipynb": 3,
         ".jpg": 3,
-        ".doc": 2,
         ".docx": 2,
-        ".md": 1
+        ".md": 2
       },
       "subdirs": [
         "2023-2024新",
         "exam",
         "exp",
         "上机作业",
+        "本地课程资料",
         "笔记",
         "试卷",
         "课件"
@@ -269,6 +270,26 @@
         ".nb": 1
       },
       "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "公差与测量实验",
+      "files": 40,
+      "bytes": 23276550,
+      "human_bytes": "22.2 MB",
+      "exts": {
+        ".docx": 31,
+        ".pdf": 6,
+        ".png": 2,
+        ".txt": 1
+      },
+      "subdirs": [
+        "公差与测量 第一次实验",
+        "公差与测量 第三次实验",
+        "公差与测量 第三次实验 (1)",
+        "公差与测量 第二次实验",
+        "公差与测量 第四次实验"
+      ]
     },
     {
       "college": "机械",
@@ -409,6 +430,116 @@
     },
     {
       "college": "机械",
+      "name": "控制工程基础",
+      "files": 12,
+      "bytes": 6130140,
+      "human_bytes": "5.8 MB",
+      "exts": {
+        ".pdf": 12
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机器人实验",
+      "files": 30,
+      "bytes": 16748112,
+      "human_bytes": "16.0 MB",
+      "exts": {
+        ".dll": 6,
+        ".py": 4,
+        ".pyc": 4,
+        ".docx": 3,
+        ".pdf": 3,
+        ".m": 2,
+        ".png": 2,
+        ".txt": 2,
+        "(无扩展名)": 1,
+        ".h": 1,
+        ".md": 1,
+        ".pyproj": 1
+      },
+      "subdirs": [
+        "机器人实验"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "机器人技术",
+      "files": 103,
+      "bytes": 605192881,
+      "human_bytes": "577.2 MB",
+      "exts": {
+        ".sldprt": 45,
+        ".sldasm": 18,
+        ".pptx": 17,
+        ".pdf": 8,
+        ".jpg": 4,
+        ".slddrw": 4,
+        ".avi": 2,
+        ".bin": 2,
+        ".doc": 2,
+        ".docx": 1
+      },
+      "subdirs": [
+        "ppt",
+        "实践大作业-爬楼越障小车"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工程学",
+      "files": 17,
+      "bytes": 122408058,
+      "human_bytes": "116.7 MB",
+      "exts": {
+        ".pdf": 9,
+        ".docx": 5,
+        ".ppt": 3
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工程实验",
+      "files": 13,
+      "bytes": 54696643,
+      "human_bytes": "52.2 MB",
+      "exts": {
+        ".docx": 8,
+        ".pdf": 3,
+        ".pptx": 2
+      },
+      "subdirs": [
+        "机械制造工程学课程实验（Ⅰ）",
+        "机械制造工程学课程实验（Ⅰ） (1)",
+        "机械制造工程学课程实验（Ⅱ）"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工艺课程设计",
+      "files": 117,
+      "bytes": 31563301,
+      "human_bytes": "30.1 MB",
+      "exts": {
+        ".dwg": 73,
+        ".doc": 37,
+        ".ppt": 3,
+        ".docx": 1,
+        ".jpg": 1,
+        ".png": 1,
+        ".xlsx": 1
+      },
+      "subdirs": [
+        "2025暑假教学任务等多个项目",
+        "其他工序",
+        "设计",
+        "设计 (2)"
+      ]
+    },
+    {
+      "college": "机械",
       "name": "机械原理",
       "files": 32,
       "bytes": 12309584,
@@ -425,12 +556,49 @@
     },
     {
       "college": "机械",
+      "name": "机械基础实验",
+      "files": 8,
+      "bytes": 4381319,
+      "human_bytes": "4.2 MB",
+      "exts": {
+        ".pdf": 6,
+        ".docx": 2
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机械测控与系统实验",
+      "files": 11,
+      "bytes": 9154466,
+      "human_bytes": "8.7 MB",
+      "exts": {
+        ".pdf": 5,
+        ".docx": 4,
+        ".xlsx": 2
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
       "name": "机械设计",
       "files": 13,
       "bytes": 60759269,
       "human_bytes": "57.9 MB",
       "exts": {
         ".pdf": 13
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机械设计与制造综合实践",
+      "files": 3,
+      "bytes": 2356948,
+      "human_bytes": "2.2 MB",
+      "exts": {
+        ".docx": 2,
+        ".ppt": 1
       },
       "subdirs": []
     },
@@ -462,6 +630,79 @@
     },
     {
       "college": "机械",
+      "name": "机械设计基础",
+      "files": 7,
+      "bytes": 33535299,
+      "human_bytes": "32.0 MB",
+      "exts": {
+        ".pdf": 4,
+        ".doc": 1,
+        ".docx": 1,
+        ".pptx": 1
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "机电控制实验",
+      "files": 25,
+      "bytes": 35701223,
+      "human_bytes": "34.0 MB",
+      "exts": {
+        ".jpg": 14,
+        ".mwp": 4,
+        ".docx": 3,
+        ".awl": 2,
+        ".txt": 1,
+        ".xls": 1
+      },
+      "subdirs": [
+        "机电控制技术-PLC变频调速",
+        "机电控制技术实验=plc红绿灯"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "机电控制技术",
+      "files": 40,
+      "bytes": 90628857,
+      "human_bytes": "86.4 MB",
+      "exts": {
+        ".ppt": 17,
+        ".pdf": 12,
+        ".doc": 9,
+        ".docx": 1,
+        ".xlsx": 1
+      },
+      "subdirs": [
+        "机电控制技术PPT",
+        "机电控制技术作业 布置"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "机电装备运维",
+      "files": 22,
+      "bytes": 25807654,
+      "human_bytes": "24.6 MB",
+      "exts": {
+        ".md": 4,
+        ".svg": 4,
+        ".docx": 3,
+        ".pdf": 3,
+        ".py": 2,
+        ".xls": 2,
+        ".doc": 1,
+        ".json": 1,
+        ".mat": 1,
+        ".txt": 1
+      },
+      "subdirs": [
+        "设备健康管理PHM"
+      ]
+    },
+    {
+      "college": "机械",
       "name": "材料力学",
       "files": 56,
       "bytes": 218115951,
@@ -474,6 +715,74 @@
       "subdirs": [
         "实验",
         "课件"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "测试技术",
+      "files": 39,
+      "bytes": 83785255,
+      "human_bytes": "79.9 MB",
+      "exts": {
+        ".pdf": 34,
+        ".txt": 3,
+        ".doc": 1,
+        ".png": 1
+      },
+      "subdirs": [
+        "PPT Chapter1-5",
+        "测试技术（复习-知识梳理)",
+        "项目设计二-数据"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "液压与气压传动",
+      "files": 11,
+      "bytes": 112589571,
+      "human_bytes": "107.4 MB",
+      "exts": {
+        ".pdf": 10,
+        ".docx": 1
+      },
+      "subdirs": [
+        "液压与气动传动"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "液压与气压传动实验",
+      "files": 2,
+      "bytes": 12365287,
+      "human_bytes": "11.8 MB",
+      "exts": {
+        ".docx": 2
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "热工基础",
+      "files": 3,
+      "bytes": 10179302,
+      "human_bytes": "9.7 MB",
+      "exts": {
+        ".pdf": 3
+      },
+      "subdirs": []
+    },
+    {
+      "college": "机械",
+      "name": "特种加工与先进制造",
+      "files": 11,
+      "bytes": 82312851,
+      "human_bytes": "78.5 MB",
+      "exts": {
+        ".pdf": 6,
+        ".pptx": 5
+      },
+      "subdirs": [
+        "特种加工一"
       ]
     },
     {
@@ -492,6 +801,20 @@
         "笔记",
         "试卷",
         "课件"
+      ]
+    },
+    {
+      "college": "机械",
+      "name": "车辆拆装实验",
+      "files": 16,
+      "bytes": 12129317,
+      "human_bytes": "11.6 MB",
+      "exts": {
+        ".jpg": 15,
+        ".docx": 1
+      },
+      "subdirs": [
+        "车辆拆装第一次实验"
       ]
     },
     {
@@ -861,19 +1184,20 @@
     {
       "college": "电子与信息",
       "name": "电磁场理论",
-      "files": 53,
-      "bytes": 30706330,
-      "human_bytes": "29.3 MB",
+      "files": 56,
+      "bytes": 34585453,
+      "human_bytes": "33.0 MB",
       "exts": {
-        ".pdf": 44,
+        ".pdf": 45,
         ".swf": 7,
-        ".docx": 1,
-        ".md": 1
+        ".docx": 2,
+        ".md": 2
       },
       "subdirs": [
         "exam",
         "homework",
         "动画",
+        "医疗装备-电磁场参考",
         "课件"
       ]
     },
@@ -1044,14 +1368,14 @@
     {
       "college": "研究生院",
       "name": "公共课",
-      "files": 117,
-      "bytes": 341878690,
+      "files": 116,
+      "bytes": 341878528,
       "human_bytes": "326.0 MB",
       "exts": {
         ".pdf": 59,
         ".ppt": 15,
         ".pptx": 15,
-        ".docx": 14,
+        ".docx": 13,
         ".md": 5,
         ".doc": 3,
         ".jpg": 3,
@@ -1337,8 +1661,8 @@
     {
       "college": "计软智",
       "name": "SEUCSE_undergraduate_materials",
-      "files": 1028,
-      "bytes": 518925551,
+      "files": 1027,
+      "bytes": 518925386,
       "human_bytes": "494.9 MB",
       "exts": {
         ".png": 200,
@@ -1354,7 +1678,7 @@
         ".m": 20,
         ".java": 16,
         ".h": 14,
-        ".pptx": 10,
+        ".pptx": 9,
         ".xlsx": 5,
         ".accdb": 4,
         ".ppt": 4,
@@ -1392,16 +1716,17 @@
     {
       "college": "计软智",
       "name": "微机原理",
-      "files": 27,
-      "bytes": 142901115,
-      "human_bytes": "136.3 MB",
+      "files": 30,
+      "bytes": 143736628,
+      "human_bytes": "137.1 MB",
       "exts": {
-        ".pdf": 25,
-        ".md": 2
+        ".pdf": 27,
+        ".md": 3
       },
       "subdirs": [
         "exam",
-        "微机试卷"
+        "微机试卷",
+        "本地课程资料"
       ]
     },
     {

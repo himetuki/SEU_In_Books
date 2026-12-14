@@ -18,3 +18,7 @@
 - 无同名文件冲突。
 - 来源课程根 README 已改名保留：`readme.md` → `README--awesome-seu--lower.md`；`README.md` → `README--awesome-seu.md`
 - 课程名称映射与合并备注见上表“说明”列。
+
+## 本地学习资料
+
+- 维护者本地学习资料 `计软智/微机原理/本地课程资料`（AGPL-3.0，已完成脱敏，原目录层次保留）。

@@ -6,12 +6,12 @@
   "source_archive": "Course-Sharing/教务处/来源说明",
   "toolchains": "tool-chains",
   "source_git": "tool-chains/source-git",
-  "last_update": "2025-06-30",
+  "last_update": "2026-12-14",
   "totals": {
     "categories": 17,
-    "courses": 91,
-    "files": 7450,
-    "bytes": 11186843632
+    "courses": 112,
+    "files": 8091,
+    "bytes": 12566340618
   },
   "categories": [
     {
@@ -35,14 +35,14 @@
     {
       "name": "数学",
       "courses": 11,
-      "files": 312,
+      "files": 314,
       "last_update": "2024-02-20"
     },
     {
       "name": "机械",
-      "courses": 11,
-      "files": 888,
-      "last_update": "2025-06-30"
+      "courses": 31,
+      "files": 1410,
+      "last_update": "2026-12-14"
     },
     {
       "name": "法学院",
@@ -59,7 +59,7 @@
     {
       "name": "电子与信息",
       "courses": 27,
-      "files": 632,
+      "files": 635,
       "last_update": "2023-03-20"
     },
     {
@@ -71,13 +71,13 @@
     {
       "name": "研究生院",
       "courses": 1,
-      "files": 117,
+      "files": 116,
       "last_update": "2024-12-23"
     },
     {
       "name": "网安",
-      "courses": 6,
-      "files": 3220,
+      "courses": 7,
+      "files": 3333,
       "last_update": "2020-09-30"
     },
     {
@@ -95,7 +95,7 @@
     {
       "name": "计软智",
       "courses": 14,
-      "files": 1864,
+      "files": 1866,
       "last_update": "2023-08-12"
     },
     {
@@ -251,8 +251,8 @@
     {
       "college": "数学",
       "name": "计算方法",
-      "files": 52,
-      "bytes": 66098201,
+      "files": 54,
+      "bytes": 66153762,
       "last_update": "2024-02-20"
     },
     {
@@ -271,6 +271,13 @@
     },
     {
       "college": "机械",
+      "name": "公差与测量实验",
+      "files": 40,
+      "bytes": 23276550,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
       "name": "制造基础实践",
       "files": 63,
       "bytes": 106072202,
@@ -279,8 +286,8 @@
     {
       "college": "机械",
       "name": "学习资料",
-      "files": 511,
-      "bytes": 1360337928,
+      "files": 508,
+      "bytes": 1359958959,
       "last_update": "2025-06-30"
     },
     {
@@ -313,10 +320,66 @@
     },
     {
       "college": "机械",
+      "name": "控制工程基础",
+      "files": 12,
+      "bytes": 6130140,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机器人实验",
+      "files": 30,
+      "bytes": 16748112,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机器人技术",
+      "files": 103,
+      "bytes": 605192881,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工程学",
+      "files": 17,
+      "bytes": 122408058,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工程实验",
+      "files": 13,
+      "bytes": 54696643,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机械制造工艺课程设计",
+      "files": 117,
+      "bytes": 31563301,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
       "name": "机械原理",
       "files": 32,
       "bytes": 12309584,
       "last_update": "2024-02-21"
+    },
+    {
+      "college": "机械",
+      "name": "机械基础实验",
+      "files": 8,
+      "bytes": 4381319,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机械测控与系统实验",
+      "files": 11,
+      "bytes": 9154466,
+      "last_update": "2026-12-13"
     },
     {
       "college": "机械",
@@ -327,10 +390,45 @@
     },
     {
       "college": "机械",
+      "name": "机械设计与制造综合实践",
+      "files": 3,
+      "bytes": 2356948,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
       "name": "机械设计原理与方法",
-      "files": 92,
-      "bytes": 368485532,
+      "files": 87,
+      "bytes": 368125964,
       "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "机械设计基础",
+      "files": 7,
+      "bytes": 33535299,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机电控制实验",
+      "files": 25,
+      "bytes": 35701223,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机电控制技术",
+      "files": 40,
+      "bytes": 90628857,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "机电装备运维",
+      "files": 22,
+      "bytes": 25807654,
+      "last_update": "2026-12-14"
     },
     {
       "college": "机械",
@@ -341,10 +439,52 @@
     },
     {
       "college": "机械",
+      "name": "测试技术",
+      "files": 39,
+      "bytes": 83785255,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "液压与气压传动",
+      "files": 11,
+      "bytes": 112589571,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "液压与气压传动实验",
+      "files": 2,
+      "bytes": 12365287,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "热工基础",
+      "files": 3,
+      "bytes": 10179302,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
+      "name": "特种加工与先进制造",
+      "files": 11,
+      "bytes": 82312851,
+      "last_update": "2026-12-13"
+    },
+    {
+      "college": "机械",
       "name": "理论力学",
       "files": 39,
       "bytes": 182020928,
       "last_update": "2024-02-20"
+    },
+    {
+      "college": "机械",
+      "name": "车辆拆装实验",
+      "files": 16,
+      "bytes": 12129317,
+      "last_update": "2026-12-13"
     },
     {
       "college": "物理",
@@ -517,8 +657,8 @@
     {
       "college": "电子与信息",
       "name": "电磁场理论",
-      "files": 53,
-      "bytes": 30706330,
+      "files": 56,
+      "bytes": 34585453,
       "last_update": "2023-03-20"
     },
     {
@@ -601,8 +741,8 @@
     {
       "college": "研究生院",
       "name": "公共课",
-      "files": 117,
-      "bytes": 341878690,
+      "files": 116,
+      "bytes": 341878528,
       "last_update": "2024-12-23"
     },
     {
@@ -610,6 +750,13 @@
       "name": "SEU-CyberSecurity-courses",
       "files": 821,
       "bytes": 493881036,
+      "last_update": "—"
+    },
+    {
+      "college": "网安",
+      "name": "SEU_553",
+      "files": 113,
+      "bytes": 522619,
       "last_update": "—"
     },
     {
@@ -664,8 +811,8 @@
     {
       "college": "计软智",
       "name": "SEUCSE_undergraduate_materials",
-      "files": 1028,
-      "bytes": 518925551,
+      "files": 1027,
+      "bytes": 518925386,
       "last_update": "—"
     },
     {
@@ -678,8 +825,8 @@
     {
       "college": "计软智",
       "name": "微机原理",
-      "files": 27,
-      "bytes": 142901115,
+      "files": 30,
+      "bytes": 143736628,
       "last_update": "2023-03-20"
     },
     {

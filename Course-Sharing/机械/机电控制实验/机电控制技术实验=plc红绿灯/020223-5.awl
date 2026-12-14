@@ -1,0 +1,99 @@
+ORGANIZATION_BLOCK 主程序:OB1
+TITLE=
+BEGIN
+Network 1 
+LD     I0.0
+=      M0.0
+Network 2 
+LD     M0.0
+A      I0.1
+=      M0.1
+Network 3 
+LD     M0.0
+AN     T41
+TON    T40, 200
+Network 4 
+LD     M0.0
+A      T40
+TON    T41, 200
+Network 5 
+LD     M0.0
+AN     T40
+O      M0.1
+=      Q0.3
+Network 6 
+LD     M0.0
+A      T40
+O      M0.1
+=      Q0.0
+Network 7 
+LD     M0.0
+AN     T51
+TON    T50, 100
+Network 8 
+LD     M0.0
+A      T50
+TON    T51, 100
+Network 9 
+LD     M0.0
+A      T50
+TON    T60, 50
+Network 10 
+LD     M0.0
+AN     M0.1
+AN     T40
+A      T60
+=      Q0.1
+Network 11 
+LD     M0.0
+AN     M0.1
+A      T40
+A      T60
+=      Q0.4
+Network 12 
+LD     M0.0
+A      T50
+AN     T60
+AN     T36
+TON    T35, 50
+Network 13 
+LD     M0.0
+A      T35
+TON    T36, 50
+Network 14 
+LD     M0.0
+AN     M0.1
+AN     T40
+AN     T50
+LD     M0.0
+AN     M0.1
+AN     T40
+A      T50
+A      T35
+OLD
+=      Q0.2
+Network 15 
+LD     M0.0
+AN     M0.1
+A      T40
+AN     T50
+LD     M0.0
+AN     M0.1
+A      T40
+A      T50
+A      T35
+OLD
+=      Q0.5
+END_ORGANIZATION_BLOCK
+SUBROUTINE_BLOCK SBR_0:SBR0
+TITLE=子程序注释
+BEGIN
+Network 1 // 网络标题
+// 网络注释
+END_SUBROUTINE_BLOCK
+INTERRUPT_BLOCK INT_0:INT0
+TITLE=中断程序注释
+BEGIN
+Network 1 // 网络标题
+// 网络注释
+END_INTERRUPT_BLOCK

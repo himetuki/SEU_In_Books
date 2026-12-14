@@ -65,6 +65,36 @@
 
 新增 MIT 许可证文本见 [`LICENSES/MIT.txt`](LICENSES/MIT.txt)。第三方项目目录内的原始 `LICENSE` 与 README 保持不变。
 
+## 本地自有学习资料（2026-12-14）
+
+以下资料为维护者本人整理、已脱敏的学习资料，按 **AGPL-3.0** 授权；不包含本次新增第三方项目的内容：
+
+- `Course-Sharing/机械/车辆拆装实验/`
+- `Course-Sharing/机械/公差与测量实验/`
+- `Course-Sharing/机械/机电控制实验/`
+- `Course-Sharing/机械/机器人实验/`
+- `Course-Sharing/机械/机械测控与系统实验/`
+- `Course-Sharing/机械/机械基础实验/`
+- `Course-Sharing/机械/机械制造工程实验/`
+- `Course-Sharing/机械/特种加工与先进制造/`
+- `Course-Sharing/机械/液压与气压传动实验/`
+- `Course-Sharing/机械/测试技术/`
+- `Course-Sharing/机械/机电控制技术/`
+- `Course-Sharing/机械/机电装备运维/`
+- `Course-Sharing/机械/机器人技术/`
+- `Course-Sharing/机械/机械设计基础/`
+- `Course-Sharing/机械/机械设计与制造综合实践/`
+- `Course-Sharing/机械/机械制造工程学/`
+- `Course-Sharing/机械/机械制造工艺课程设计/`
+- `Course-Sharing/机械/控制工程基础/`
+- `Course-Sharing/机械/热工基础/`
+- `Course-Sharing/机械/液压与气压传动/`
+- `Course-Sharing/数学/计算方法/本地课程资料/`
+- `Course-Sharing/计软智/微机原理/本地课程资料/`
+- `Course-Sharing/电子与信息/电磁场理论/医疗装备-电磁场参考/`
+
+资料落位清单见 [`tool-chains/docs/LOCAL-MATERIALS-MAP.md`](tool-chains/docs/LOCAL-MATERIALS-MAP.md)。
+
 ## 贡献者
 
 提交原创内容即表示同意该原创部分按 **AGPL-3.0** 授权。提交第三方资料时必须在课程 README 或来源说明中标注来源与许可；无法确认许可的资料不得声称适用 AGPL3/GPL3。

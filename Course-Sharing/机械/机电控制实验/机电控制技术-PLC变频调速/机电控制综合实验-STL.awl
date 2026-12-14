@@ -1,0 +1,79 @@
+ORGANIZATION_BLOCK Ö÷³ÌÐò:OB1
+TITLE=³ÌÐò×¢ÊÍ
+BEGIN
+Network 1 // ÍøÂç±êÌâ
+// ÍøÂç×¢ÊÍ
+LD     I0.0
+O      M0.0
+AN     I0.1
+=      M0.0
+Network 2 
+LD     M0.0
+AN     I0.1
+=      Q0.7
+Network 3 
+LD     M0.0
+LPS
+AW>=   T40, 0
+AW<=   T40, 100
+AN     I0.1
+S      Q0.0, 1
+R      Q0.1, 1
+R      Q0.2, 1
+LRD
+AW>=   T40, 100
+AW<=   T40, 200
+AN     I0.1
+R      Q0.0, 1
+S      Q0.1, 1
+R      Q0.2, 1
+LRD
+AW>=   T40, 200
+AW<=   T40, 300
+AN     I0.1
+S      Q0.0, 1
+S      Q0.1, 1
+R      Q0.2, 1
+LRD
+AW>=   T40, 300
+AW<=   T40, 400
+AN     I0.1
+R      Q0.0, 1
+R      Q0.1, 1
+S      Q0.2, 1
+LRD
+AW>=   T40, 400
+AW<=   T40, 500
+AN     I0.1
+S      Q0.0, 1
+R      Q0.1, 1
+S      Q0.2, 1
+LPP
+AW>=   T40, 500
+AW<=   T40, 600
+AN     I0.1
+R      Q0.0, 1
+S      Q0.1, 1
+S      Q0.2, 1
+Network 4 
+LD     M0.0
+AN     T40
+TON    T40, 600
+Network 5 
+LDN    M0.0
+R      Q0.0, 1
+R      Q0.1, 1
+R      Q0.2, 1
+END_ORGANIZATION_BLOCK
+SUBROUTINE_BLOCK SBR_0:SBR0
+TITLE=×Ó³ÌÐò×¢ÊÍ
+BEGIN
+Network 1 // ÍøÂç±êÌâ
+// ÍøÂç×¢ÊÍ
+END_SUBROUTINE_BLOCK
+INTERRUPT_BLOCK INT_0:INT0
+TITLE=ÖÐ¶Ï³ÌÐò×¢ÊÍ
+BEGIN
+Network 1 // ÍøÂç±êÌâ
+// ÍøÂç×¢ÊÍ
+END_INTERRUPT_BLOCK
