@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从仓库现有索引生成 GitHub Pages 静态站点数据。"""
+"""从仓库现有索引与未 fork 项目课程元数据生成 GitHub Pages 静态站点数据。"""
 from __future__ import annotations
 
 import json
@@ -57,6 +57,66 @@ def parse_unpulled(text: str) -> list[dict]:
     return rows
 
 
+def parse_frontmatter(path: Path) -> dict[str, str]:
+    text = path.read_text(encoding="utf-8")
+    if not text.startswith("---"):
+        return {}
+    end = text.find("\n---", 3)
+    if end < 0:
+        return {}
+    fields: dict[str, str] = {}
+    for line in text[3:end].splitlines():
+        if ":" in line:
+            key, value = line.split(":", 1)
+            fields[key.strip()] = value.strip()
+    return fields
+
+
+def scan_external_courses() -> list[dict]:
+    courses = []
+    course_root = ROOT / "Course-Sharing"
+    for college_dir in sorted(course_root.iterdir(), key=lambda p: p.name):
+        if not college_dir.is_dir() or college_dir.name.startswith("."):
+            continue
+        for project_dir in sorted(college_dir.iterdir(), key=lambda p: p.name):
+            if not project_dir.is_dir() or project_dir.name.startswith("."):
+                continue
+            container = project_dir / "README.md"
+            if not container.exists() or "external-course-container" not in container.read_text(encoding="utf-8", errors="ignore"):
+                continue
+            for md in sorted(project_dir.glob("*.md")):
+                if md.name == "README.md":
+                    continue
+                fields = parse_frontmatter(md)
+                if not fields.get("课程名"):
+                    continue
+                repo = fields.get("来源仓库", "")
+                source_name = repo.replace("https://github.com/", "").strip("/")
+                courses.append(
+                    {
+                        "id": f"external-{college_dir.name}-{project_dir.name}-{fields['课程名']}",
+                        "name": fields["课程名"],
+                        "college": fields.get("授课学院", college_dir.name),
+                        "files": 0,
+                        "bytes": 0,
+                        "human_bytes": "外部项目",
+                        "last_update": fields.get("来源更新", "—"),
+                        "subdirs": [fields.get("来源路径", "")],
+                        "exts": {},
+                        "path": md.relative_to(ROOT).as_posix(),
+                        "url": repo,
+                        "readme_url": repo,
+                        "external": True,
+                        "source_name": source_name,
+                        "source_path": fields.get("来源路径", ""),
+                        "license": fields.get("来源许可", "来源不明"),
+                        "description": fields.get("简介", ""),
+                        "repo_description": fields.get("来源定位", ""),
+                    }
+                )
+    return courses
+
+
 def main() -> int:
     manifest = json.loads((ROOT / "manifest.json").read_text(encoding="utf-8"))
     catalog = json.loads((ROOT / "tool-chains/data/catalog.json").read_text(encoding="utf-8"))
@@ -83,20 +143,25 @@ def main() -> int:
                 "path": path,
                 "url": f"{REPO_URL}/tree/master/{quote(path, safe='/')}",
                 "readme_url": f"{REPO_URL}/blob/master/{quote(path + '/README.md', safe='/')}",
+                "external": False,
             }
         )
+    internal_count = len(courses)
+    external = scan_external_courses()
+    courses.extend(external)
     order = {name: i for i, name in enumerate(category_order)}
     courses.sort(key=lambda c: (order.get(c["college"], 999), c["name"]))
 
     categories = []
     for cat in manifest.get("categories", []):
         items = [c for c in courses if c["college"] == cat["name"]]
+        dates = [c["last_update"] for c in items if c.get("last_update") and c["last_update"] != "—"]
         categories.append(
             {
                 "name": cat["name"],
                 "courses": len(items),
                 "files": sum(c["files"] for c in items),
-                "last_update": cat.get("last_update", "—"),
+                "last_update": max(dates) if dates else cat.get("last_update", "—"),
             }
         )
 
@@ -110,6 +175,7 @@ def main() -> int:
         if m:
             release_assets.append({"name": m.group(1).strip(), "size": m.group(2).strip(), "desc": m.group(3).strip()})
 
+    totals = catalog.get("totals", {})
     data = {
         "repo": {
             "name": "SEU-Learning-Materials",
@@ -121,10 +187,12 @@ def main() -> int:
         },
         "stats": {
             "categories": len(categories),
-            "courses": catalog.get("totals", {}).get("dirs", len(courses)),
-            "files": catalog.get("totals", {}).get("files", 0),
-            "bytes": catalog.get("totals", {}).get("bytes", 0),
-            "human_bytes": human(catalog.get("totals", {}).get("bytes", 0)),
+            "courses": internal_count + len(external),
+            "internal_courses": internal_count,
+            "external_courses": len(external),
+            "files": totals.get("files", 0),
+            "bytes": totals.get("bytes", 0),
+            "human_bytes": human(totals.get("bytes", 0)),
         },
         "categories": categories,
         "courses": courses,
@@ -156,7 +224,7 @@ def main() -> int:
     }
     SITE_DIR.mkdir(parents=True, exist_ok=True)
     (SITE_DIR / "data.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"site data: {len(courses)} courses, {len(categories)} categories, {len(data['references']['unpulled'])} unpulled")
+    print(f"site data: {internal_count} internal + {len(external)} external courses, {len(categories)} categories")
     return 0
 
 

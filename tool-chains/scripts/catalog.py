@@ -121,6 +121,9 @@ def scan_courses() -> list[dict]:
                     continue
                 if not any(course_dir.iterdir()):
                     continue
+                container_readme = course_dir / "README.md"
+                if container_readme.exists() and "external-course-container" in container_readme.read_text(encoding="utf-8", errors="ignore"):
+                    continue
                 courses.append(scan_course(course_dir, college_dir.name))
         return courses
 

@@ -29,6 +29,7 @@ function externalLink(url, label) {
 function setStats(stats) {
   $('[data-stat="categories"]').textContent = formatNumber(stats.categories);
   $('[data-stat="courses"]').textContent = formatNumber(stats.courses);
+  $('[data-stat="external_courses"]').textContent = formatNumber(stats.external_courses);
   $('[data-stat="files"]').textContent = formatNumber(stats.files);
   $('[data-stat="bytes"]').textContent = stats.human_bytes || "—";
 }
@@ -88,20 +89,25 @@ function renderCourses() {
 
   grid.innerHTML = list
     .map((course) => {
-      const subdirs = (course.subdirs || []).slice(0, 4).join(" · ");
-      return `<button class="course-card" type="button" data-course-id="${escapeHtml(course.id)}">
+      const external = course.external === true;
+      const subdirs = external ? (course.source_path || "") : (course.subdirs || []).slice(0, 4).join(" · ");
+      const open = external
+        ? `<a class="course-card course-card-external" href="${escapeHtml(course.url)}" target="_blank" rel="noopener noreferrer">`
+        : `<button class="course-card" type="button" data-course-id="${escapeHtml(course.id)}">`;
+      const close = external ? "</a>" : "</button>";
+      const meta = external
+        ? `<span>外部项目</span><span>${escapeHtml(course.source_name)}</span>`
+        : `<span>${formatNumber(course.files)} 个文件</span><span>${escapeHtml(course.human_bytes)}</span>`;
+      return `${open}
         <span class="course-card-top">
           <span class="course-college">${escapeHtml(course.college)}</span>
           <span class="course-updated">${escapeHtml(course.last_update || "—")}</span>
         </span>
         <h3>${escapeHtml(course.name)}</h3>
         ${subdirs ? `<p class="course-subdirs">${escapeHtml(subdirs)}</p>` : ""}
-        <span class="course-meta">
-          <span>${formatNumber(course.files)} 个文件</span>
-          <span>${escapeHtml(course.human_bytes)}</span>
-        </span>
+        <span class="course-meta">${meta}</span>
         <span class="course-arrow" aria-hidden="true">↗</span>
-      </button>`;
+      ${close}`;
     })
     .join("");
 }
@@ -135,7 +141,6 @@ function renderReferences() {
   const { unpulled = [], tools = [], urls = [] } = state.data.references || {};
   $("#tool-count").textContent = tools.length;
   $("#url-count").textContent = urls.length;
-  $("#unpulled-count").textContent = unpulled.length;
 
   $("#tool-list").innerHTML = tools
     .map((item) => `<li>${externalLink(item.url, item.name)}<small>${escapeHtml(item.desc)}</small></li>`)
@@ -149,9 +154,6 @@ function renderReferences() {
     $("#url-list").innerHTML = "<li><small>暂无常用网址。</small></li>";
   }
 
-  $("#unpulled-list").innerHTML = unpulled
-    .map((item) => `<div class="unpulled-item">${externalLink(item.url, item.name)}<span class="unpulled-tag">${escapeHtml(item.license)}</span><p>${escapeHtml(item.desc)}</p></div>`)
-    .join("");
 }
 
 function renderReleases() {

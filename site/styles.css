@@ -390,6 +390,10 @@ h1 em::after {
   background: var(--surface);
 }
 
+.stat-grid > div:last-child:nth-child(odd) {
+  grid-column: span 2;
+}
+
 .stat-grid dt {
   color: var(--muted);
   font-size: 12px;
@@ -588,7 +592,25 @@ h1 em::after {
   background: var(--surface);
   color: var(--ink);
   text-align: left;
+  text-decoration: none;
   transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.course-card-external {
+  border-color: #d8c8a9;
+  background: linear-gradient(145deg, #fffdf8, #fbf6ea);
+}
+
+.course-card-external .course-college {
+  color: var(--amber);
+}
+
+.course-card-external .course-college::before {
+  background: var(--amber);
+}
+
+.course-card-external:hover {
+  border-color: var(--amber);
 }
 
 .course-card:hover {
