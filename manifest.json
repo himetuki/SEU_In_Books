@@ -125,11 +125,12 @@
       "last_update": "2023-03-20"
     },
     {
-      "name": "himetuki/SEU_In_Books",
-      "url": "https://github.com/himetuki/SEU_In_Books",
+      "name": "himetuki/SEU-Learning-Materials",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials",
       "archive": "Course-Sharing/教务处/来源说明/SEU_In_Books",
       "last_update": "2024-02-21",
-      "branches": 3
+      "branches": 3,
+      "original_name": "himetuki/SEU_In_Books"
     },
     {
       "name": "zjdx1998/seucourseshare",
@@ -140,7 +141,7 @@
     },
     {
       "name": "Release 2024-02-20",
-      "url": "https://github.com/himetuki/SEU_In_Books/releases/tag/zip",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip",
       "archive": "Course-Sharing/教务处/来源说明/Release-2024-02-20",
       "last_update": "2024-02-20",
       "assets": [

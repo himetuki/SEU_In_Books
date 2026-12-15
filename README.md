@@ -1,4 +1,4 @@
-# 📚 SEU-Sharing 东南大学课程资料共享
+# 📚 SEU-Learning-Materials 东南大学课程资料共享
 
 > 东南大学课程资料与开源项目索引，参考 [FDU-Sharing](https://github.com/victkk/FDU-Sharing) 的多人贡献机制。
 
@@ -47,9 +47,9 @@
 | 来源项目 | 内容 | 本地归档 | 最后更新 |
 | --- | --- | --- | --- |
 | [preminstrel/awesome-seu](https://github.com/preminstrel/awesome-seu) | 课程资料主库 | `Course-Sharing/教务处/来源说明/awesome-seu/` | 2023-03-20 |
-| [himetuki/SEU_In_Books](https://github.com/himetuki/SEU_In_Books) | 机械学习资料、C++ 实验代码（3 个分支） | `Course-Sharing/教务处/来源说明/SEU_In_Books/` | 2024-02-21 |
+| [himetuki/SEU-Learning-Materials（原 SEU_In_Books）](https://github.com/himetuki/SEU-Learning-Materials) | 机械学习资料、C++ 实验代码（3 个分支） | `Course-Sharing/教务处/来源说明/SEU_In_Books/` | 2024-02-21 |
 | [zjdx1998/seucourseshare](https://github.com/zjdx1998/seucourseshare) | 各学院课程资料（10 个分支） | `Course-Sharing/教务处/来源说明/seucourseshare/` | 2020-09-30 |
-| [Release 2024-02-20](https://github.com/himetuki/SEU_In_Books/releases/tag/zip) | 机械大二上/下补充资料（a/b zip） | `Course-Sharing/教务处/来源说明/Release-2024-02-20/` | 2024-02-20 |
+| [Release 2024-02-20](https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip) | 机械大二上/下补充资料（a/b zip） | `Course-Sharing/教务处/来源说明/Release-2024-02-20/` | 2024-02-20 |
 
 三个来源仓库的课程资料已合并到 `Course-Sharing/`；原顶层仓库目录不再保留，README、许可证、分支说明归档在 `Course-Sharing/教务处/来源说明/`，`.git` 历史归档在 `tool-chains/source-git/`。
 

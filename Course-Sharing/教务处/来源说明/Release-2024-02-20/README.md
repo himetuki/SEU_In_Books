@@ -1,6 +1,6 @@
 # Release 2024-02-20
 
-来源：https://github.com/himetuki/SEU_In_Books/releases/tag/zip
+来源：https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip
 
 | 资产 | 大小 | 说明 |
 | --- | ---: | --- |

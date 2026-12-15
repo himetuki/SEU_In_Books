@@ -24,7 +24,7 @@
 | 当前根 `LICENSE`（更换前） | GPL-3.0 | 原仓库按 GPL-3.0 分发；不能单方面把第三方 GPL3 部分改写成 AGPL3 |
 | `preminstrel/awesome-seu` | GPL-3.0（GitHub API 与上游 `LICENSE`） | GPL3 与 AGPL3 可以组合分发，但 GPL3 部分仍受 GPL3 约束，不能被整体重新许可为 AGPL3 |
 | `zjdx1998/seucourseshare` | **无许可证**（GitHub API `license: null`，仓库无 LICENSE） | 未授予再许可权，不能纳入 AGPL3；也不应假定为 GPL3 |
-| `himetuki/SEU_In_Books` 源分支 | **CC0-1.0**（三个分支内 `LICENSE`） | 维护者对自己创作部分可选择 AGPL3；但已发出的 CC0 授权不可撤回，旧副本仍可依 CC0 使用 |
+| `himetuki/SEU-Learning-Materials` 源分支 | **CC0-1.0**（三个分支内 `LICENSE`） | 维护者对自己创作部分可选择 AGPL3；但已发出的 CC0 授权不可撤回，旧副本仍可依 CC0 使用 |
 | `Course-Sharing` 中的教材、课件、试卷、论文、图片、软件 | 多数为第三方作者/出版社/教师权利 | 维护者无权将这些内容改为 AGPL3；AGPL3 不覆盖它们 |
 | 仓库根脚本、工作流、文档、索引 | 维护者原创 | 可采用 AGPL-3.0 |
 

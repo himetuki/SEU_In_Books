@@ -63,8 +63,8 @@ Course-Sharing/计软智/C++/实验/2023-实验3-链表.cpp
 
 ```bash
 # 1. 在 GitHub 网页 Fork 本仓库
-git clone --filter=blob:none --sparse https://github.com/<你的用户名>/SEU-Sharing.git
-cd SEU-Sharing
+git clone --filter=blob:none --sparse https://github.com/<你的用户名>/SEU-Learning-Materials.git
+cd SEU-Learning-Materials
 
 # 2. 只检出你要贡献的课程 + 工具目录
 git sparse-checkout set Course-Sharing tool-chains .github
