@@ -331,7 +331,9 @@ function bindEvents() {
     const button = event.target.closest("[data-category]");
     if (!button) return;
     state.category = button.dataset.category;
-    renderCategoryChips();
+    $("#category-chips").querySelectorAll("[data-category]").forEach((chip) => {
+      chip.setAttribute("aria-pressed", String(chip.dataset.category === state.category));
+    });
     renderCourses();
   });
 
