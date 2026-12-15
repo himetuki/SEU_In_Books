@@ -4,7 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="SEU-Learning-Materials：东南大学课程资料与学习资源索引，按授课学院整理课程资料、实验课程与复习资源。">
+  <meta name="theme-color" content="#0d1411">
   <title>SEU-Learning-Materials · 东南大学课程资料</title>
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("seu-learning-materials-theme");
+        document.documentElement.dataset.theme = saved === "light" ? "light" : "dark";
+      } catch (error) {
+        document.documentElement.dataset.theme = "dark";
+      }
+    })();
+  </script>
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -25,6 +36,11 @@
         <a href="#about">关于</a>
         <a class="nav-external" href="https://github.com/himetuki/SEU-Learning-Materials" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-label="切换到浅色主题" title="切换到浅色主题">
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">☀</span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">☾</span>
+        <span class="theme-label" id="theme-label">深色</span>
+      </button>
     </div>
   </header>
 

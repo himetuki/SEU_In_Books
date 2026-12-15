@@ -9,6 +9,113 @@ const state = {
   order: new Map(),
 };
 
+const THEME_STORAGE_KEY = "seu-learning-materials-theme";
+const THEME_DEFAULT = "dark";
+const THEME_LABELS = { dark: "深色", light: "浅色" };
+const THEME_COLORS = { dark: "#0d1411", light: "#f4f3ed" };
+const THEME_RIPPLE_FALLBACK_MS = 900;
+let themeTransitioning = false;
+
+function currentTheme() {
+  return document.documentElement.dataset.theme === "light" ? "light" : "dark";
+}
+
+function updateThemeButton(theme) {
+  const button = $("#theme-toggle");
+  if (!button) return;
+  const next = theme === "dark" ? "light" : "dark";
+  const currentLabel = THEME_LABELS[theme];
+  const nextLabel = THEME_LABELS[next];
+  button.setAttribute("aria-label", `当前${currentLabel}主题，切换到${nextLabel}主题`);
+  button.title = `切换到${nextLabel}主题`;
+  const label = $("#theme-label");
+  if (label) label.textContent = currentLabel;
+}
+
+function applyTheme(theme, persist = true) {
+  const normalized = theme === "light" ? "light" : "dark";
+  document.documentElement.dataset.theme = normalized;
+  if (persist) {
+    try {
+      localStorage.setItem(THEME_STORAGE_KEY, normalized);
+    } catch (error) {
+      // localStorage 不可用时仍切换当前页面主题
+    }
+  }
+  const meta = document.querySelector('meta[name="theme-color"]');
+  if (meta) meta.setAttribute("content", THEME_COLORS[normalized]);
+  updateThemeButton(normalized);
+}
+
+function runThemeRipple(next, x, y, radius) {
+  const overlay = document.createElement("div");
+  overlay.className = "theme-ripple";
+  overlay.dataset.theme = next;
+  overlay.setAttribute("aria-hidden", "true");
+  overlay.style.setProperty("--theme-origin-x", `${x}px`);
+  overlay.style.setProperty("--theme-origin-y", `${y}px`);
+  overlay.style.setProperty("--theme-circle-radius", `${radius}px`);
+  document.body.appendChild(overlay);
+  themeTransitioning = true;
+  let finished = false;
+  const finish = () => {
+    if (finished) return;
+    finished = true;
+    applyTheme(next);
+    requestAnimationFrame(() => {
+      overlay.remove();
+      themeTransitioning = false;
+    });
+  };
+  overlay.addEventListener("animationend", finish, { once: true });
+  window.setTimeout(finish, THEME_RIPPLE_FALLBACK_MS);
+}
+
+function toggleTheme(event) {
+  if (themeTransitioning) return;
+  const button = event.currentTarget;
+  const next = currentTheme() === "dark" ? "light" : "dark";
+  const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (reduceMotion) {
+    applyTheme(next);
+    return;
+  }
+  const rect = button.getBoundingClientRect();
+  const x = Math.round(rect.left + rect.width / 2);
+  const y = Math.round(rect.top + rect.height / 2);
+  const radius = Math.ceil(Math.hypot(Math.max(x, window.innerWidth - x), Math.max(y, window.innerHeight - y)));
+  const root = document.documentElement;
+  root.style.setProperty("--theme-origin-x", `${x}px`);
+  root.style.setProperty("--theme-origin-y", `${y}px`);
+  root.style.setProperty("--theme-circle-radius", `${radius}px`);
+  if (typeof document.startViewTransition === "function") {
+    themeTransitioning = true;
+    const transition = document.startViewTransition(() => applyTheme(next));
+    if (transition && transition.finished) {
+      transition.finished.finally(() => {
+        themeTransitioning = false;
+      });
+    } else {
+      themeTransitioning = false;
+    }
+    return;
+  }
+  runThemeRipple(next, x, y, radius);
+}
+
+function initTheme() {
+  let saved = null;
+  try {
+    saved = localStorage.getItem(THEME_STORAGE_KEY);
+  } catch (error) {
+    saved = null;
+  }
+  const theme = saved === "light" || saved === "dark" ? saved : THEME_DEFAULT;
+  applyTheme(theme, false);
+  const button = $("#theme-toggle");
+  if (button) button.addEventListener("click", toggleTheme);
+}
+
 function escapeHtml(value) {
   return String(value ?? "")
     .replaceAll("&", "&amp;")
@@ -222,4 +329,5 @@ async function init() {
   }
 }
 
+initTheme();
 init();
