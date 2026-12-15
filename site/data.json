@@ -9,17 +9,17 @@
   },
   "stats": {
     "categories": 17,
-    "courses": 301,
+    "courses": 265,
     "internal_courses": 112,
-    "external_courses": 189,
-    "files": 8087,
-    "bytes": 12565981017,
+    "external_courses": 153,
+    "files": 8107,
+    "bytes": 12566000656,
     "human_bytes": "11.7 GB"
   },
   "categories": [
     {
       "name": "外国语",
-      "courses": 1,
+      "courses": 3,
       "files": 24,
       "last_update": "2024-02-20"
     },
@@ -37,9 +37,9 @@
     },
     {
       "name": "数学",
-      "courses": 11,
-      "files": 314,
-      "last_update": "2024-02-20"
+      "courses": 26,
+      "files": 318,
+      "last_update": "2026-11-07"
     },
     {
       "name": "机械",
@@ -49,21 +49,21 @@
     },
     {
       "name": "法学院",
-      "courses": 8,
+      "courses": 6,
       "files": 0,
       "last_update": "2026-11-07"
     },
     {
       "name": "物理",
-      "courses": 3,
-      "files": 141,
-      "last_update": "2024-02-21"
+      "courses": 4,
+      "files": 143,
+      "last_update": "2025-10-17"
     },
     {
       "name": "电子与信息",
-      "courses": 36,
-      "files": 635,
-      "last_update": "2026-07-03"
+      "courses": 40,
+      "files": 639,
+      "last_update": "2026-07-10"
     },
     {
       "name": "电气",
@@ -79,7 +79,7 @@
     },
     {
       "name": "网安",
-      "courses": 39,
+      "courses": 18,
       "files": 3333,
       "last_update": "2024-03-17"
     },
@@ -91,33 +91,33 @@
     },
     {
       "name": "自动化",
-      "courses": 32,
+      "courses": 15,
       "files": 0,
       "last_update": "2026-07-10"
     },
     {
       "name": "计软智",
-      "courses": 93,
-      "files": 1866,
-      "last_update": "2025-07-03"
+      "courses": 74,
+      "files": 1874,
+      "last_update": "2026-07-03"
     },
     {
       "name": "通识",
-      "courses": 1,
+      "courses": 5,
       "files": 1,
-      "last_update": "2018-10-17"
+      "last_update": "2025-07-03"
     },
     {
       "name": "集成电路",
-      "courses": 12,
+      "courses": 6,
       "files": 0,
       "last_update": "2023-12-24"
     },
     {
       "name": "马院",
-      "courses": 5,
-      "files": 50,
-      "last_update": "2024-02-20"
+      "courses": 8,
+      "files": 52,
+      "last_update": "2026-07-03"
     }
   ],
   "courses": [
@@ -143,6 +143,50 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E5%A4%96%E5%9B%BD%E8%AF%AD/%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E5%A4%96%E5%9B%BD%E8%AF%AD/%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB/README.md",
       "external": false
+    },
+    {
+      "id": "external-外国语-Integrated-Circuit-Academy-review-database-英语",
+      "name": "英语",
+      "college": "外国语",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-12-24",
+      "subdirs": [
+        "英语"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/外国语/Integrated-Circuit-Academy-review-database/英语.md",
+      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "external": true,
+      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+      "source_path": "英语",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“英语”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
+    },
+    {
+      "id": "external-外国语-SouthEastUniversity-英语",
+      "name": "英语",
+      "college": "外国语",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-07-02",
+      "subdirs": [
+        "大一/英语"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/外国语/SouthEastUniversity/英语.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "external": true,
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大一/英语",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“英语”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "教务处-共享计划门户",
@@ -240,18 +284,41 @@
       "external": false
     },
     {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-【选】最优化理论与技术",
+      "name": "【选】最优化理论与技术",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "6-大三上学期/【选】最优化理论与技术"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/【选】最优化理论与技术.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/【选】最优化理论与技术",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“【选】最优化理论与技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "数学-几何与代数",
       "name": "几何与代数",
       "college": "数学",
-      "files": 7,
-      "bytes": 2920004,
+      "files": 8,
+      "bytes": 2920674,
       "human_bytes": "2.8 MB",
       "last_update": "2018-10-18",
       "subdirs": [
         "几何与代数(B)"
       ],
       "exts": {
-        ".pdf": 7
+        ".pdf": 7,
+        ".md": 1
       },
       "path": "Course-Sharing/数学/几何与代数",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%87%A0%E4%BD%95%E4%B8%8E%E4%BB%A3%E6%95%B0",
@@ -277,6 +344,72 @@
       "external": false
     },
     {
+      "id": "external-数学-SEU-Course-Homework-凸优化",
+      "name": "凸优化",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-06-07",
+      "subdirs": [
+        "凸优化"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/SEU-Course-Homework/凸优化.md",
+      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
+      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
+      "external": true,
+      "source_name": "Kamichanw/SEU-Course-Homework",
+      "source_path": "凸优化",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“凸优化”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
+    },
+    {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-复变函数",
+      "name": "复变函数",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "6-大三上学期/复变函数"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/复变函数.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/复变函数",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“复变函数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-数学-Southeast-University-School-of-Automation-and-Control-Science-course-resource-复变函数",
+      "name": "复变函数",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "复变函数"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Southeast-University-School-of-Automation-and-Control-Science-course-resource/复变函数.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "复变函数",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“复变函数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
       "id": "数学-工科数分",
       "name": "工科数分",
       "college": "数学",
@@ -296,6 +429,72 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E6%95%B0%E5%88%86",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E6%95%B0%E5%88%86/README.md",
       "external": false
+    },
+    {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-工科数学分析",
+      "name": "工科数学分析",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "0-大一上学期/工科数学分析；1-大一下学期/工科数学分析"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/工科数学分析.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "0-大一上学期/工科数学分析；1-大一下学期/工科数学分析",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“工科数学分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-数学-SouthEastUniversity-工科数学分析",
+      "name": "工科数学分析",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-07-02",
+      "subdirs": [
+        "大一/工科数学分析"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/SouthEastUniversity/工科数学分析.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "external": true,
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大一/工科数学分析",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“工科数学分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
+    },
+    {
+      "id": "external-数学-Integrated-Circuit-Academy-review-database-数值分析",
+      "name": "数值分析",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-12-24",
+      "subdirs": [
+        "数值分析"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Integrated-Circuit-Academy-review-database/数值分析.md",
+      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "external": true,
+      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+      "source_path": "数值分析",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“数值分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
       "id": "数学-数学建模",
@@ -339,6 +538,28 @@
       "external": false
     },
     {
+      "id": "external-数学-SEU-sophomore-2026-数模",
+      "name": "数模",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-07-03",
+      "subdirs": [
+        "数模"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/SEU-sophomore-2026/数模.md",
+      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "external": true,
+      "source_name": "JunlinWu-R/SEU-sophomore-2026",
+      "source_path": "数模",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“数模”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+    },
+    {
       "id": "数学-概率统计",
       "name": "概率统计",
       "college": "数学",
@@ -368,8 +589,8 @@
       "id": "数学-概率论",
       "name": "概率论",
       "college": "数学",
-      "files": 37,
-      "bytes": 51563270,
+      "files": 38,
+      "bytes": 51564209,
       "human_bytes": "49.2 MB",
       "last_update": "2024-02-20",
       "subdirs": [
@@ -378,7 +599,7 @@
       "exts": {
         ".pdf": 28,
         ".doc": 8,
-        ".md": 1
+        ".md": 2
       },
       "path": "Course-Sharing/数学/概率论",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA",
@@ -386,11 +607,121 @@
       "external": false
     },
     {
+      "id": "external-数学-Southeast-University-School-of-Automation-and-Control-Science-course-resource-概率论(自动化院wxy教授)",
+      "name": "概率论(自动化院wxy教授)",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "概率论(自动化院wxy教授)"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Southeast-University-School-of-Automation-and-Control-Science-course-resource/概率论(自动化院wxy教授).md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "概率论(自动化院wxy教授)",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“概率论(自动化院wxy教授)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-概率论与数理统计",
+      "name": "概率论与数理统计",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "3-大二上学期/概率论与数理统计"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/概率论与数理统计.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "3-大二上学期/概率论与数理统计",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“概率论与数理统计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-离散数学",
+      "name": "离散数学",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "1-大一下学期/离散数学"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/离散数学.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "1-大一下学期/离散数学",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-数学-Source-of-Southeast-University-Cyber-Science-and-Law-离散数学",
+      "name": "离散数学",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-11-07",
+      "subdirs": [
+        "网安/大一/离散数学"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Source-of-Southeast-University-Cyber-Science-and-Law/离散数学.md",
+      "url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "readme_url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "external": true,
+      "source_name": "WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "source_path": "网安/大一/离散数学",
+      "license": "MIT（README 明确“法学院禁止传播”）",
+      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "在东南大学法学院学习期间的一些资料，你的时间值得更有价值的事。"
+    },
+    {
+      "id": "external-数学-Southeast-University-School-of-Automation-and-Control-Science-course-resource-离散数学",
+      "name": "离散数学",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "离散数学"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Southeast-University-School-of-Automation-and-Control-Science-course-resource/离散数学.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "离散数学",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
       "id": "数学-线性代数",
       "name": "线性代数",
       "college": "数学",
-      "files": 23,
-      "bytes": 27061321,
+      "files": 24,
+      "bytes": 27062094,
       "human_bytes": "25.8 MB",
       "last_update": "2023-03-20",
       "subdirs": [
@@ -398,12 +729,56 @@
       ],
       "exts": {
         ".pdf": 22,
-        ".md": 1
+        ".md": 2
       },
       "path": "Course-Sharing/数学/线性代数",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/README.md",
       "external": false
+    },
+    {
+      "id": "external-数学-Experiments-and-Homework-in-SEU-网络空间安全数学基础",
+      "name": "网络空间安全数学基础",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "3-大二上学期/网络空间安全数学基础"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Experiments-and-Homework-in-SEU/网络空间安全数学基础.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "3-大二上学期/网络空间安全数学基础",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“网络空间安全数学基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-数学-Source-of-Southeast-University-Cyber-Science-and-Law-网络空间安全数学基础",
+      "name": "网络空间安全数学基础",
+      "college": "数学",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-11-07",
+      "subdirs": [
+        "网安/大二/网络空间安全数学基础"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/数学/Source-of-Southeast-University-Cyber-Science-and-Law/网络空间安全数学基础.md",
+      "url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "readme_url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "external": true,
+      "source_name": "WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+      "source_path": "网安/大二/网络空间安全数学基础",
+      "license": "MIT（README 明确“法学院禁止传播”）",
+      "description": "来源仓库公开课程目录中的“网络空间安全数学基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "在东南大学法学院学习期间的一些资料，你的时间值得更有价值的事。"
     },
     {
       "id": "数学-计算方法",
@@ -441,15 +816,16 @@
       "id": "数学-高等数学",
       "name": "高等数学",
       "college": "数学",
-      "files": 9,
-      "bytes": 145419601,
+      "files": 10,
+      "bytes": 145420274,
       "human_bytes": "138.7 MB",
       "last_update": "2018-10-18",
       "subdirs": [
         "高等数学(A)"
       ],
       "exts": {
-        ".pdf": 9
+        ".pdf": 9,
+        ".md": 1
       },
       "path": "Course-Sharing/数学/高等数学",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6",
@@ -1316,50 +1692,6 @@
       "repo_description": "在东南大学法学院学习期间的一些资料，你的时间值得更有价值的事。"
     },
     {
-      "id": "external-法学院-Source-of-Southeast-University-Cyber-Science-and-Law-离散数学",
-      "name": "离散数学",
-      "college": "法学院",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-11-07",
-      "subdirs": [
-        "网安/大一/离散数学"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/法学院/Source-of-Southeast-University-Cyber-Science-and-Law/离散数学.md",
-      "url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "readme_url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "external": true,
-      "source_name": "WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "source_path": "网安/大一/离散数学",
-      "license": "MIT（README 明确“法学院禁止传播”）",
-      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "在东南大学法学院学习期间的一些资料，你的时间值得更有价值的事。"
-    },
-    {
-      "id": "external-法学院-Source-of-Southeast-University-Cyber-Science-and-Law-网络空间安全数学基础",
-      "name": "网络空间安全数学基础",
-      "college": "法学院",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-11-07",
-      "subdirs": [
-        "网安/大二/网络空间安全数学基础"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/法学院/Source-of-Southeast-University-Cyber-Science-and-Law/网络空间安全数学基础.md",
-      "url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "readme_url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "external": true,
-      "source_name": "WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
-      "source_path": "网安/大二/网络空间安全数学基础",
-      "license": "MIT（README 明确“法学院禁止传播”）",
-      "description": "来源仓库公开课程目录中的“网络空间安全数学基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "在东南大学法学院学习期间的一些资料，你的时间值得更有价值的事。"
-    },
-    {
       "id": "external-法学院-Source-of-Southeast-University-Cyber-Science-and-Law-网络空间安全法律基础",
       "name": "网络空间安全法律基础",
       "college": "法学院",
@@ -1385,8 +1717,8 @@
       "id": "物理-大学物理",
       "name": "大学物理",
       "college": "物理",
-      "files": 107,
-      "bytes": 625836180,
+      "files": 108,
+      "bytes": 625836841,
       "human_bytes": "596.8 MB",
       "last_update": "2024-02-21",
       "subdirs": [
@@ -1404,7 +1736,7 @@
         ".ppt": 10,
         ".jpg": 9,
         ".xmind": 5,
-        ".md": 1,
+        ".md": 2,
         ".pptm": 1
       },
       "path": "Course-Sharing/物理/大学物理",
@@ -1416,8 +1748,8 @@
       "id": "物理-大学物理实验",
       "name": "大学物理实验",
       "college": "物理",
-      "files": 18,
-      "bytes": 34864446,
+      "files": 19,
+      "bytes": 34865147,
       "human_bytes": "33.2 MB",
       "last_update": "2024-02-21",
       "subdirs": [
@@ -1427,12 +1759,35 @@
       "exts": {
         ".jpg": 10,
         ".pdf": 4,
-        ".svg": 4
+        ".svg": 4,
+        ".md": 1
       },
       "path": "Course-Sharing/物理/大学物理实验",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/README.md",
       "external": false
+    },
+    {
+      "id": "external-物理-Southeast-University-School-of-Automation-and-Control-Science-course-resource-大物实验&课本答案",
+      "name": "大物实验&课本答案",
+      "college": "物理",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "大物实验&课本答案"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/物理/Southeast-University-School-of-Automation-and-Control-Science-course-resource/大物实验&课本答案.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "大物实验&课本答案",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“大物实验&课本答案”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
       "id": "物理-现代光学基础",
@@ -1501,28 +1856,6 @@
       "external": false
     },
     {
-      "id": "external-电子与信息-SEU-sophomore-2026-习概",
-      "name": "习概",
-      "college": "电子与信息",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
-      "subdirs": [
-        "习概"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/习概.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "习概",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“习概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
-    },
-    {
       "id": "external-电子与信息-SEU-sophomore-2026-信号",
       "name": "信号",
       "college": "电子与信息",
@@ -1548,8 +1881,8 @@
       "id": "电子与信息-信号与系统",
       "name": "信号与系统",
       "college": "电子与信息",
-      "files": 21,
-      "bytes": 61024931,
+      "files": 22,
+      "bytes": 61026291,
       "human_bytes": "58.2 MB",
       "last_update": "2023-03-20",
       "subdirs": [
@@ -1559,7 +1892,7 @@
       "exts": {
         ".pdf": 17,
         ".jpg": 2,
-        ".md": 1,
+        ".md": 2,
         ".png": 1
       },
       "path": "Course-Sharing/电子与信息/信号与系统",
@@ -1667,48 +2000,48 @@
       "external": false
     },
     {
-      "id": "external-电子与信息-SEU-sophomore-2026-形策",
-      "name": "形策",
+      "id": "external-电子与信息-Integrated-Circuit-Academy-review-database-嵌入式",
+      "name": "嵌入式",
       "college": "电子与信息",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
+      "last_update": "2023-12-24",
       "subdirs": [
-        "形策"
+        "嵌入式"
       ],
       "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/形策.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "path": "Course-Sharing/电子与信息/Integrated-Circuit-Academy-review-database/嵌入式.md",
+      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
       "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "形策",
+      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+      "source_path": "嵌入式",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“形策”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+      "description": "来源仓库公开课程目录中的“嵌入式”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
-      "id": "external-电子与信息-SEU-sophomore-2026-微机",
-      "name": "微机",
+      "id": "external-电子与信息-SEU-Course-Homework-数字图像处理",
+      "name": "数字图像处理",
       "college": "电子与信息",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
+      "last_update": "2025-06-07",
       "subdirs": [
-        "微机"
+        "数字图像处理"
       ],
       "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/微机.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "path": "Course-Sharing/电子与信息/SEU-Course-Homework/数字图像处理.md",
+      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
+      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
       "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "微机",
+      "source_name": "Kamichanw/SEU-Course-Homework",
+      "source_path": "数字图像处理",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“微机”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+      "description": "来源仓库公开课程目录中的“数字图像处理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
     },
     {
       "id": "电子与信息-数字模拟集成电路课程设计",
@@ -1771,11 +2104,33 @@
       "external": false
     },
     {
+      "id": "external-电子与信息-Experiments-and-Homework-in-SEU-数字逻辑电路实验",
+      "name": "数字逻辑电路实验",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "1-大一下学期/数字逻辑电路实验"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/Experiments-and-Homework-in-SEU/数字逻辑电路实验.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "1-大一下学期/数字逻辑电路实验",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“数字逻辑电路实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "电子与信息-数字集成电路设计",
       "name": "数字集成电路设计",
       "college": "电子与信息",
-      "files": 24,
-      "bytes": 47449559,
+      "files": 25,
+      "bytes": 47450410,
       "human_bytes": "45.3 MB",
       "last_update": "2023-03-20",
       "subdirs": [
@@ -1785,6 +2140,7 @@
       "exts": {
         ".pdf": 21,
         ".jpg": 2,
+        ".md": 1,
         ".png": 1
       },
       "path": "Course-Sharing/电子与信息/数字集成电路设计",
@@ -1793,26 +2149,48 @@
       "external": false
     },
     {
-      "id": "external-电子与信息-SEU-sophomore-2026-数模",
-      "name": "数模",
+      "id": "external-电子与信息-Southeast-University-School-of-Automation-and-Control-Science-course-resource-数电",
+      "name": "数电",
       "college": "电子与信息",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
+      "last_update": "2025-10-17",
       "subdirs": [
-        "数模"
+        "数电"
       ],
       "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/数模.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "path": "Course-Sharing/电子与信息/Southeast-University-School-of-Automation-and-Control-Science-course-resource/数电.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
       "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "数模",
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "数电",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数模”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+      "description": "来源仓库公开课程目录中的“数电”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
+      "id": "external-电子与信息-southeast_university_automation_lab_course_resources-数电实验",
+      "name": "数电实验",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-07-10",
+      "subdirs": [
+        "数电实验"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/southeast_university_automation_lab_course_resources/数电实验.md",
+      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "external": true,
+      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "source_path": "数电实验",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“数电实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院2022级课程资料"
     },
     {
       "id": "电子与信息-无线通讯模拟集成电路设计研讨课（全英文）",
@@ -1832,28 +2210,6 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%97%A0%E7%BA%BF%E9%80%9A%E8%AE%AF%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%E7%A0%94%E8%AE%A8%E8%AF%BE%EF%BC%88%E5%85%A8%E8%8B%B1%E6%96%87%EF%BC%89",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%97%A0%E7%BA%BF%E9%80%9A%E8%AE%AF%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%E7%A0%94%E8%AE%A8%E8%AF%BE%EF%BC%88%E5%85%A8%E8%8B%B1%E6%96%87%EF%BC%89/README.md",
       "external": false
-    },
-    {
-      "id": "external-电子与信息-SEU-sophomore-2026-概率论",
-      "name": "概率论",
-      "college": "电子与信息",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
-      "subdirs": [
-        "概率论"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/概率论.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "概率论",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“概率论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
     },
     {
       "id": "电子与信息-模拟电路",
@@ -1902,26 +2258,48 @@
       "external": false
     },
     {
-      "id": "external-电子与信息-SEU-sophomore-2026-毛概",
-      "name": "毛概",
+      "id": "external-电子与信息-Southeast-University-School-of-Automation-and-Control-Science-course-resource-模电",
+      "name": "模电",
       "college": "电子与信息",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2026-07-03",
+      "last_update": "2025-10-17",
       "subdirs": [
-        "毛概"
+        "模电"
       ],
       "exts": {},
-      "path": "Course-Sharing/电子与信息/SEU-sophomore-2026/毛概.md",
-      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
-      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "path": "Course-Sharing/电子与信息/Southeast-University-School-of-Automation-and-Control-Science-course-resource/模电.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
       "external": true,
-      "source_name": "JunlinWu-R/SEU-sophomore-2026",
-      "source_path": "毛概",
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "模电",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“毛概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+      "description": "来源仓库公开课程目录中的“模电”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
+      "id": "external-电子与信息-southeast_university_automation_lab_course_resources-模电实验",
+      "name": "模电实验",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-07-10",
+      "subdirs": [
+        "模电实验"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/southeast_university_automation_lab_course_resources/模电实验.md",
+      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "external": true,
+      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
+      "source_path": "模电实验",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“模电实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院2022级课程资料"
     },
     {
       "id": "电子与信息-生产实习",
@@ -2114,6 +2492,28 @@
       "external": false
     },
     {
+      "id": "external-电子与信息-Southeast-University-School-of-Automation-and-Control-Science-course-resource-电路",
+      "name": "电路",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "电路"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/Southeast-University-School-of-Automation-and-Control-Science-course-resource/电路.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "电路",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“电路”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
       "id": "电子与信息-电路基础",
       "name": "电路基础",
       "college": "电子与信息",
@@ -2137,14 +2537,14 @@
       "id": "电子与信息-电路实验",
       "name": "电路实验",
       "college": "电子与信息",
-      "files": 9,
-      "bytes": 7863009,
+      "files": 10,
+      "bytes": 7863816,
       "human_bytes": "7.5 MB",
       "last_update": "2023-03-20",
       "subdirs": [],
       "exts": {
         ".pdf": 8,
-        ".md": 1
+        ".md": 2
       },
       "path": "Course-Sharing/电子与信息/电路实验",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E8%B7%AF%E5%AE%9E%E9%AA%8C",
@@ -2152,11 +2552,33 @@
       "external": false
     },
     {
+      "id": "external-电子与信息-Integrated-Circuit-Academy-review-database-移动互联网应用",
+      "name": "移动互联网应用",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-12-24",
+      "subdirs": [
+        "移动互联网应用"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/Integrated-Circuit-Academy-review-database/移动互联网应用.md",
+      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "external": true,
+      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+      "source_path": "移动互联网应用",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“移动互联网应用”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
+    },
+    {
       "id": "电子与信息-通信原理",
       "name": "通信原理",
       "college": "电子与信息",
-      "files": 28,
-      "bytes": 71385875,
+      "files": 29,
+      "bytes": 71386675,
       "human_bytes": "68.1 MB",
       "last_update": "2023-03-20",
       "subdirs": [
@@ -2165,12 +2587,35 @@
       "exts": {
         ".pdf": 21,
         ".ppt": 4,
-        ".pptx": 3
+        ".pptx": 3,
+        ".md": 1
       },
       "path": "Course-Sharing/电子与信息/通信原理",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86/README.md",
       "external": false
+    },
+    {
+      "id": "external-电子与信息-SouthEastUniversity-通信电子电路",
+      "name": "通信电子电路",
+      "college": "电子与信息",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-07-02",
+      "subdirs": [
+        "大三/大三上/通信电子电路"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/电子与信息/SouthEastUniversity/通信电子电路.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "external": true,
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大三/大三上/通信电子电路",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“通信电子电路”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "电子与信息-通信电子线路",
@@ -2885,72 +3330,6 @@
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-【选】分布式系统设计",
-      "name": "【选】分布式系统设计",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/【选】分布式系统设计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/【选】分布式系统设计.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/【选】分布式系统设计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“【选】分布式系统设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-【选】强化学习技术与方法",
-      "name": "【选】强化学习技术与方法",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "7-大三下学期/【选】强化学习技术与方法"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/【选】强化学习技术与方法.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "7-大三下学期/【选】强化学习技术与方法",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“【选】强化学习技术与方法”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-【选】最优化理论与技术",
-      "name": "【选】最优化理论与技术",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/【选】最优化理论与技术"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/【选】最优化理论与技术.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/【选】最优化理论与技术",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“【选】最优化理论与技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
       "id": "external-网安-Experiments-and-Homework-in-SEU-【选】物联网安全与漏洞挖掘",
       "name": "【选】物联网安全与漏洞挖掘",
       "college": "网安",
@@ -2970,50 +3349,6 @@
       "source_path": "7-大三下学期/【选】物联网安全与漏洞挖掘",
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“【选】物联网安全与漏洞挖掘”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-【选】算法分析与设计",
-      "name": "【选】算法分析与设计",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/【选】算法分析与设计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/【选】算法分析与设计.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/【选】算法分析与设计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“【选】算法分析与设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-信号与系统",
-      "name": "信号与系统",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "4-大二下学期/信号与系统"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/信号与系统.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "4-大二下学期/信号与系统",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“信号与系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
@@ -3117,28 +3452,6 @@
       "external": false
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-复变函数",
-      "name": "复变函数",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/复变函数"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/复变函数.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/复变函数",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“复变函数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
       "id": "external-网安-Experiments-and-Homework-in-SEU-密码学",
       "name": "密码学",
       "college": "网安",
@@ -3161,202 +3474,26 @@
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-工科数学分析",
-      "name": "工科数学分析",
+      "id": "external-网安-SouthEastUniversity-无线网络安全",
+      "name": "无线网络安全",
       "college": "网安",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
+      "last_update": "2023-07-02",
       "subdirs": [
-        "0-大一上学期/工科数学分析；1-大一下学期/工科数学分析"
+        "大三/大三上/无线网络安全"
       ],
       "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/工科数学分析.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "path": "Course-Sharing/网安/SouthEastUniversity/无线网络安全.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
       "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "0-大一上学期/工科数学分析；1-大一下学期/工科数学分析",
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大三/大三上/无线网络安全",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“工科数学分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-操作系统",
-      "name": "操作系统",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "4-大二下学期/操作系统"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/操作系统.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "4-大二下学期/操作系统",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“操作系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-操作系统课程设计",
-      "name": "操作系统课程设计",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "5-大二暑期学校/操作系统课程设计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/操作系统课程设计.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "5-大二暑期学校/操作系统课程设计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“操作系统课程设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-数字逻辑电路实验",
-      "name": "数字逻辑电路实验",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "1-大一下学期/数字逻辑电路实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/数字逻辑电路实验.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "1-大一下学期/数字逻辑电路实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数字逻辑电路实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-数据结构基础",
-      "name": "数据结构基础",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "3-大二上学期/数据结构基础"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/数据结构基础.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "3-大二上学期/数据结构基础",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-概率论与数理统计",
-      "name": "概率论与数理统计",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "3-大二上学期/概率论与数理统计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/概率论与数理统计.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "3-大二上学期/概率论与数理统计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“概率论与数理统计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-模式识别",
-      "name": "模式识别",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/模式识别"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/模式识别.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/模式识别",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“模式识别”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-离散数学",
-      "name": "离散数学",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "1-大一下学期/离散数学"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/离散数学.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "1-大一下学期/离散数学",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-程序设计语言基础(C++)",
-      "name": "程序设计语言基础(C++)",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "0-大一上学期/程序设计语言基础(C++)；1-大一下学期/程序设计语言基础(C++)"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/程序设计语言基础(C++).md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "0-大一上学期/程序设计语言基础(C++)；1-大一下学期/程序设计语言基础(C++)",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“程序设计语言基础(C++)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+      "description": "来源仓库公开课程目录中的“无线网络安全”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-网安-Experiments-and-Homework-in-SEU-系统安全",
@@ -3378,50 +3515,6 @@
       "source_path": "7-大三下学期/系统安全",
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“系统安全”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-线性代数",
-      "name": "线性代数",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "0-大一上学期/线性代数"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/线性代数.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "0-大一上学期/线性代数",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“线性代数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-编译方法",
-      "name": "编译方法",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/编译方法"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/编译方法.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/编译方法",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“编译方法”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
@@ -3535,28 +3628,6 @@
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-网络空间安全数学基础",
-      "name": "网络空间安全数学基础",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "3-大二上学期/网络空间安全数学基础"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/网络空间安全数学基础.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "3-大二上学期/网络空间安全数学基础",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“网络空间安全数学基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
       "id": "网安-网络空间安全数学基础I",
       "name": "网络空间安全数学基础I",
       "college": "网安",
@@ -3593,28 +3664,6 @@
       "external": false
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-计算机组成原理",
-      "name": "计算机组成原理",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "3-大二上学期/计算机组成原理"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/计算机组成原理.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "3-大二上学期/计算机组成原理",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机组成原理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
       "id": "external-网安-Experiments-and-Homework-in-SEU-计算机网络安全",
       "name": "计算机网络安全",
       "college": "网安",
@@ -3637,28 +3686,6 @@
       "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-计算机网络概论",
-      "name": "计算机网络概论",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "4-大二下学期/计算机网络概论"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/计算机网络概论.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "4-大二下学期/计算机网络概论",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机网络概论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
       "id": "网安-语言课程设计",
       "name": "语言课程设计",
       "college": "网安",
@@ -3677,94 +3704,6 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E8%AF%AD%E8%A8%80%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E8%AF%AD%E8%A8%80%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/README.md",
       "external": false
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-语言课程设计(Qt)",
-      "name": "语言课程设计(Qt)",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "2-大一暑期学校/语言课程设计(Qt)"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/语言课程设计(Qt).md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "2-大一暑期学校/语言课程设计(Qt)",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“语言课程设计(Qt)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-网安-Experiments-and-Homework-in-SEU-通信原理",
-      "name": "通信原理",
-      "college": "网安",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2024-03-17",
-      "subdirs": [
-        "6-大三上学期/通信原理"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/网安/Experiments-and-Homework-in-SEU/通信原理.md",
-      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
-      "external": true,
-      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
-      "source_path": "6-大三上学期/通信原理",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“通信原理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-AIdaolun",
-      "name": "AIdaolun",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "AIdaolun"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/AIdaolun.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "AIdaolun",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“AIdaolun”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-C++",
-      "name": "C++",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "C++"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/C++.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "C++",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“C++”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
       "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-MCU",
@@ -3811,28 +3750,6 @@
       "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-习概毛概",
-      "name": "习概毛概",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "习概毛概"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/习概毛概.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "习概毛概",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“习概毛概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
       "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-优化方法",
       "name": "优化方法",
       "college": "自动化",
@@ -3855,48 +3772,26 @@
       "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-信号与系统",
-      "name": "信号与系统",
+      "id": "external-自动化-SouthEastUniversity-传感器技术",
+      "name": "传感器技术",
       "college": "自动化",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
+      "last_update": "2023-07-02",
       "subdirs": [
-        "信号与系统"
+        "大三/大三下/传感器技术"
       ],
       "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/信号与系统.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "path": "Course-Sharing/自动化/SouthEastUniversity/传感器技术.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
       "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "信号与系统",
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大三/大三下/传感器技术",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“信号与系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-复变函数",
-      "name": "复变函数",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "复变函数"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/复变函数.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "复变函数",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“复变函数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+      "description": "来源仓库公开课程目录中的“传感器技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-复杂系统过程控制(作者推荐)",
@@ -3921,138 +3816,6 @@
       "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-大物实验&课本答案",
-      "name": "大物实验&课本答案",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "大物实验&课本答案"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/大物实验&课本答案.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "大物实验&课本答案",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“大物实验&课本答案”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-微机",
-      "name": "微机",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "微机"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/微机.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "微机",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“微机”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-southeast_university_automation_lab_course_resources-微机实验",
-      "name": "微机实验",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-10",
-      "subdirs": [
-        "微机实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/southeast_university_automation_lab_course_resources/微机实验.md",
-      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "external": true,
-      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "source_path": "微机实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“微机实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院2022级课程资料"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-数据结构实验",
-      "name": "数据结构实验",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "数据结构实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/数据结构实验.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "数据结构实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-数电",
-      "name": "数电",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "数电"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/数电.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "数电",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数电”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-southeast_university_automation_lab_course_resources-数电实验",
-      "name": "数电实验",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-10",
-      "subdirs": [
-        "数电实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/southeast_university_automation_lab_course_resources/数电实验.md",
-      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "external": true,
-      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "source_path": "数电实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数电实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院2022级课程资料"
-    },
-    {
       "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-检测技术",
       "name": "检测技术",
       "college": "自动化",
@@ -4073,72 +3836,6 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“检测技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-概率论(自动化院wxy教授)",
-      "name": "概率论(自动化院wxy教授)",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "概率论(自动化院wxy教授)"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/概率论(自动化院wxy教授).md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "概率论(自动化院wxy教授)",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“概率论(自动化院wxy教授)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-模电",
-      "name": "模电",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "模电"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/模电.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "模电",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“模电”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-southeast_university_automation_lab_course_resources-模电实验",
-      "name": "模电实验",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-10",
-      "subdirs": [
-        "模电实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/southeast_university_automation_lab_course_resources/模电实验.md",
-      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "external": true,
-      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "source_path": "模电实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“模电实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院2022级课程资料"
     },
     {
       "id": "external-自动化-southeast_university_automation_lab_course_resources-现代检测技术实验",
@@ -4229,72 +3926,6 @@
       "repo_description": "东南大学自动化学院2022级课程资料"
     },
     {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-电路",
-      "name": "电路",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "电路"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/电路.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "电路",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“电路”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
-      "id": "external-自动化-southeast_university_automation_lab_course_resources-电路实验",
-      "name": "电路实验",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2026-07-10",
-      "subdirs": [
-        "电路实验"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/southeast_university_automation_lab_course_resources/电路实验.md",
-      "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "readme_url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "external": true,
-      "source_name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
-      "source_path": "电路实验",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“电路实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院2022级课程资料"
-    },
-    {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-离散数学",
-      "name": "离散数学",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "离散数学"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/离散数学.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "离散数学",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“离散数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
       "id": "external-自动化-southeast_university_automation_lab_course_resources-自控原理II",
       "name": "自控原理II",
       "college": "自动化",
@@ -4383,28 +4014,6 @@
       "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
-      "id": "external-自动化-Southeast-University-School-of-Automation-and-Control-Science-course-resource-计算机网络",
-      "name": "计算机网络",
-      "college": "自动化",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-10-17",
-      "subdirs": [
-        "计算机网络"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/自动化/Southeast-University-School-of-Automation-and-Control-Science-course-resource/计算机网络.md",
-      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "external": true,
-      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
-      "source_path": "计算机网络",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机网络”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
-    },
-    {
       "id": "external-自动化-southeast_university_automation_lab_course_resources-运动控制实验",
       "name": "运动控制实验",
       "college": "自动化",
@@ -4427,11 +4036,33 @@
       "repo_description": "东南大学自动化学院2022级课程资料"
     },
     {
+      "id": "external-计软智-Southeast-University-School-of-Automation-and-Control-Science-course-resource-AIdaolun",
+      "name": "AIdaolun",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "AIdaolun"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Southeast-University-School-of-Automation-and-Control-Science-course-resource/AIdaolun.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "AIdaolun",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“AIdaolun”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
+    },
+    {
       "id": "计软智-C++",
       "name": "C++",
       "college": "计软智",
-      "files": 171,
-      "bytes": 140250268,
+      "files": 172,
+      "bytes": 140251188,
       "human_bytes": "133.8 MB",
       "last_update": "2023-08-12",
       "subdirs": [
@@ -4447,7 +4078,7 @@
         ".doc": 26,
         ".docx": 6,
         ".h": 4,
-        ".md": 3
+        ".md": 4
       },
       "path": "Course-Sharing/计软智/C++",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/C%2B%2B",
@@ -4458,8 +4089,8 @@
       "id": "计软智-IO实验",
       "name": "IO实验",
       "college": "计软智",
-      "files": 46,
-      "bytes": 1859844,
+      "files": 47,
+      "bytes": 1860494,
       "human_bytes": "1.8 MB",
       "last_update": "2019-10-24",
       "subdirs": [
@@ -4471,34 +4102,13 @@
         ".exe": 15,
         ".dsn": 7,
         ".obj": 7,
-        ".doc": 2
+        ".doc": 2,
+        ".md": 1
       },
       "path": "Course-Sharing/计软智/IO实验",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/IO%E5%AE%9E%E9%AA%8C",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/IO%E5%AE%9E%E9%AA%8C/README.md",
       "external": false
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-IO实验",
-      "name": "IO实验",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/IO"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/IO实验.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/IO",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“IO实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-SouthEastUniversity-IT新技术讲座",
@@ -4612,6 +4222,72 @@
       "external": false
     },
     {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-【选】分布式系统设计",
+      "name": "【选】分布式系统设计",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "6-大三上学期/【选】分布式系统设计"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/【选】分布式系统设计.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/【选】分布式系统设计",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“【选】分布式系统设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-【选】强化学习技术与方法",
+      "name": "【选】强化学习技术与方法",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "7-大三下学期/【选】强化学习技术与方法"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/【选】强化学习技术与方法.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "7-大三下学期/【选】强化学习技术与方法",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“【选】强化学习技术与方法”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-【选】算法分析与设计",
+      "name": "【选】算法分析与设计",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "6-大三上学期/【选】算法分析与设计"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/【选】算法分析与设计.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/【选】算法分析与设计",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“【选】算法分析与设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "external-计软智-SEU-AI_Labwork-专业技能实训-电影推荐系统",
       "name": "专业技能实训-电影推荐系统",
       "college": "计软智",
@@ -4631,28 +4307,6 @@
       "source_path": "专业技能实训-电影推荐系统",
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“专业技能实训-电影推荐系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SEU-AI_Labwork-习概",
-      "name": "习概",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
-      "subdirs": [
-        "习概"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/习概.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "习概",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“习概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学人工智能专业部分课程内容"
     },
     {
@@ -4722,72 +4376,6 @@
       "repo_description": "东南大学人工智能专业部分课程内容"
     },
     {
-      "id": "external-计软智-SouthEastUniversity-传感器技术",
-      "name": "传感器技术",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大三/大三下/传感器技术"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/传感器技术.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大三/大三下/传感器技术",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“传感器技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-几何与代数",
-      "name": "几何与代数",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大一/几代"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/几何与代数.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大一/几代",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“几何与代数”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-SEU-Course-Homework-凸优化",
-      "name": "凸优化",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-06-07",
-      "subdirs": [
-        "凸优化"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-Course-Homework/凸优化.md",
-      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "external": true,
-      "source_name": "Kamichanw/SEU-Course-Homework",
-      "source_path": "凸优化",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“凸优化”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
-    },
-    {
       "id": "external-计软智-SEU-AI_Labwork-多智能体系统",
       "name": "多智能体系统",
       "college": "计软智",
@@ -4832,136 +4420,48 @@
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
     },
     {
-      "id": "external-计软智-SouthEastUniversity-大学物理",
-      "name": "大学物理",
+      "id": "external-计软智-SEU-sophomore-2026-微机",
+      "name": "微机",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
+      "last_update": "2026-07-03",
       "subdirs": [
-        "大一/大物"
+        "微机"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/大学物理.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "path": "Course-Sharing/计软智/SEU-sophomore-2026/微机.md",
+      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
       "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大一/大物",
+      "source_name": "JunlinWu-R/SEU-sophomore-2026",
+      "source_path": "微机",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“大学物理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
+      "description": "来源仓库公开课程目录中的“微机”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
     },
     {
-      "id": "external-计软智-SouthEastUniversity-大学物理实验",
-      "name": "大学物理实验",
+      "id": "external-计软智-Southeast-University-School-of-Automation-and-Control-Science-course-resource-微机",
+      "name": "微机",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
+      "last_update": "2025-10-17",
       "subdirs": [
-        "东南大学物理实验"
+        "微机"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/大学物理实验.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "path": "Course-Sharing/计软智/Southeast-University-School-of-Automation-and-Control-Science-course-resource/微机.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
       "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "东南大学物理实验",
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "微机",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“大学物理实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-SEU-AI_Labwork-就业导论",
-      "name": "就业导论",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
-      "subdirs": [
-        "就业导论"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/就业导论.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "就业导论",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-就业导论",
-      "name": "就业导论",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大三/大三下/就业导论"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/就业导论.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大三/大三下/就业导论",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-seu-cs-courseware-就业导论",
-      "name": "就业导论",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2022-07-28",
-      "subdirs": [
-        "东南大学就业导论课件.pdf"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/seu-cs-courseware/就业导论.md",
-      "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "readme_url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "external": true,
-      "source_name": "open-courseware-cn/seu-cs-courseware",
-      "source_path": "东南大学就业导论课件.pdf",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": ":books: 东南大学计算机学院课件"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-工科数学分析",
-      "name": "工科数学分析",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大一/工科数学分析"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/工科数学分析.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大一/工科数学分析",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“工科数学分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
+      "description": "来源仓库公开课程目录中的“微机”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
       "id": "计软智-微机原理",
@@ -4989,14 +4489,14 @@
       "id": "计软智-微机实验",
       "name": "微机实验",
       "college": "计软智",
-      "files": 4,
-      "bytes": 13994184,
+      "files": 5,
+      "bytes": 13994973,
       "human_bytes": "13.3 MB",
       "last_update": "2023-03-20",
       "subdirs": [],
       "exts": {
         ".pdf": 3,
-        ".md": 1
+        ".md": 2
       },
       "path": "Course-Sharing/计软智/微机实验",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E5%BE%AE%E6%9C%BA%E5%AE%9E%E9%AA%8C",
@@ -5007,14 +4507,15 @@
       "id": "计软智-操作系统",
       "name": "操作系统",
       "college": "计软智",
-      "files": 5,
-      "bytes": 825776,
-      "human_bytes": "806.4 KB",
+      "files": 6,
+      "bytes": 827127,
+      "human_bytes": "807.7 KB",
       "last_update": "2019-10-24",
       "subdirs": [],
       "exts": {
         ".docx": 3,
-        ".cpp": 2
+        ".cpp": 2,
+        ".md": 1
       },
       "path": "Course-Sharing/计软智/操作系统",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F",
@@ -5022,70 +4523,26 @@
       "external": false
     },
     {
-      "id": "external-计软智-SouthEastUniversity-操作系统",
-      "name": "操作系统",
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-操作系统课程设计",
+      "name": "操作系统课程设计",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
+      "last_update": "2024-03-17",
       "subdirs": [
-        "大二/OS"
+        "5-大二暑期学校/操作系统课程设计"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/操作系统.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/操作系统课程设计.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
       "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/OS",
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "5-大二暑期学校/操作系统课程设计",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“操作系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-seu-cs-courseware-操作系统",
-      "name": "操作系统",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2022-07-28",
-      "subdirs": [
-        "东南大学操作系统课件（李伟）.pdf"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/seu-cs-courseware/操作系统.md",
-      "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "readme_url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "external": true,
-      "source_name": "open-courseware-cn/seu-cs-courseware",
-      "source_path": "东南大学操作系统课件（李伟）.pdf",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“操作系统”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": ":books: 东南大学计算机学院课件"
-    },
-    {
-      "id": "external-计软智-SEU-Course-Homework-数字图像处理",
-      "name": "数字图像处理",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-06-07",
-      "subdirs": [
-        "数字图像处理"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-Course-Homework/数字图像处理.md",
-      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "external": true,
-      "source_name": "Kamichanw/SEU-Course-Homework",
-      "source_path": "数字图像处理",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数字图像处理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
+      "description": "来源仓库公开课程目录中的“操作系统课程设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
       "id": "external-计软智-SouthEastUniversity-数据库",
@@ -5135,8 +4592,8 @@
       "id": "计软智-数据结构",
       "name": "数据结构",
       "college": "计软智",
-      "files": 109,
-      "bytes": 93837822,
+      "files": 110,
+      "bytes": 93839354,
       "human_bytes": "89.5 MB",
       "last_update": "2019-10-24",
       "subdirs": [
@@ -5153,6 +4610,7 @@
         ".pdf": 13,
         ".jpg": 7,
         ".ppt": 2,
+        ".md": 1,
         ".xlsx": 1
       },
       "path": "Course-Sharing/计软智/数据结构",
@@ -5161,92 +4619,48 @@
       "external": false
     },
     {
-      "id": "external-计软智-SEU-AI_Labwork-数据结构",
-      "name": "数据结构",
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-数据结构基础",
+      "name": "数据结构基础",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
+      "last_update": "2024-03-17",
       "subdirs": [
-        "数据结构"
+        "3-大二上学期/数据结构基础"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/数据结构.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/数据结构基础.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
       "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "数据结构",
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "3-大二上学期/数据结构基础",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
+      "description": "来源仓库公开课程目录中的“数据结构基础”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
-      "id": "external-计软智-SEU-Course-Homework-数据结构",
-      "name": "数据结构",
+      "id": "external-计软智-Southeast-University-School-of-Automation-and-Control-Science-course-resource-数据结构实验",
+      "name": "数据结构实验",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2025-06-07",
+      "last_update": "2025-10-17",
       "subdirs": [
-        "数据结构"
+        "数据结构实验"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SEU-Course-Homework/数据结构.md",
-      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
+      "path": "Course-Sharing/计软智/Southeast-University-School-of-Automation-and-Control-Science-course-resource/数据结构实验.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
       "external": true,
-      "source_name": "Kamichanw/SEU-Course-Homework",
-      "source_path": "数据结构",
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "数据结构实验",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-数据结构",
-      "name": "数据结构",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/数据结构"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/数据结构.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/数据结构",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-seu-cs-courseware-数据结构",
-      "name": "数据结构",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2022-07-28",
-      "subdirs": [
-        "东南大学数据结构课件（金远平）.pdf"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/seu-cs-courseware/数据结构.md",
-      "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "readme_url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "external": true,
-      "source_name": "open-courseware-cn/seu-cs-courseware",
-      "source_path": "东南大学数据结构课件（金远平）.pdf",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数据结构”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": ":books: 东南大学计算机学院课件"
+      "description": "来源仓库公开课程目录中的“数据结构实验”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
       "id": "external-计软智-SEU-AI_Labwork-数据结构算法实践",
@@ -5269,28 +4683,6 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“数据结构算法实践”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-无线网络安全",
-      "name": "无线网络安全",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大三/大三上/无线网络安全"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/无线网络安全.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大三/大三上/无线网络安全",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“无线网络安全”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-SEU-AI_Labwork-机器学习",
@@ -5359,26 +4751,26 @@
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
     },
     {
-      "id": "external-计软智-SouthEastUniversity-概率论",
-      "name": "概率论",
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-模式识别",
+      "name": "模式识别",
       "college": "计软智",
       "files": 0,
       "bytes": 0,
       "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
+      "last_update": "2024-03-17",
       "subdirs": [
-        "大二/概率论"
+        "6-大三上学期/模式识别"
       ],
       "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/概率论.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/模式识别.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
       "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/概率论",
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/模式识别",
       "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“概率论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
+      "description": "来源仓库公开课程目录中的“模式识别”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
       "id": "external-计软智-SEU-AI_Labwork-模式识别",
@@ -5444,50 +4836,6 @@
       "source_path": "毕业设计",
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“毕业设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-SEU-AI_Labwork-毛概",
-      "name": "毛概",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
-      "subdirs": [
-        "毛概"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/毛概.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "毛概",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“毛概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-毛概",
-      "name": "毛概",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/毛概"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/毛概.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/毛概",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“毛概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学软件学院课程资料"
     },
     {
@@ -5601,6 +4949,28 @@
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
     },
     {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-程序设计语言基础(C++)",
+      "name": "程序设计语言基础(C++)",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "0-大一上学期/程序设计语言基础(C++)；1-大一下学期/程序设计语言基础(C++)"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/程序设计语言基础(C++).md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "0-大一上学期/程序设计语言基础(C++)；1-大一下学期/程序设计语言基础(C++)",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“程序设计语言基础(C++)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "计软智-算法分析与设计",
       "name": "算法分析与设计",
       "college": "计软智",
@@ -5712,6 +5082,28 @@
       "repo_description": ":books: 东南大学计算机学院课件"
     },
     {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-编译方法",
+      "name": "编译方法",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "6-大三上学期/编译方法"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/编译方法.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "6-大三上学期/编译方法",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“编译方法”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "external-计软智-SEU-AI_Labwork-自动规划",
       "name": "自动规划",
       "college": "计软智",
@@ -5754,28 +5146,6 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“自然语言处理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-英语",
-      "name": "英语",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大一/英语"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/英语.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大一/英语",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“英语”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-seu-cs-courseware-计算机IO系统",
@@ -5891,8 +5261,8 @@
       "id": "计软智-计算机组成原理",
       "name": "计算机组成原理",
       "college": "计软智",
-      "files": 77,
-      "bytes": 93256422,
+      "files": 78,
+      "bytes": 93258031,
       "human_bytes": "88.9 MB",
       "last_update": "2020-09-30",
       "subdirs": [
@@ -5908,78 +5278,13 @@
         ".ppt": 10,
         ".png": 5,
         ".doc": 4,
-        ".docx": 3
+        ".docx": 3,
+        ".md": 1
       },
       "path": "Course-Sharing/计软智/计算机组成原理",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/README.md",
       "external": false
-    },
-    {
-      "id": "external-计软智-SEU-AI_Labwork-计算机组成原理",
-      "name": "计算机组成原理",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
-      "subdirs": [
-        "计算机组成原理"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/计算机组成原理.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "计算机组成原理",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机组成原理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SEU-Course-Homework-计算机组成原理",
-      "name": "计算机组成原理",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-06-07",
-      "subdirs": [
-        "计算机组成原理"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-Course-Homework/计算机组成原理.md",
-      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "external": true,
-      "source_name": "Kamichanw/SEU-Course-Homework",
-      "source_path": "计算机组成原理",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机组成原理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-计算机组成原理",
-      "name": "计算机组成原理",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/计组"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/计算机组成原理.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/计组",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机组成原理”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-SEU-Course-Homework-计算机组成原理实践",
@@ -6007,8 +5312,8 @@
       "id": "计软智-计算机网络",
       "name": "计算机网络",
       "college": "计软智",
-      "files": 30,
-      "bytes": 110254774,
+      "files": 31,
+      "bytes": 110256611,
       "human_bytes": "105.1 MB",
       "last_update": "2019-10-24",
       "subdirs": [
@@ -6021,78 +5326,13 @@
         ".pdf": 8,
         ".docx": 3,
         ".png": 2,
+        ".md": 1,
         ".pkt": 1
       },
       "path": "Course-Sharing/计软智/计算机网络",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/README.md",
       "external": false
-    },
-    {
-      "id": "external-计软智-SEU-Course-Homework-计算机网络",
-      "name": "计算机网络",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-06-07",
-      "subdirs": [
-        "计算机网络"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-Course-Homework/计算机网络.md",
-      "url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "readme_url": "https://github.com/Kamichanw/SEU-Course-Homework",
-      "external": true,
-      "source_name": "Kamichanw/SEU-Course-Homework",
-      "source_path": "计算机网络",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机网络”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-计算机网络",
-      "name": "计算机网络",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/Network"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/计算机网络.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/Network",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机网络”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
-      "id": "external-计软智-seu-cs-courseware-计算机网络",
-      "name": "计算机网络",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2022-07-28",
-      "subdirs": [
-        "东南大学计算机网络课件（程光）.pdf"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/seu-cs-courseware/计算机网络.md",
-      "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "readme_url": "https://github.com/open-courseware-cn/seu-cs-courseware",
-      "external": true,
-      "source_name": "open-courseware-cn/seu-cs-courseware",
-      "source_path": "东南大学计算机网络课件（程光）.pdf",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“计算机网络”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": ":books: 东南大学计算机学院课件"
     },
     {
       "id": "external-计软智-SEU-Course-Homework-计算机网络及应用",
@@ -6115,6 +5355,28 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“计算机网络及应用”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
+    },
+    {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-计算机网络概论",
+      "name": "计算机网络概论",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "4-大二下学期/计算机网络概论"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/计算机网络概论.md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "4-大二下学期/计算机网络概论",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“计算机网络概论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
     },
     {
       "id": "external-计软智-SEU-AI_Labwork-计算机视觉",
@@ -6161,6 +5423,28 @@
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
     },
     {
+      "id": "external-计软智-Experiments-and-Homework-in-SEU-语言课程设计(Qt)",
+      "name": "语言课程设计(Qt)",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2024-03-17",
+      "subdirs": [
+        "2-大一暑期学校/语言课程设计(Qt)"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/Experiments-and-Homework-in-SEU/语言课程设计(Qt).md",
+      "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "readme_url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+      "external": true,
+      "source_name": "Golevka2001/Experiments-and-Homework-in-SEU",
+      "source_path": "2-大一暑期学校/语言课程设计(Qt)",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“语言课程设计(Qt)”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学-网安学院本科课程的一些作业, 实验和课程设计"
+    },
+    {
       "id": "external-计软智-SouthEastUniversity-软件体系结构",
       "name": "软件体系结构",
       "college": "计软智",
@@ -6186,8 +5470,8 @@
       "id": "计软智-软件工程",
       "name": "软件工程",
       "college": "计软智",
-      "files": 9,
-      "bytes": 12432929,
+      "files": 10,
+      "bytes": 12433611,
       "human_bytes": "11.9 MB",
       "last_update": "2019-10-24",
       "subdirs": [
@@ -6195,6 +5479,7 @@
       ],
       "exts": {
         ".pdf": 7,
+        ".md": 1,
         ".ppt": 1,
         ".pptx": 1
       },
@@ -6202,28 +5487,6 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/README.md",
       "external": false
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-软件工程",
-      "name": "软件工程",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大二/软件工程"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/软件工程.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大二/软件工程",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“软件工程”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-seu-cs-courseware-软件工程导论",
@@ -6365,28 +5628,6 @@
       "repo_description": "东南大学软件学院课程资料"
     },
     {
-      "id": "external-计软智-SouthEastUniversity-通信电子电路",
-      "name": "通信电子电路",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大三/大三上/通信电子电路"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/通信电子电路.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大三/大三上/通信电子电路",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“通信电子电路”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
       "id": "计软智-面向对象程序设计(2)",
       "name": "面向对象程序设计(2)",
       "college": "计软智",
@@ -6439,50 +5680,6 @@
       "repo_description": ":books: 东南大学计算机学院课件"
     },
     {
-      "id": "external-计软智-SEU-AI_Labwork-领导力素养",
-      "name": "领导力素养",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2025-07-03",
-      "subdirs": [
-        "领导力素养"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SEU-AI_Labwork/领导力素养.md",
-      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
-      "external": true,
-      "source_name": "TartyKisser/SEU-AI_Labwork",
-      "source_path": "领导力素养",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“领导力素养”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学人工智能专业部分课程内容"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-高等数学",
-      "name": "高等数学",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "大一/高等数学"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/高等数学.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "大一/高等数学",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“高等数学”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
-    },
-    {
       "id": "external-计软智-SouthEastUniversity-高级数据结构",
       "name": "高级数据结构",
       "college": "计软智",
@@ -6527,6 +5724,72 @@
       "repo_description": ":books: 东南大学计算机学院课件"
     },
     {
+      "id": "external-通识-SEU-AI_Labwork-就业导论",
+      "name": "就业导论",
+      "college": "通识",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-07-03",
+      "subdirs": [
+        "就业导论"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/通识/SEU-AI_Labwork/就业导论.md",
+      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+      "external": true,
+      "source_name": "TartyKisser/SEU-AI_Labwork",
+      "source_path": "就业导论",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学人工智能专业部分课程内容"
+    },
+    {
+      "id": "external-通识-SouthEastUniversity-就业导论",
+      "name": "就业导论",
+      "college": "通识",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-07-02",
+      "subdirs": [
+        "大三/大三下/就业导论"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/通识/SouthEastUniversity/就业导论.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "external": true,
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "大三/大三下/就业导论",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
+    },
+    {
+      "id": "external-通识-seu-cs-courseware-就业导论",
+      "name": "就业导论",
+      "college": "通识",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2022-07-28",
+      "subdirs": [
+        "东南大学就业导论课件.pdf"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/通识/seu-cs-courseware/就业导论.md",
+      "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
+      "readme_url": "https://github.com/open-courseware-cn/seu-cs-courseware",
+      "external": true,
+      "source_name": "open-courseware-cn/seu-cs-courseware",
+      "source_path": "东南大学就业导论课件.pdf",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“就业导论”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": ":books: 东南大学计算机学院课件"
+    },
+    {
       "id": "通识-选修",
       "name": "选修",
       "college": "通识",
@@ -6542,6 +5805,28 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E9%80%89%E4%BF%AE",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E9%80%89%E4%BF%AE/README.md",
       "external": false
+    },
+    {
+      "id": "external-通识-SEU-AI_Labwork-领导力素养",
+      "name": "领导力素养",
+      "college": "通识",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-07-03",
+      "subdirs": [
+        "领导力素养"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/通识/SEU-AI_Labwork/领导力素养.md",
+      "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+      "readme_url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+      "external": true,
+      "source_name": "TartyKisser/SEU-AI_Labwork",
+      "source_path": "领导力素养",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“领导力素养”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学人工智能专业部分课程内容"
     },
     {
       "id": "external-集成电路-Integrated-Circuit-Academy-review-database-半导体器件物理",
@@ -6588,72 +5873,6 @@
       "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-嵌入式",
-      "name": "嵌入式",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "嵌入式"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/嵌入式.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "嵌入式",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“嵌入式”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-政治中特相关",
-      "name": "政治中特相关",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "政治中特相关"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/政治中特相关.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "政治中特相关",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“政治中特相关”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-数值分析",
-      "name": "数值分析",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "数值分析"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/数值分析.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "数值分析",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数值分析”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
       "id": "external-集成电路-Integrated-Circuit-Academy-review-database-数字集成电路EDA技术",
       "name": "数字集成电路EDA技术",
       "college": "集成电路",
@@ -6673,28 +5892,6 @@
       "source_path": "数字集成电路EDA技术",
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“数字集成电路EDA技术”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-数字集成电路设计",
-      "name": "数字集成电路设计",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "数字集成电路设计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/数字集成电路设计.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "数字集成电路设计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“数字集成电路设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
@@ -6742,50 +5939,6 @@
       "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-移动互联网应用",
-      "name": "移动互联网应用",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "移动互联网应用"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/移动互联网应用.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "移动互联网应用",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“移动互联网应用”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
-      "id": "external-集成电路-Integrated-Circuit-Academy-review-database-英语",
-      "name": "英语",
-      "college": "集成电路",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-12-24",
-      "subdirs": [
-        "英语"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/集成电路/Integrated-Circuit-Academy-review-database/英语.md",
-      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
-      "external": true,
-      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
-      "source_path": "英语",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“英语”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
-    },
-    {
       "id": "external-集成电路-Integrated-Circuit-Academy-review-database-集成电路工艺",
       "name": "集成电路工艺",
       "college": "集成电路",
@@ -6811,8 +5964,8 @@
       "id": "马院-习概",
       "name": "习概",
       "college": "马院",
-      "files": 11,
-      "bytes": 61789976,
+      "files": 12,
+      "bytes": 61790871,
       "human_bytes": "58.9 MB",
       "last_update": "2024-02-20",
       "subdirs": [],
@@ -6820,12 +5973,35 @@
         ".docx": 5,
         ".doc": 2,
         ".pdf": 2,
-        ".pptx": 2
+        ".pptx": 2,
+        ".md": 1
       },
       "path": "Course-Sharing/马院/习概",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E4%B9%A0%E6%A6%82",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E4%B9%A0%E6%A6%82/README.md",
       "external": false
+    },
+    {
+      "id": "external-马院-Southeast-University-School-of-Automation-and-Control-Science-course-resource-习概毛概",
+      "name": "习概毛概",
+      "college": "马院",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2025-10-17",
+      "subdirs": [
+        "习概毛概"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/马院/Southeast-University-School-of-Automation-and-Control-Science-course-resource/习概毛概.md",
+      "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "readme_url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "external": true,
+      "source_name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+      "source_path": "习概毛概",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“习概毛概”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学自动化学院课程资料共享仓库，涉及实验报告、项目代码、课件、课本答案、参考书等学习资料，详见README.md"
     },
     {
       "id": "马院-形势与政策（下）",
@@ -6845,6 +6021,50 @@
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E5%BD%A2%E5%8A%BF%E4%B8%8E%E6%94%BF%E7%AD%96%EF%BC%88%E4%B8%8B%EF%BC%89",
       "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E5%BD%A2%E5%8A%BF%E4%B8%8E%E6%94%BF%E7%AD%96%EF%BC%88%E4%B8%8B%EF%BC%89/README.md",
       "external": false
+    },
+    {
+      "id": "external-马院-SEU-sophomore-2026-形策",
+      "name": "形策",
+      "college": "马院",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2026-07-03",
+      "subdirs": [
+        "形策"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/马院/SEU-sophomore-2026/形策.md",
+      "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "readme_url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+      "external": true,
+      "source_name": "JunlinWu-R/SEU-sophomore-2026",
+      "source_path": "形策",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“形策”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学信院大二下课程资料、笔记、实验报告与复习材料整理"
+    },
+    {
+      "id": "external-马院-Integrated-Circuit-Academy-review-database-政治中特相关",
+      "name": "政治中特相关",
+      "college": "马院",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-12-24",
+      "subdirs": [
+        "政治中特相关"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/马院/Integrated-Circuit-Academy-review-database/政治中特相关.md",
+      "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "readme_url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+      "external": true,
+      "source_name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+      "source_path": "政治中特相关",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“政治中特相关”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学研究生一年级集成电路学院期末考试复习资料"
     },
     {
       "id": "马院-新中国史",
@@ -6868,16 +6088,16 @@
       "id": "马院-毛概",
       "name": "毛概",
       "college": "马院",
-      "files": 18,
-      "bytes": 10714247,
+      "files": 19,
+      "bytes": 10715386,
       "human_bytes": "10.2 MB",
       "last_update": "2023-03-20",
       "subdirs": [],
       "exts": {
         ".png": 9,
         ".pdf": 7,
-        ".jpg": 1,
-        ".md": 1
+        ".md": 2,
+        ".jpg": 1
       },
       "path": "Course-Sharing/马院/毛概",
       "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E6%AF%9B%E6%A6%82",

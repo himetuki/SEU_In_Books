@@ -8,4 +8,4 @@
 - [typed-webgl](https://github.com/z0gSh1u/typed-webgl)（无许可证）：未入库。
 - [Computer-Graphics](https://github.com/KevinZhou6/Computer-Graphics)（无许可证）：未入库。
 - [seu-cs-courseware](https://github.com/open-courseware-cn/seu-cs-courseware)（无许可证）：未入库。
-- 未 fork 项目课程元数据：79 门；文件位于对应项目容器，站点卡片直接链接来源仓库（仅元数据，不复制正文）。
+- 未 fork 项目课程元数据：60 门；文件位于对应项目容器，站点卡片直接链接来源仓库（仅元数据，不复制正文）。

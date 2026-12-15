@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 112,
-    "files": 8087,
-    "bytes": 12565981017
+    "files": 8107,
+    "bytes": 12566000656
   },
   "categories": [
     "外国语",
@@ -105,11 +105,12 @@
     {
       "college": "数学",
       "name": "几何与代数",
-      "files": 7,
-      "bytes": 2920004,
+      "files": 8,
+      "bytes": 2920674,
       "human_bytes": "2.8 MB",
       "exts": {
-        ".pdf": 7
+        ".pdf": 7,
+        ".md": 1
       },
       "subdirs": [
         "几何与代数(B)"
@@ -194,13 +195,13 @@
     {
       "college": "数学",
       "name": "概率论",
-      "files": 37,
-      "bytes": 51563270,
+      "files": 38,
+      "bytes": 51564209,
       "human_bytes": "49.2 MB",
       "exts": {
         ".pdf": 28,
         ".doc": 8,
-        ".md": 1
+        ".md": 2
       },
       "subdirs": [
         "概率论试卷集"
@@ -209,12 +210,12 @@
     {
       "college": "数学",
       "name": "线性代数",
-      "files": 23,
-      "bytes": 27061321,
+      "files": 24,
+      "bytes": 27062094,
       "human_bytes": "25.8 MB",
       "exts": {
         ".pdf": 22,
-        ".md": 1
+        ".md": 2
       },
       "subdirs": [
         "exam"
@@ -249,11 +250,12 @@
     {
       "college": "数学",
       "name": "高等数学",
-      "files": 9,
-      "bytes": 145419601,
+      "files": 10,
+      "bytes": 145420274,
       "human_bytes": "138.7 MB",
       "exts": {
-        ".pdf": 9
+        ".pdf": 9,
+        ".md": 1
       },
       "subdirs": [
         "高等数学(A)"
@@ -819,8 +821,8 @@
     {
       "college": "物理",
       "name": "大学物理",
-      "files": 107,
-      "bytes": 625836180,
+      "files": 108,
+      "bytes": 625836841,
       "human_bytes": "596.8 MB",
       "exts": {
         ".pdf": 51,
@@ -828,7 +830,7 @@
         ".ppt": 10,
         ".jpg": 9,
         ".xmind": 5,
-        ".md": 1,
+        ".md": 2,
         ".pptm": 1
       },
       "subdirs": [
@@ -844,13 +846,14 @@
     {
       "college": "物理",
       "name": "大学物理实验",
-      "files": 18,
-      "bytes": 34864446,
+      "files": 19,
+      "bytes": 34865147,
       "human_bytes": "33.2 MB",
       "exts": {
         ".jpg": 10,
         ".pdf": 4,
-        ".svg": 4
+        ".svg": 4,
+        ".md": 1
       },
       "subdirs": [
         "太阳能电池实验曲线图",
@@ -908,13 +911,13 @@
     {
       "college": "电子与信息",
       "name": "信号与系统",
-      "files": 21,
-      "bytes": 61024931,
+      "files": 22,
+      "bytes": 61026291,
       "human_bytes": "58.2 MB",
       "exts": {
         ".pdf": 17,
         ".jpg": 2,
-        ".md": 1,
+        ".md": 2,
         ".png": 1
       },
       "subdirs": [
@@ -1036,12 +1039,13 @@
     {
       "college": "电子与信息",
       "name": "数字集成电路设计",
-      "files": 24,
-      "bytes": 47449559,
+      "files": 25,
+      "bytes": 47450410,
       "human_bytes": "45.3 MB",
       "exts": {
         ".pdf": 21,
         ".jpg": 2,
+        ".md": 1,
         ".png": 1
       },
       "subdirs": [
@@ -1217,25 +1221,26 @@
     {
       "college": "电子与信息",
       "name": "电路实验",
-      "files": 9,
-      "bytes": 7863009,
+      "files": 10,
+      "bytes": 7863816,
       "human_bytes": "7.5 MB",
       "exts": {
         ".pdf": 8,
-        ".md": 1
+        ".md": 2
       },
       "subdirs": []
     },
     {
       "college": "电子与信息",
       "name": "通信原理",
-      "files": 28,
-      "bytes": 71385875,
+      "files": 29,
+      "bytes": 71386675,
       "human_bytes": "68.1 MB",
       "exts": {
         ".pdf": 21,
         ".ppt": 4,
-        ".pptx": 3
+        ".pptx": 3,
+        ".md": 1
       },
       "subdirs": [
         "homework"
@@ -1620,8 +1625,8 @@
     {
       "college": "计软智",
       "name": "C++",
-      "files": 171,
-      "bytes": 140250268,
+      "files": 172,
+      "bytes": 140251188,
       "human_bytes": "133.8 MB",
       "exts": {
         ".cpp": 97,
@@ -1629,7 +1634,7 @@
         ".doc": 26,
         ".docx": 6,
         ".h": 4,
-        ".md": 3
+        ".md": 4
       },
       "subdirs": [
         "不同编译器创建并编译C++的方式",
@@ -1642,15 +1647,16 @@
     {
       "college": "计软智",
       "name": "IO实验",
-      "files": 46,
-      "bytes": 1859844,
+      "files": 47,
+      "bytes": 1860494,
       "human_bytes": "1.8 MB",
       "exts": {
         ".asm": 15,
         ".exe": 15,
         ".dsn": 7,
         ".obj": 7,
-        ".doc": 2
+        ".doc": 2,
+        ".md": 1
       },
       "subdirs": [
         "接口",
@@ -1731,32 +1737,33 @@
     {
       "college": "计软智",
       "name": "微机实验",
-      "files": 4,
-      "bytes": 13994184,
+      "files": 5,
+      "bytes": 13994973,
       "human_bytes": "13.3 MB",
       "exts": {
         ".pdf": 3,
-        ".md": 1
+        ".md": 2
       },
       "subdirs": []
     },
     {
       "college": "计软智",
       "name": "操作系统",
-      "files": 5,
-      "bytes": 825776,
-      "human_bytes": "806.4 KB",
+      "files": 6,
+      "bytes": 827127,
+      "human_bytes": "807.7 KB",
       "exts": {
         ".docx": 3,
-        ".cpp": 2
+        ".cpp": 2,
+        ".md": 1
       },
       "subdirs": []
     },
     {
       "college": "计软智",
       "name": "数据结构",
-      "files": 109,
-      "bytes": 93837822,
+      "files": 110,
+      "bytes": 93839354,
       "human_bytes": "89.5 MB",
       "exts": {
         ".cpp": 32,
@@ -1766,6 +1773,7 @@
         ".pdf": 13,
         ".jpg": 7,
         ".ppt": 2,
+        ".md": 1,
         ".xlsx": 1
       },
       "subdirs": [
@@ -1795,8 +1803,8 @@
     {
       "college": "计软智",
       "name": "计算机组成原理",
-      "files": 77,
-      "bytes": 93256422,
+      "files": 78,
+      "bytes": 93258031,
       "human_bytes": "88.9 MB",
       "exts": {
         ".pdf": 32,
@@ -1805,7 +1813,8 @@
         ".ppt": 10,
         ".png": 5,
         ".doc": 4,
-        ".docx": 3
+        ".docx": 3,
+        ".md": 1
       },
       "subdirs": [
         "ppt",
@@ -1817,14 +1826,15 @@
     {
       "college": "计软智",
       "name": "计算机网络",
-      "files": 30,
-      "bytes": 110254774,
+      "files": 31,
+      "bytes": 110256611,
       "human_bytes": "105.1 MB",
       "exts": {
         ".ppt": 16,
         ".pdf": 8,
         ".docx": 3,
         ".png": 2,
+        ".md": 1,
         ".pkt": 1
       },
       "subdirs": [
@@ -1836,11 +1846,12 @@
     {
       "college": "计软智",
       "name": "软件工程",
-      "files": 9,
-      "bytes": 12432929,
+      "files": 10,
+      "bytes": 12433611,
       "human_bytes": "11.9 MB",
       "exts": {
         ".pdf": 7,
+        ".md": 1,
         ".ppt": 1,
         ".pptx": 1
       },
@@ -1909,14 +1920,15 @@
     {
       "college": "马院",
       "name": "习概",
-      "files": 11,
-      "bytes": 61789976,
+      "files": 12,
+      "bytes": 61790871,
       "human_bytes": "58.9 MB",
       "exts": {
         ".docx": 5,
         ".doc": 2,
         ".pdf": 2,
-        ".pptx": 2
+        ".pptx": 2,
+        ".md": 1
       },
       "subdirs": []
     },
@@ -1948,14 +1960,14 @@
     {
       "college": "马院",
       "name": "毛概",
-      "files": 18,
-      "bytes": 10714247,
+      "files": 19,
+      "bytes": 10715386,
       "human_bytes": "10.2 MB",
       "exts": {
         ".png": 9,
         ".pdf": 7,
-        ".jpg": 1,
-        ".md": 1
+        ".md": 2,
+        ".jpg": 1
       },
       "subdirs": []
     },
