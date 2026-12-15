@@ -4086,6 +4086,28 @@
       "external": false
     },
     {
+      "id": "external-计软智-SouthEastUniversity-ChangWinde毕业设计",
+      "name": "ChangWinde毕业设计",
+      "college": "计软智",
+      "files": 0,
+      "bytes": 0,
+      "human_bytes": "外部项目",
+      "last_update": "2023-07-02",
+      "subdirs": [
+        "毕业设计"
+      ],
+      "exts": {},
+      "path": "Course-Sharing/计软智/SouthEastUniversity/ChangWinde毕业设计.md",
+      "url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
+      "external": true,
+      "source_name": "ChangWinde/SouthEastUniversity",
+      "source_path": "毕业设计",
+      "license": "无许可证（来源不明）",
+      "description": "来源仓库公开课程目录中的“ChangWinde毕业设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
+      "repo_description": "东南大学软件学院课程资料"
+    },
+    {
       "id": "计软智-IO实验",
       "name": "IO实验",
       "college": "计软智",
@@ -4815,28 +4837,6 @@
       "license": "无许可证（来源不明）",
       "description": "来源仓库公开课程目录中的“模式识别”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
       "repo_description": "东南大学计软智部分课程作业。你的时间值得更有价值的事。"
-    },
-    {
-      "id": "external-计软智-SouthEastUniversity-毕业设计",
-      "name": "毕业设计",
-      "college": "计软智",
-      "files": 0,
-      "bytes": 0,
-      "human_bytes": "外部项目",
-      "last_update": "2023-07-02",
-      "subdirs": [
-        "毕业设计"
-      ],
-      "exts": {},
-      "path": "Course-Sharing/计软智/SouthEastUniversity/毕业设计.md",
-      "url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "readme_url": "https://github.com/ChangWinde/SouthEastUniversity",
-      "external": true,
-      "source_name": "ChangWinde/SouthEastUniversity",
-      "source_path": "毕业设计",
-      "license": "无许可证（来源不明）",
-      "description": "来源仓库公开课程目录中的“毕业设计”条目；本仓库仅登记元数据并链接来源，不复制课程正文。",
-      "repo_description": "东南大学软件学院课程资料"
     },
     {
       "id": "external-计软智-SEU-AI_Labwork-知识工程",

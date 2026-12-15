@@ -157,7 +157,7 @@
 | 概率论 | ChangWinde/SouthEastUniversity | 计软智 | 数学 | 并入既有课程 | 与既有内部课程同名；并入既有课程目录，不新增站点卡片 |
 | 模式识别 | Kamichanw/SEU-Course-Homework | 计软智 | 计软智 | 保持原分类 | 课程名与内容属于计算机、软件或人工智能课程 |
 | 模式识别 | TartyKisser/SEU-AI_Labwork | 计软智 | 计软智 | 保持原分类 | 课程名与内容属于计算机、软件或人工智能课程 |
-| 毕业设计 | ChangWinde/SouthEastUniversity | 计软智 | 计软智 | 未修正 | 归属不确定，保留原分类；未新建或合并目录 |
+| ChangWinde毕业设计 | ChangWinde/SouthEastUniversity | 计软智 | 计软智 | 未修正 | 归属不确定，保留原分类；未新建或合并目录 |
 | 毛概 | ChangWinde/SouthEastUniversity | 计软智 | 马院 | 并入既有课程 | 与既有内部课程同名；并入既有课程目录，不新增站点卡片 |
 | 毛概 | TartyKisser/SEU-AI_Labwork | 计软智 | 马院 | 并入既有课程 | 与既有内部课程同名；并入既有课程目录，不新增站点卡片 |
 | 知识工程 | Kamichanw/SEU-Course-Homework | 计软智 | 计软智 | 保持原分类 | 课程名与内容属于计算机、软件或人工智能课程 |
@@ -219,7 +219,7 @@
 | --- | --- | --- | --- |
 | 优化方法 | JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource | 自动化 | 课程名不足以确定单一授课学院；保留原分类，未新建或合并目录 |
 | IT新技术讲座 | ChangWinde/SouthEastUniversity | 计软智 | 课程名不足以确定单一授课学院；保留原分类，未新建或合并目录 |
-| 毕业设计 | ChangWinde/SouthEastUniversity | 计软智 | 课程名不足以确定单一授课学院；保留原分类，未新建或合并目录 |
+| ChangWinde毕业设计 | ChangWinde/SouthEastUniversity | 计软智 | 课程名不足以确定单一授课学院；保留原分类，未新建或合并目录 |
 
 ## 数据与文件
 

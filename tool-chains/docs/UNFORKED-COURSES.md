@@ -17,7 +17,7 @@
 | 计软智 | `Computer-Graphics` | 1 | [来源](https://github.com/KevinZhou6/Computer-Graphics) | 无许可证（来源不明） | 计算机图形学 |
 | 计软智 | `SEU-AI_Labwork` | 17 | [来源](https://github.com/TartyKisser/SEU-AI_Labwork) | 无许可证（来源不明） | 专业技能实训-电影推荐系统、习概、人智导论大作业、多智能体系统、就业导论、数据结构、数据结构算法实践、机器学习、模式识别、毛概、知识工程、知识工程专题实践、自动规划、自然语言处理、计算机组成原理、计算机视觉、领导力素养 |
 | 计软智 | `SEU-Course-Homework` | 19 | [来源](https://github.com/Kamichanw/SEU-Course-Homework) | 无许可证（来源不明） | 人智导论、凸优化、多智能体系统、数字图像处理、数据结构、机器学习、机器学习专题实践、模式识别、知识工程、知识工程专题实践、程序设计、算法设计与分析、编译原理、计算机系统导论-09J、计算机组成原理、计算机组成原理实践、计算机网络、计算机网络及应用、计算机视觉 |
-| 计软智 | `SouthEastUniversity` | 29 | [来源](https://github.com/ChangWinde/SouthEastUniversity) | 无许可证（来源不明） | IO实验、IT新技术讲座、Oracle、人工智能、传感器技术、几何与代数、大学物理、大学物理实验、就业导论、工科数学分析、操作系统、数据库、数据结构、无线网络安全、概率论、毕业设计、毛概、编译原理、英语、计算机应用设计、计算机组成原理、计算机网络、软件体系结构、软件工程、软件测试、软件项目管理与实践、通信电子电路、高等数学、高级数据结构 |
+| 计软智 | `SouthEastUniversity` | 29 | [来源](https://github.com/ChangWinde/SouthEastUniversity) | 无许可证（来源不明） | IO实验、IT新技术讲座、Oracle、人工智能、传感器技术、几何与代数、大学物理、大学物理实验、就业导论、工科数学分析、操作系统、数据库、数据结构、无线网络安全、概率论、ChangWinde毕业设计、毛概、编译原理、英语、计算机应用设计、计算机组成原理、计算机网络、软件体系结构、软件工程、软件测试、软件项目管理与实践、通信电子电路、高等数学、高级数据结构 |
 | 计软智 | `seu-cs-courseware` | 12 | [来源](https://github.com/open-courseware-cn/seu-cs-courseware) | 无许可证（来源不明） | 就业导论、操作系统、数据库、数据结构、编译原理、计算机IO系统、计算机网络、软件工程导论、软件测试、软件系统设计、项目管理、高级数据结构 |
 | 计软智 | `typed-webgl` | 1 | [来源](https://github.com/z0gSh1u/typed-webgl) | 无许可证（来源不明） | 计算机图形学 |
 | 集成电路 | `Integrated-Circuit-Academy-review-database` | 12 | [来源](https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database) | 无许可证（来源不明） | 半导体器件物理、射频集成电路设计、嵌入式、政治中特相关、数值分析、数字集成电路EDA技术、数字集成电路设计、模拟集成电路EDA技术、模拟集成电路设计、移动互联网应用、英语、集成电路工艺 |
