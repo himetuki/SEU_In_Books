@@ -1,0 +1,2847 @@
+{
+  "repo": {
+    "name": "SEU-Learning-Materials",
+    "title": "SEU-Learning-Materials",
+    "description": "SEU（东南大学）课程资料与学习资源索引：按授课学院组织课程资料、实验课程、复习资料与开源项目引用，面向本校学生共享学习资料。",
+    "url": "https://github.com/himetuki/SEU-Learning-Materials",
+    "pages": "https://himetuki.github.io/SEU-Learning-Materials/",
+    "source_note": "原 himetuki/SEU_In_Books 作为历史来源保留；当前仓库名为 SEU-Learning-Materials。"
+  },
+  "stats": {
+    "categories": 17,
+    "courses": 112,
+    "files": 8087,
+    "bytes": 12565981017,
+    "human_bytes": "11.7 GB"
+  },
+  "categories": [
+    {
+      "name": "外国语",
+      "courses": 1,
+      "files": 24,
+      "last_update": "2024-02-20"
+    },
+    {
+      "name": "工具与模板",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "教务处",
+      "courses": 5,
+      "files": 63,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "数学",
+      "courses": 11,
+      "files": 314,
+      "last_update": "2024-02-20"
+    },
+    {
+      "name": "机械",
+      "courses": 31,
+      "files": 1406,
+      "last_update": "2026-12-14"
+    },
+    {
+      "name": "法学院",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "物理",
+      "courses": 3,
+      "files": 141,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "电子与信息",
+      "courses": 27,
+      "files": 635,
+      "last_update": "2023-03-20"
+    },
+    {
+      "name": "电气",
+      "courses": 6,
+      "files": 138,
+      "last_update": "2024-02-21"
+    },
+    {
+      "name": "研究生院",
+      "courses": 1,
+      "files": 116,
+      "last_update": "2024-12-23"
+    },
+    {
+      "name": "网安",
+      "courses": 7,
+      "files": 3333,
+      "last_update": "2020-09-30"
+    },
+    {
+      "name": "能环",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "自动化",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "计软智",
+      "courses": 14,
+      "files": 1866,
+      "last_update": "2023-08-12"
+    },
+    {
+      "name": "通识",
+      "courses": 1,
+      "files": 1,
+      "last_update": "2018-10-17"
+    },
+    {
+      "name": "集成电路",
+      "courses": 0,
+      "files": 0,
+      "last_update": "—"
+    },
+    {
+      "name": "马院",
+      "courses": 5,
+      "files": 50,
+      "last_update": "2024-02-20"
+    }
+  ],
+  "courses": [
+    {
+      "id": "外国语-学术英语阅读",
+      "name": "学术英语阅读",
+      "college": "外国语",
+      "files": 24,
+      "bytes": 61903538,
+      "human_bytes": "59.0 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "presentation",
+        "课文"
+      ],
+      "exts": {
+        ".pdf": 13,
+        ".docx": 7,
+        ".md": 2,
+        ".pptx": 2
+      },
+      "path": "Course-Sharing/外国语/学术英语阅读",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E5%A4%96%E5%9B%BD%E8%AF%AD/%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E5%A4%96%E5%9B%BD%E8%AF%AD/%E5%AD%A6%E6%9C%AF%E8%8B%B1%E8%AF%AD%E9%98%85%E8%AF%BB/README.md"
+    },
+    {
+      "id": "教务处-共享计划门户",
+      "name": "共享计划门户",
+      "college": "教务处",
+      "files": 2,
+      "bytes": 10066,
+      "human_bytes": "9.8 KB",
+      "last_update": "2019-07-18",
+      "subdirs": [],
+      "exts": {
+        ".md": 2
+      },
+      "path": "Course-Sharing/教务处/共享计划门户",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E5%85%B1%E4%BA%AB%E8%AE%A1%E5%88%92%E9%97%A8%E6%88%B7",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E5%85%B1%E4%BA%AB%E8%AE%A1%E5%88%92%E9%97%A8%E6%88%B7/README.md"
+    },
+    {
+      "id": "教务处-培养方案",
+      "name": "培养方案",
+      "college": "教务处",
+      "files": 33,
+      "bytes": 9187035,
+      "human_bytes": "8.8 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 33
+      },
+      "path": "Course-Sharing/教务处/培养方案",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E5%9F%B9%E5%85%BB%E6%96%B9%E6%A1%88/README.md"
+    },
+    {
+      "id": "教务处-来源说明",
+      "name": "来源说明",
+      "college": "教务处",
+      "files": 24,
+      "bytes": 1864259,
+      "human_bytes": "1.8 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "Release-2024-02-20",
+        "SEU_In_Books",
+        "awesome-seu",
+        "seucourseshare"
+      ],
+      "exts": {
+        ".md": 15,
+        ".png": 4,
+        "(无扩展名)": 3,
+        ".json": 1,
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/教务处/来源说明",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E6%9D%A5%E6%BA%90%E8%AF%B4%E6%98%8E",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E6%9D%A5%E6%BA%90%E8%AF%B4%E6%98%8E/README.md"
+    },
+    {
+      "id": "教务处-竞赛栏",
+      "name": "竞赛栏",
+      "college": "教务处",
+      "files": 1,
+      "bytes": 1833,
+      "human_bytes": "1.8 KB",
+      "last_update": "2018-10-17",
+      "subdirs": [],
+      "exts": {
+        ".md": 1
+      },
+      "path": "Course-Sharing/教务处/竞赛栏",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E7%AB%9E%E8%B5%9B%E6%A0%8F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E7%AB%9E%E8%B5%9B%E6%A0%8F/README.md"
+    },
+    {
+      "id": "教务处-转专业栏",
+      "name": "转专业栏",
+      "college": "教务处",
+      "files": 3,
+      "bytes": 1099734,
+      "human_bytes": "1.0 MB",
+      "last_update": "2019-05-07",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 2,
+        ".md": 1
+      },
+      "path": "Course-Sharing/教务处/转专业栏",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E8%BD%AC%E4%B8%93%E4%B8%9A%E6%A0%8F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%99%E5%8A%A1%E5%A4%84/%E8%BD%AC%E4%B8%93%E4%B8%9A%E6%A0%8F/README.md"
+    },
+    {
+      "id": "数学-几何与代数",
+      "name": "几何与代数",
+      "college": "数学",
+      "files": 7,
+      "bytes": 2920004,
+      "human_bytes": "2.8 MB",
+      "last_update": "2018-10-18",
+      "subdirs": [
+        "几何与代数(B)"
+      ],
+      "exts": {
+        ".pdf": 7
+      },
+      "path": "Course-Sharing/数学/几何与代数",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%87%A0%E4%BD%95%E4%B8%8E%E4%BB%A3%E6%95%B0",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%87%A0%E4%BD%95%E4%B8%8E%E4%BB%A3%E6%95%B0/README.md"
+    },
+    {
+      "id": "数学-几何与代数实验",
+      "name": "几何与代数实验",
+      "college": "数学",
+      "files": 3,
+      "bytes": 1271383,
+      "human_bytes": "1.2 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [],
+      "exts": {
+        ".docx": 2,
+        ".m": 1
+      },
+      "path": "Course-Sharing/数学/几何与代数实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%87%A0%E4%BD%95%E4%B8%8E%E4%BB%A3%E6%95%B0%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%87%A0%E4%BD%95%E4%B8%8E%E4%BB%A3%E6%95%B0%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "数学-工科数分",
+      "name": "工科数分",
+      "college": "数学",
+      "files": 91,
+      "bytes": 150924756,
+      "human_bytes": "143.9 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "第一学期",
+        "第二学期"
+      ],
+      "exts": {
+        ".pdf": 88,
+        ".md": 3
+      },
+      "path": "Course-Sharing/数学/工科数分",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E6%95%B0%E5%88%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E5%B7%A5%E7%A7%91%E6%95%B0%E5%88%86/README.md"
+    },
+    {
+      "id": "数学-数学建模",
+      "name": "数学建模",
+      "college": "数学",
+      "files": 22,
+      "bytes": 2775522,
+      "human_bytes": "2.6 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "试卷"
+      ],
+      "exts": {
+        ".doc": 20,
+        ".docx": 1,
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/数学/数学建模",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/README.md"
+    },
+    {
+      "id": "数学-数学物理方法",
+      "name": "数学物理方法",
+      "college": "数学",
+      "files": 25,
+      "bytes": 7747136,
+      "human_bytes": "7.4 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam"
+      ],
+      "exts": {
+        ".pdf": 24,
+        ".md": 1
+      },
+      "path": "Course-Sharing/数学/数学物理方法",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%95%B0%E5%AD%A6%E7%89%A9%E7%90%86%E6%96%B9%E6%B3%95/README.md"
+    },
+    {
+      "id": "数学-概率统计",
+      "name": "概率统计",
+      "college": "数学",
+      "files": 41,
+      "bytes": 64454492,
+      "human_bytes": "61.5 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "习题解答",
+        "其他文献参考资料",
+        "笔记",
+        "试题",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 30,
+        ".xmind": 5,
+        ".doc": 3,
+        ".docx": 3
+      },
+      "path": "Course-Sharing/数学/概率统计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E7%BB%9F%E8%AE%A1/README.md"
+    },
+    {
+      "id": "数学-概率论",
+      "name": "概率论",
+      "college": "数学",
+      "files": 37,
+      "bytes": 51563270,
+      "human_bytes": "49.2 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "概率论试卷集"
+      ],
+      "exts": {
+        ".pdf": 28,
+        ".doc": 8,
+        ".md": 1
+      },
+      "path": "Course-Sharing/数学/概率论",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E6%A6%82%E7%8E%87%E8%AE%BA/README.md"
+    },
+    {
+      "id": "数学-线性代数",
+      "name": "线性代数",
+      "college": "数学",
+      "files": 23,
+      "bytes": 27061321,
+      "human_bytes": "25.8 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam"
+      ],
+      "exts": {
+        ".pdf": 22,
+        ".md": 1
+      },
+      "path": "Course-Sharing/数学/线性代数",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0/README.md"
+    },
+    {
+      "id": "数学-计算方法",
+      "name": "计算方法",
+      "college": "数学",
+      "files": 54,
+      "bytes": 66153762,
+      "human_bytes": "63.1 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "2023-2024新",
+        "exam",
+        "exp",
+        "上机作业",
+        "本地课程资料",
+        "笔记",
+        "试卷",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 35,
+        ".xmind": 6,
+        ".doc": 3,
+        ".ipynb": 3,
+        ".jpg": 3,
+        ".docx": 2,
+        ".md": 2
+      },
+      "path": "Course-Sharing/数学/计算方法",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%96%B9%E6%B3%95",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E8%AE%A1%E7%AE%97%E6%96%B9%E6%B3%95/README.md"
+    },
+    {
+      "id": "数学-高等数学",
+      "name": "高等数学",
+      "college": "数学",
+      "files": 9,
+      "bytes": 145419601,
+      "human_bytes": "138.7 MB",
+      "last_update": "2018-10-18",
+      "subdirs": [
+        "高等数学(A)"
+      ],
+      "exts": {
+        ".pdf": 9
+      },
+      "path": "Course-Sharing/数学/高等数学",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6/README.md"
+    },
+    {
+      "id": "数学-高等数学实验",
+      "name": "高等数学实验",
+      "college": "数学",
+      "files": 2,
+      "bytes": 1354733,
+      "human_bytes": "1.3 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [],
+      "exts": {
+        ".doc": 1,
+        ".nb": 1
+      },
+      "path": "Course-Sharing/数学/高等数学实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%95%B0%E5%AD%A6/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-公差与测量实验",
+      "name": "公差与测量实验",
+      "college": "机械",
+      "files": 40,
+      "bytes": 23276550,
+      "human_bytes": "22.2 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "公差与测量 第一次实验",
+        "公差与测量 第三次实验",
+        "公差与测量 第三次实验 (1)",
+        "公差与测量 第二次实验",
+        "公差与测量 第四次实验"
+      ],
+      "exts": {
+        ".docx": 31,
+        ".pdf": 6,
+        ".png": 2,
+        ".txt": 1
+      },
+      "path": "Course-Sharing/机械/公差与测量实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%85%AC%E5%B7%AE%E4%B8%8E%E6%B5%8B%E9%87%8F%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%85%AC%E5%B7%AE%E4%B8%8E%E6%B5%8B%E9%87%8F%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-制造基础实践",
+      "name": "制造基础实践",
+      "college": "机械",
+      "files": 63,
+      "bytes": 106072202,
+      "human_bytes": "101.2 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "装配体"
+      ],
+      "exts": {
+        ".sldprt": 34,
+        ".jpg": 9,
+        ".pdf": 8,
+        ".png": 6,
+        ".sldasm": 3,
+        ".docx": 2,
+        ".ppt": 1
+      },
+      "path": "Course-Sharing/机械/制造基础实践",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%88%B6%E9%80%A0%E5%9F%BA%E7%A1%80%E5%AE%9E%E8%B7%B5",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%88%B6%E9%80%A0%E5%9F%BA%E7%A1%80%E5%AE%9E%E8%B7%B5/README.md"
+    },
+    {
+      "id": "机械-学习资料",
+      "name": "学习资料",
+      "college": "机械",
+      "files": 508,
+      "bytes": 1359958959,
+      "human_bytes": "1.3 GB",
+      "last_update": "2025-06-30",
+      "subdirs": [
+        "机械大三",
+        "机械大四"
+      ],
+      "exts": {
+        ".pdf": 212,
+        ".jpg": 65,
+        ".sldprt": 34,
+        ".pptx": 29,
+        ".docx": 28,
+        ".png": 28,
+        ".doc": 25,
+        ".dwg": 10,
+        ".avi": 9,
+        ".ppt": 9,
+        ".swf": 9,
+        ".md": 8,
+        ".sys": 6,
+        ".txt": 4,
+        ".c": 3,
+        ".h": 3,
+        ".py": 3,
+        "(无扩展名)": 2,
+        ".cat": 2,
+        ".dll": 2,
+        ".hd": 2,
+        ".sldasm": 2,
+        ".stl": 2,
+        ".001": 1,
+        ".002": 1,
+        ".2信号表述 时域频域pdf": 1,
+        ".cpp": 1,
+        ".csv": 1,
+        ".ics": 1,
+        ".inf": 1,
+        ".ini": 1,
+        ".json": 1,
+        ".pack": 1,
+        ".vxd": 1
+      },
+      "path": "Course-Sharing/机械/学习资料",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99/README.md"
+    },
+    {
+      "id": "机械-工程创新体验",
+      "name": "工程创新体验",
+      "college": "机械",
+      "files": 17,
+      "bytes": 104590299,
+      "human_bytes": "99.7 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "上交材料",
+        "紫外杀菌装置智能控制技术研究与应用"
+      ],
+      "exts": {
+        ".pdf": 6,
+        ".docx": 4,
+        ".pptx": 4,
+        ".png": 3
+      },
+      "path": "Course-Sharing/机械/工程创新体验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E5%88%9B%E6%96%B0%E4%BD%93%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E5%88%9B%E6%96%B0%E4%BD%93%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-工程制图",
+      "name": "工程制图",
+      "college": "机械",
+      "files": 11,
+      "bytes": 106825307,
+      "human_bytes": "101.9 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "笔记",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 9,
+        ".xmind": 2
+      },
+      "path": "Course-Sharing/机械/工程制图",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE/README.md"
+    },
+    {
+      "id": "机械-工程材料及成形",
+      "name": "工程材料及成形",
+      "college": "机械",
+      "files": 12,
+      "bytes": 556016159,
+      "human_bytes": "530.3 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "课件"
+      ],
+      "exts": {
+        ".pptx": 7,
+        ".001": 1,
+        ".002": 1,
+        ".003": 1,
+        ".md": 1,
+        ".xmind": 1
+      },
+      "path": "Course-Sharing/机械/工程材料及成形",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E6%9D%90%E6%96%99%E5%8F%8A%E6%88%90%E5%BD%A2",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E6%9D%90%E6%96%99%E5%8F%8A%E6%88%90%E5%BD%A2/README.md"
+    },
+    {
+      "id": "机械-工程流体力学",
+      "name": "工程流体力学",
+      "college": "机械",
+      "files": 42,
+      "bytes": 409155811,
+      "human_bytes": "390.2 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "大作业"
+      ],
+      "exts": {
+        ".pdf": 30,
+        ".001": 2,
+        ".002": 2,
+        ".docx": 2,
+        ".png": 2,
+        ".avi": 1,
+        ".md": 1,
+        ".pptx": 1,
+        ".xmind": 1
+      },
+      "path": "Course-Sharing/机械/工程流体力学",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E6%B5%81%E4%BD%93%E5%8A%9B%E5%AD%A6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E5%B7%A5%E7%A8%8B%E6%B5%81%E4%BD%93%E5%8A%9B%E5%AD%A6/README.md"
+    },
+    {
+      "id": "机械-控制工程基础",
+      "name": "控制工程基础",
+      "college": "机械",
+      "files": 12,
+      "bytes": 6130140,
+      "human_bytes": "5.8 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 12
+      },
+      "path": "Course-Sharing/机械/控制工程基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%8E%A7%E5%88%B6%E5%B7%A5%E7%A8%8B%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%8E%A7%E5%88%B6%E5%B7%A5%E7%A8%8B%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "机械-机器人实验",
+      "name": "机器人实验",
+      "college": "机械",
+      "files": 26,
+      "bytes": 16388501,
+      "human_bytes": "15.6 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "机器人实验"
+      ],
+      "exts": {
+        ".dll": 6,
+        ".py": 4,
+        ".docx": 3,
+        ".pdf": 3,
+        ".m": 2,
+        ".png": 2,
+        ".txt": 2,
+        "(无扩展名)": 1,
+        ".h": 1,
+        ".md": 1,
+        ".pyproj": 1
+      },
+      "path": "Course-Sharing/机械/机器人实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E5%99%A8%E4%BA%BA%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-机器人技术",
+      "name": "机器人技术",
+      "college": "机械",
+      "files": 103,
+      "bytes": 605192881,
+      "human_bytes": "577.2 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "ppt",
+        "实践大作业-爬楼越障小车"
+      ],
+      "exts": {
+        ".sldprt": 45,
+        ".sldasm": 18,
+        ".pptx": 17,
+        ".pdf": 8,
+        ".jpg": 4,
+        ".slddrw": 4,
+        ".avi": 2,
+        ".bin": 2,
+        ".doc": 2,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/机械/机器人技术",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E5%99%A8%E4%BA%BA%E6%8A%80%E6%9C%AF/README.md"
+    },
+    {
+      "id": "机械-机械制造工程学",
+      "name": "机械制造工程学",
+      "college": "机械",
+      "files": 17,
+      "bytes": 122408058,
+      "human_bytes": "116.7 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 9,
+        ".docx": 5,
+        ".ppt": 3
+      },
+      "path": "Course-Sharing/机械/机械制造工程学",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%AD%A6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%AD%A6/README.md"
+    },
+    {
+      "id": "机械-机械制造工程实验",
+      "name": "机械制造工程实验",
+      "college": "机械",
+      "files": 13,
+      "bytes": 54696643,
+      "human_bytes": "52.2 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "机械制造工程学课程实验（Ⅰ）",
+        "机械制造工程学课程实验（Ⅰ） (1)",
+        "机械制造工程学课程实验（Ⅱ）"
+      ],
+      "exts": {
+        ".docx": 8,
+        ".pdf": 3,
+        ".pptx": 2
+      },
+      "path": "Course-Sharing/机械/机械制造工程实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E7%A8%8B%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-机械制造工艺课程设计",
+      "name": "机械制造工艺课程设计",
+      "college": "机械",
+      "files": 117,
+      "bytes": 31563301,
+      "human_bytes": "30.1 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "2025暑假教学任务等多个项目",
+        "其他工序",
+        "设计",
+        "设计 (2)"
+      ],
+      "exts": {
+        ".dwg": 73,
+        ".doc": 37,
+        ".ppt": 3,
+        ".docx": 1,
+        ".jpg": 1,
+        ".png": 1,
+        ".xlsx": 1
+      },
+      "path": "Course-Sharing/机械/机械制造工艺课程设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E8%89%BA%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%88%B6%E9%80%A0%E5%B7%A5%E8%89%BA%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "机械-机械原理",
+      "name": "机械原理",
+      "college": "机械",
+      "files": 32,
+      "bytes": 12309584,
+      "human_bytes": "11.7 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "实验",
+        "练习卷"
+      ],
+      "exts": {
+        ".pdf": 28,
+        ".jpg": 3,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/机械/机械原理",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%8E%9F%E7%90%86/README.md"
+    },
+    {
+      "id": "机械-机械基础实验",
+      "name": "机械基础实验",
+      "college": "机械",
+      "files": 8,
+      "bytes": 4381319,
+      "human_bytes": "4.2 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 6,
+        ".docx": 2
+      },
+      "path": "Course-Sharing/机械/机械基础实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E5%9F%BA%E7%A1%80%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-机械测控与系统实验",
+      "name": "机械测控与系统实验",
+      "college": "机械",
+      "files": 11,
+      "bytes": 9154466,
+      "human_bytes": "8.7 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 5,
+        ".docx": 4,
+        ".xlsx": 2
+      },
+      "path": "Course-Sharing/机械/机械测控与系统实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E6%B5%8B%E6%8E%A7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E6%B5%8B%E6%8E%A7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-机械设计",
+      "name": "机械设计",
+      "college": "机械",
+      "files": 13,
+      "bytes": 60759269,
+      "human_bytes": "57.9 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 13
+      },
+      "path": "Course-Sharing/机械/机械设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "机械-机械设计与制造综合实践",
+      "name": "机械设计与制造综合实践",
+      "college": "机械",
+      "files": 3,
+      "bytes": 2356948,
+      "human_bytes": "2.2 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".docx": 2,
+        ".ppt": 1
+      },
+      "path": "Course-Sharing/机械/机械设计与制造综合实践",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%B6%E9%80%A0%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E4%B8%8E%E5%88%B6%E9%80%A0%E7%BB%BC%E5%90%88%E5%AE%9E%E8%B7%B5/README.md"
+    },
+    {
+      "id": "机械-机械设计原理与方法",
+      "name": "机械设计原理与方法",
+      "college": "机械",
+      "files": 87,
+      "bytes": 368125964,
+      "human_bytes": "351.1 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "作业",
+        "实验",
+        "练习",
+        "课件",
+        "资料"
+      ],
+      "exts": {
+        ".pdf": 50,
+        ".dwg": 14,
+        ".sldprt": 7,
+        ".jpg": 6,
+        ".ppt": 5,
+        ".doc": 1,
+        ".docx": 1,
+        ".sldasm": 1,
+        ".url": 1,
+        ".xmind": 1
+      },
+      "path": "Course-Sharing/机械/机械设计原理与方法",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%8E%9F%E7%90%86%E4%B8%8E%E6%96%B9%E6%B3%95",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%8E%9F%E7%90%86%E4%B8%8E%E6%96%B9%E6%B3%95/README.md"
+    },
+    {
+      "id": "机械-机械设计基础",
+      "name": "机械设计基础",
+      "college": "机械",
+      "files": 7,
+      "bytes": 33535299,
+      "human_bytes": "32.0 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 4,
+        ".doc": 1,
+        ".docx": 1,
+        ".pptx": 1
+      },
+      "path": "Course-Sharing/机械/机械设计基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E6%A2%B0%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "机械-机电控制实验",
+      "name": "机电控制实验",
+      "college": "机械",
+      "files": 25,
+      "bytes": 35701223,
+      "human_bytes": "34.0 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "机电控制技术-PLC变频调速",
+        "机电控制技术实验=plc红绿灯"
+      ],
+      "exts": {
+        ".jpg": 14,
+        ".mwp": 4,
+        ".docx": 3,
+        ".awl": 2,
+        ".txt": 1,
+        ".xls": 1
+      },
+      "path": "Course-Sharing/机械/机电控制实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E6%8E%A7%E5%88%B6%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E6%8E%A7%E5%88%B6%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-机电控制技术",
+      "name": "机电控制技术",
+      "college": "机械",
+      "files": 40,
+      "bytes": 90628857,
+      "human_bytes": "86.4 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "机电控制技术PPT",
+        "机电控制技术作业 布置"
+      ],
+      "exts": {
+        ".ppt": 17,
+        ".pdf": 12,
+        ".doc": 9,
+        ".docx": 1,
+        ".xlsx": 1
+      },
+      "path": "Course-Sharing/机械/机电控制技术",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E6%8E%A7%E5%88%B6%E6%8A%80%E6%9C%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E6%8E%A7%E5%88%B6%E6%8A%80%E6%9C%AF/README.md"
+    },
+    {
+      "id": "机械-机电装备运维",
+      "name": "机电装备运维",
+      "college": "机械",
+      "files": 22,
+      "bytes": 25807654,
+      "human_bytes": "24.6 MB",
+      "last_update": "2026-12-14",
+      "subdirs": [
+        "设备健康管理PHM"
+      ],
+      "exts": {
+        ".md": 4,
+        ".svg": 4,
+        ".docx": 3,
+        ".pdf": 3,
+        ".py": 2,
+        ".xls": 2,
+        ".doc": 1,
+        ".json": 1,
+        ".mat": 1,
+        ".txt": 1
+      },
+      "path": "Course-Sharing/机械/机电装备运维",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E8%A3%85%E5%A4%87%E8%BF%90%E7%BB%B4",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9C%BA%E7%94%B5%E8%A3%85%E5%A4%87%E8%BF%90%E7%BB%B4/README.md"
+    },
+    {
+      "id": "机械-材料力学",
+      "name": "材料力学",
+      "college": "机械",
+      "files": 56,
+      "bytes": 218115951,
+      "human_bytes": "208.0 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "实验",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 47,
+        ".jpg": 8,
+        ".doc": 1
+      },
+      "path": "Course-Sharing/机械/材料力学",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9D%90%E6%96%99%E5%8A%9B%E5%AD%A6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%9D%90%E6%96%99%E5%8A%9B%E5%AD%A6/README.md"
+    },
+    {
+      "id": "机械-测试技术",
+      "name": "测试技术",
+      "college": "机械",
+      "files": 39,
+      "bytes": 83785255,
+      "human_bytes": "79.9 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "PPT Chapter1-5",
+        "测试技术（复习-知识梳理)",
+        "项目设计二-数据"
+      ],
+      "exts": {
+        ".pdf": 34,
+        ".txt": 3,
+        ".doc": 1,
+        ".png": 1
+      },
+      "path": "Course-Sharing/机械/测试技术",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B5%8B%E8%AF%95%E6%8A%80%E6%9C%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B5%8B%E8%AF%95%E6%8A%80%E6%9C%AF/README.md"
+    },
+    {
+      "id": "机械-液压与气压传动",
+      "name": "液压与气压传动",
+      "college": "机械",
+      "files": 11,
+      "bytes": 112589571,
+      "human_bytes": "107.4 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "液压与气动传动"
+      ],
+      "exts": {
+        ".pdf": 10,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/机械/液压与气压传动",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B6%B2%E5%8E%8B%E4%B8%8E%E6%B0%94%E5%8E%8B%E4%BC%A0%E5%8A%A8",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B6%B2%E5%8E%8B%E4%B8%8E%E6%B0%94%E5%8E%8B%E4%BC%A0%E5%8A%A8/README.md"
+    },
+    {
+      "id": "机械-液压与气压传动实验",
+      "name": "液压与气压传动实验",
+      "college": "机械",
+      "files": 2,
+      "bytes": 12365287,
+      "human_bytes": "11.8 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".docx": 2
+      },
+      "path": "Course-Sharing/机械/液压与气压传动实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B6%B2%E5%8E%8B%E4%B8%8E%E6%B0%94%E5%8E%8B%E4%BC%A0%E5%8A%A8%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E6%B6%B2%E5%8E%8B%E4%B8%8E%E6%B0%94%E5%8E%8B%E4%BC%A0%E5%8A%A8%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "机械-热工基础",
+      "name": "热工基础",
+      "college": "机械",
+      "files": 3,
+      "bytes": 10179302,
+      "human_bytes": "9.7 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 3
+      },
+      "path": "Course-Sharing/机械/热工基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%83%AD%E5%B7%A5%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%83%AD%E5%B7%A5%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "机械-特种加工与先进制造",
+      "name": "特种加工与先进制造",
+      "college": "机械",
+      "files": 11,
+      "bytes": 82312851,
+      "human_bytes": "78.5 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "特种加工一"
+      ],
+      "exts": {
+        ".pdf": 6,
+        ".pptx": 5
+      },
+      "path": "Course-Sharing/机械/特种加工与先进制造",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%89%B9%E7%A7%8D%E5%8A%A0%E5%B7%A5%E4%B8%8E%E5%85%88%E8%BF%9B%E5%88%B6%E9%80%A0",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%89%B9%E7%A7%8D%E5%8A%A0%E5%B7%A5%E4%B8%8E%E5%85%88%E8%BF%9B%E5%88%B6%E9%80%A0/README.md"
+    },
+    {
+      "id": "机械-理论力学",
+      "name": "理论力学",
+      "college": "机械",
+      "files": 39,
+      "bytes": 182020928,
+      "human_bytes": "173.6 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "笔记",
+        "试卷",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 31,
+        ".xmind": 6,
+        ".doc": 1,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/机械/理论力学",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E7%90%86%E8%AE%BA%E5%8A%9B%E5%AD%A6/README.md"
+    },
+    {
+      "id": "机械-车辆拆装实验",
+      "name": "车辆拆装实验",
+      "college": "机械",
+      "files": 16,
+      "bytes": 12129317,
+      "human_bytes": "11.6 MB",
+      "last_update": "2026-12-13",
+      "subdirs": [
+        "车辆拆装第一次实验"
+      ],
+      "exts": {
+        ".jpg": 15,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/机械/车辆拆装实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E8%BD%A6%E8%BE%86%E6%8B%86%E8%A3%85%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E6%9C%BA%E6%A2%B0/%E8%BD%A6%E8%BE%86%E6%8B%86%E8%A3%85%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "物理-大学物理",
+      "name": "大学物理",
+      "college": "物理",
+      "files": 107,
+      "bytes": 625836180,
+      "human_bytes": "596.8 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "大物1",
+        "大物2",
+        "笔记",
+        "第一学期",
+        "第二学期",
+        "试卷",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 51,
+        ".pptx": 30,
+        ".ppt": 10,
+        ".jpg": 9,
+        ".xmind": 5,
+        ".md": 1,
+        ".pptm": 1
+      },
+      "path": "Course-Sharing/物理/大学物理",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86/README.md"
+    },
+    {
+      "id": "物理-大学物理实验",
+      "name": "大学物理实验",
+      "college": "物理",
+      "files": 18,
+      "bytes": 34864446,
+      "human_bytes": "33.2 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "太阳能电池实验曲线图",
+        "液体折射率的测定"
+      ],
+      "exts": {
+        ".jpg": 10,
+        ".pdf": 4,
+        ".svg": 4
+      },
+      "path": "Course-Sharing/物理/大学物理实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%89%A9%E7%90%86/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "物理-现代光学基础",
+      "name": "现代光学基础",
+      "college": "物理",
+      "files": 16,
+      "bytes": 26299386,
+      "human_bytes": "25.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 16
+      },
+      "path": "Course-Sharing/物理/现代光学基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%89%A9%E7%90%86/%E7%8E%B0%E4%BB%A3%E5%85%89%E5%AD%A6%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%89%A9%E7%90%86/%E7%8E%B0%E4%BB%A3%E5%85%89%E5%AD%A6%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-MATLAB实践",
+      "name": "MATLAB实践",
+      "college": "电子与信息",
+      "files": 67,
+      "bytes": 1711086,
+      "human_bytes": "1.6 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "作业一",
+        "作业三1",
+        "作业三2",
+        "作业二1",
+        "作业二2",
+        "考试",
+        "补充习题"
+      ],
+      "exts": {
+        ".png": 34,
+        ".m": 32,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/电子与信息/MATLAB实践",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/MATLAB%E5%AE%9E%E8%B7%B5",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/MATLAB%E5%AE%9E%E8%B7%B5/README.md"
+    },
+    {
+      "id": "电子与信息-VLSI基础",
+      "name": "VLSI基础",
+      "college": "电子与信息",
+      "files": 20,
+      "bytes": 14035131,
+      "human_bytes": "13.4 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "homework",
+        "quiz",
+        "review"
+      ],
+      "exts": {
+        ".pdf": 19,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/VLSI基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/VLSI%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/VLSI%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-信号与系统",
+      "name": "信号与系统",
+      "college": "电子与信息",
+      "files": 21,
+      "bytes": 61024931,
+      "human_bytes": "58.2 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "final",
+        "midterm"
+      ],
+      "exts": {
+        ".pdf": 17,
+        ".jpg": 2,
+        ".md": 1,
+        ".png": 1
+      },
+      "path": "Course-Sharing/电子与信息/信号与系统",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F/README.md"
+    },
+    {
+      "id": "电子与信息-信号与系统实验",
+      "name": "信号与系统实验",
+      "college": "电子与信息",
+      "files": 5,
+      "bytes": 1637124,
+      "human_bytes": "1.6 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 3,
+        ".jpg": 1,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/信号与系统实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E5%8F%B7%E4%B8%8E%E7%B3%BB%E7%BB%9F%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电子与信息-信息通信网络概论",
+      "name": "信息通信网络概论",
+      "college": "电子与信息",
+      "files": 53,
+      "bytes": 115961763,
+      "human_bytes": "110.6 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "《计算机网络》国防科大PPT",
+        "试卷"
+      ],
+      "exts": {
+        ".ppt": 40,
+        ".png": 8,
+        ".pdf": 3,
+        ".docx": 1,
+        ".py": 1
+      },
+      "path": "Course-Sharing/电子与信息/信息通信网络概论",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E6%81%AF%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9C%E6%A6%82%E8%AE%BA",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E4%BF%A1%E6%81%AF%E9%80%9A%E4%BF%A1%E7%BD%91%E7%BB%9C%E6%A6%82%E8%AE%BA/README.md"
+    },
+    {
+      "id": "电子与信息-半导体物理基础",
+      "name": "半导体物理基础",
+      "college": "电子与信息",
+      "files": 28,
+      "bytes": 97663666,
+      "human_bytes": "93.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "半导体物理知识点"
+      ],
+      "exts": {
+        ".pdf": 27,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/半导体物理基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%8D%8A%E5%AF%BC%E4%BD%93%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-固体物理基础",
+      "name": "固体物理基础",
+      "college": "电子与信息",
+      "files": 9,
+      "bytes": 12552015,
+      "human_bytes": "12.0 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 8,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/固体物理基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%9B%BA%E4%BD%93%E7%89%A9%E7%90%86%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-实验报告模板",
+      "name": "实验报告模板",
+      "college": "电子与信息",
+      "files": 2,
+      "bytes": 425783,
+      "human_bytes": "415.8 KB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".md": 1,
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/电子与信息/实验报告模板",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A8%A1%E6%9D%BF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E5%AE%9E%E9%AA%8C%E6%8A%A5%E5%91%8A%E6%A8%A1%E6%9D%BF/README.md"
+    },
+    {
+      "id": "电子与信息-数字模拟集成电路课程设计",
+      "name": "数字模拟集成电路课程设计",
+      "college": "电子与信息",
+      "files": 7,
+      "bytes": 1965594,
+      "human_bytes": "1.9 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".md": 4,
+        ".pdf": 3
+      },
+      "path": "Course-Sharing/电子与信息/数字模拟集成电路课程设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "电子与信息-数字电路",
+      "name": "数字电路",
+      "college": "电子与信息",
+      "files": 29,
+      "bytes": 106033043,
+      "human_bytes": "101.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "实验",
+        "试卷",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 14,
+        ".ppt": 11,
+        ".docx": 4
+      },
+      "path": "Course-Sharing/电子与信息/数字电路",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E7%94%B5%E8%B7%AF/README.md"
+    },
+    {
+      "id": "电子与信息-数字通信",
+      "name": "数字通信",
+      "college": "电子与信息",
+      "files": 7,
+      "bytes": 8867211,
+      "human_bytes": "8.5 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "期末试卷"
+      ],
+      "exts": {
+        ".pdf": 7
+      },
+      "path": "Course-Sharing/电子与信息/数字通信",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E9%80%9A%E4%BF%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E9%80%9A%E4%BF%A1/README.md"
+    },
+    {
+      "id": "电子与信息-数字集成电路设计",
+      "name": "数字集成电路设计",
+      "college": "电子与信息",
+      "files": 24,
+      "bytes": 47449559,
+      "human_bytes": "45.3 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "homework",
+        "课堂总结"
+      ],
+      "exts": {
+        ".pdf": 21,
+        ".jpg": 2,
+        ".png": 1
+      },
+      "path": "Course-Sharing/电子与信息/数字集成电路设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%95%B0%E5%AD%97%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "电子与信息-无线通讯模拟集成电路设计研讨课（全英文）",
+      "name": "无线通讯模拟集成电路设计研讨课（全英文）",
+      "college": "电子与信息",
+      "files": 21,
+      "bytes": 40614259,
+      "human_bytes": "38.7 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 21
+      },
+      "path": "Course-Sharing/电子与信息/无线通讯模拟集成电路设计研讨课（全英文）",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%97%A0%E7%BA%BF%E9%80%9A%E8%AE%AF%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%E7%A0%94%E8%AE%A8%E8%AF%BE%EF%BC%88%E5%85%A8%E8%8B%B1%E6%96%87%EF%BC%89",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%97%A0%E7%BA%BF%E9%80%9A%E8%AE%AF%E6%A8%A1%E6%8B%9F%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AF%E8%AE%BE%E8%AE%A1%E7%A0%94%E8%AE%A8%E8%AF%BE%EF%BC%88%E5%85%A8%E8%8B%B1%E6%96%87%EF%BC%89/README.md"
+    },
+    {
+      "id": "电子与信息-模拟电路",
+      "name": "模拟电路",
+      "college": "电子与信息",
+      "files": 14,
+      "bytes": 31168583,
+      "human_bytes": "29.7 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam",
+        "homework"
+      ],
+      "exts": {
+        ".pdf": 13,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/模拟电路",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF/README.md"
+    },
+    {
+      "id": "电子与信息-模拟电路实验",
+      "name": "模拟电路实验",
+      "college": "电子与信息",
+      "files": 137,
+      "bytes": 58861769,
+      "human_bytes": "56.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "ZYF"
+      ],
+      "exts": {
+        ".ms14": 64,
+        ".ms14 (security copy)": 47,
+        ".docx": 16,
+        ".pdf": 7,
+        ".md": 1,
+        ".txt": 1,
+        ".xlsx": 1
+      },
+      "path": "Course-Sharing/电子与信息/模拟电路实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E6%A8%A1%E6%8B%9F%E7%94%B5%E8%B7%AF%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电子与信息-生产实习",
+      "name": "生产实习",
+      "college": "电子与信息",
+      "files": 3,
+      "bytes": 17209342,
+      "human_bytes": "16.4 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 2,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/生产实习",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%9F%E4%BA%A7%E5%AE%9E%E4%B9%A0",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%9F%E4%BA%A7%E5%AE%9E%E4%B9%A0/README.md"
+    },
+    {
+      "id": "电子与信息-电子信息新生研讨课",
+      "name": "电子信息新生研讨课",
+      "college": "电子与信息",
+      "files": 2,
+      "bytes": 1260676,
+      "human_bytes": "1.2 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".md": 1,
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/电子与信息/电子信息新生研讨课",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E4%BF%A1%E6%81%AF%E6%96%B0%E7%94%9F%E7%A0%94%E8%AE%A8%E8%AF%BE",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E4%BF%A1%E6%81%AF%E6%96%B0%E7%94%9F%E7%A0%94%E8%AE%A8%E8%AF%BE/README.md"
+    },
+    {
+      "id": "电子与信息-电子器件",
+      "name": "电子器件",
+      "college": "电子与信息",
+      "files": 9,
+      "bytes": 25530817,
+      "human_bytes": "24.3 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "半开卷整理"
+      ],
+      "exts": {
+        ".jpg": 8,
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/电子与信息/电子器件",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E5%99%A8%E4%BB%B6",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E5%99%A8%E4%BB%B6/README.md"
+    },
+    {
+      "id": "电子与信息-电子器件可靠性",
+      "name": "电子器件可靠性",
+      "college": "电子与信息",
+      "files": 3,
+      "bytes": 16080140,
+      "human_bytes": "15.3 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "电子器件可靠性笔记"
+      ],
+      "exts": {
+        ".pdf": 3
+      },
+      "path": "Course-Sharing/电子与信息/电子器件可靠性",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E5%99%A8%E4%BB%B6%E5%8F%AF%E9%9D%A0%E6%80%A7",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E5%99%A8%E4%BB%B6%E5%8F%AF%E9%9D%A0%E6%80%A7/README.md"
+    },
+    {
+      "id": "电子与信息-电子电路综合实验",
+      "name": "电子电路综合实验",
+      "college": "电子与信息",
+      "files": 34,
+      "bytes": 13225301,
+      "human_bytes": "12.6 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "exts": {
+        ".ms14": 19,
+        ".pdf": 8,
+        ".doc": 3,
+        ".docx": 3,
+        ".slx": 1
+      },
+      "path": "Course-Sharing/电子与信息/电子电路综合实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E7%94%B5%E8%B7%AF%E7%BB%BC%E5%90%88%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电子与信息-电子线路基础",
+      "name": "电子线路基础",
+      "college": "电子与信息",
+      "files": 1,
+      "bytes": 7274592,
+      "human_bytes": "6.9 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/电子与信息/电子线路基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-电磁场理论",
+      "name": "电磁场理论",
+      "college": "电子与信息",
+      "files": 56,
+      "bytes": 34585453,
+      "human_bytes": "33.0 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam",
+        "homework",
+        "动画",
+        "医疗装备-电磁场参考",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 45,
+        ".swf": 7,
+        ".docx": 2,
+        ".md": 2
+      },
+      "path": "Course-Sharing/电子与信息/电磁场理论",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E7%A3%81%E5%9C%BA%E7%90%86%E8%AE%BA",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E7%A3%81%E5%9C%BA%E7%90%86%E8%AE%BA/README.md"
+    },
+    {
+      "id": "电子与信息-电路基础",
+      "name": "电路基础",
+      "college": "电子与信息",
+      "files": 5,
+      "bytes": 4973150,
+      "human_bytes": "4.7 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam"
+      ],
+      "exts": {
+        ".pdf": 4,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/电路基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E8%B7%AF%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "电子与信息-电路实验",
+      "name": "电路实验",
+      "college": "电子与信息",
+      "files": 9,
+      "bytes": 7863009,
+      "human_bytes": "7.5 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 8,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/电路实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E8%B7%AF%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E7%94%B5%E8%B7%AF%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电子与信息-通信原理",
+      "name": "通信原理",
+      "college": "电子与信息",
+      "files": 28,
+      "bytes": 71385875,
+      "human_bytes": "68.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "homework"
+      ],
+      "exts": {
+        ".pdf": 21,
+        ".ppt": 4,
+        ".pptx": 3
+      },
+      "path": "Course-Sharing/电子与信息/通信原理",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E5%8E%9F%E7%90%86/README.md"
+    },
+    {
+      "id": "电子与信息-通信电子线路",
+      "name": "通信电子线路",
+      "college": "电子与信息",
+      "files": 14,
+      "bytes": 16692395,
+      "human_bytes": "15.9 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 14
+      },
+      "path": "Course-Sharing/电子与信息/通信电子线路",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%80%9A%E4%BF%A1%E7%94%B5%E5%AD%90%E7%BA%BF%E8%B7%AF/README.md"
+    },
+    {
+      "id": "电子与信息-集成电路CAD",
+      "name": "集成电路CAD",
+      "college": "电子与信息",
+      "files": 27,
+      "bytes": 44395797,
+      "human_bytes": "42.3 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exp",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 26,
+        ".md": 1
+      },
+      "path": "Course-Sharing/电子与信息/集成电路CAD",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AFCAD",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E5%AD%90%E4%B8%8E%E4%BF%A1%E6%81%AF/%E9%9B%86%E6%88%90%E7%94%B5%E8%B7%AFCAD/README.md"
+    },
+    {
+      "id": "电气-电工学原理与应用",
+      "name": "电工学原理与应用",
+      "college": "电气",
+      "files": 30,
+      "bytes": 159878935,
+      "human_bytes": "152.5 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "其他文献参考资料",
+        "电子书",
+        "笔记",
+        "试卷",
+        "课件"
+      ],
+      "exts": {
+        ".ppt": 9,
+        ".pdf": 8,
+        ".xmind": 7,
+        ".pptx": 6
+      },
+      "path": "Course-Sharing/电气/电工学原理与应用",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E5%AD%A6%E5%8E%9F%E7%90%86%E4%B8%8E%E5%BA%94%E7%94%A8/README.md"
+    },
+    {
+      "id": "电气-电工实验",
+      "name": "电工实验",
+      "college": "电气",
+      "files": 30,
+      "bytes": 115839919,
+      "human_bytes": "110.5 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "实验报告"
+      ],
+      "exts": {
+        ".jpg": 27,
+        ".png": 2,
+        ".doc": 1
+      },
+      "path": "Course-Sharing/电气/电工实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电气-电工技术",
+      "name": "电工技术",
+      "college": "电气",
+      "files": 8,
+      "bytes": 23860375,
+      "human_bytes": "22.8 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [],
+      "exts": {
+        ".pptx": 8
+      },
+      "path": "Course-Sharing/电气/电工技术",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E6%8A%80%E6%9C%AF",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E6%8A%80%E6%9C%AF/README.md"
+    },
+    {
+      "id": "电气-电工电子学（下）",
+      "name": "电工电子学（下）",
+      "college": "电气",
+      "files": 13,
+      "bytes": 44194721,
+      "human_bytes": "42.1 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "课件"
+      ],
+      "exts": {
+        ".ppt": 7,
+        ".pptx": 3,
+        ".docx": 1,
+        ".pdf": 1,
+        ".xmind": 1
+      },
+      "path": "Course-Sharing/电气/电工电子学（下）",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AD%A6%EF%BC%88%E4%B8%8B%EF%BC%89",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AD%A6%EF%BC%88%E4%B8%8B%EF%BC%89/README.md"
+    },
+    {
+      "id": "电气-电工电子学（下）实验",
+      "name": "电工电子学（下）实验",
+      "college": "电气",
+      "files": 24,
+      "bytes": 35734522,
+      "human_bytes": "34.1 MB",
+      "last_update": "2024-02-21",
+      "subdirs": [
+        "报告"
+      ],
+      "exts": {
+        ".pdf": 16,
+        ".docx": 7,
+        ".doc": 1
+      },
+      "path": "Course-Sharing/电气/电工电子学（下）实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AD%A6%EF%BC%88%E4%B8%8B%EF%BC%89%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AD%A6%EF%BC%88%E4%B8%8B%EF%BC%89%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "电气-电工电子实验基础",
+      "name": "电工电子实验基础",
+      "college": "电气",
+      "files": 33,
+      "bytes": 149619351,
+      "human_bytes": "142.7 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "实验报告",
+        "课件",
+        "金智楼仪器说明书2020"
+      ],
+      "exts": {
+        ".pdf": 19,
+        ".pptx": 9,
+        ".doc": 3,
+        ".tmp": 1,
+        ".xlsx": 1
+      },
+      "path": "Course-Sharing/电气/电工电子实验基础",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AE%9E%E9%AA%8C%E5%9F%BA%E7%A1%80",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%94%B5%E6%B0%94/%E7%94%B5%E5%B7%A5%E7%94%B5%E5%AD%90%E5%AE%9E%E9%AA%8C%E5%9F%BA%E7%A1%80/README.md"
+    },
+    {
+      "id": "研究生院-公共课",
+      "name": "公共课",
+      "college": "研究生院",
+      "files": 116,
+      "bytes": 341878528,
+      "human_bytes": "326.0 MB",
+      "last_update": "2024-12-23",
+      "subdirs": [
+        "SEU-CyberSecurity-courses"
+      ],
+      "exts": {
+        ".pdf": 59,
+        ".ppt": 15,
+        ".pptx": 15,
+        ".docx": 13,
+        ".md": 5,
+        ".doc": 3,
+        ".jpg": 3,
+        ".txt": 2,
+        "(无扩展名)": 1
+      },
+      "path": "Course-Sharing/研究生院/公共课",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%A0%94%E7%A9%B6%E7%94%9F%E9%99%A2/%E5%85%AC%E5%85%B1%E8%AF%BE",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%A0%94%E7%A9%B6%E7%94%9F%E9%99%A2/%E5%85%AC%E5%85%B1%E8%AF%BE/README.md"
+    },
+    {
+      "id": "网安-SEU-CyberSecurity-courses",
+      "name": "SEU-CyberSecurity-courses",
+      "college": "网安",
+      "files": 821,
+      "bytes": 493881036,
+      "human_bytes": "471.0 MB",
+      "last_update": "—",
+      "subdirs": [
+        "专业主干课",
+        "专业方向及跨学科选修课",
+        "大类学科基础课",
+        "短学期课程",
+        "通识教育基础课"
+      ],
+      "exts": {
+        ".pdf": 166,
+        ".png": 93,
+        ".cpp": 85,
+        ".docx": 44,
+        ".md": 44,
+        ".doc": 37,
+        ".jpg": 32,
+        ".pptx": 29,
+        ".v": 24,
+        ".bsf": 22,
+        ".h": 21,
+        ".m": 20,
+        ".svu": 20,
+        ".qip": 19,
+        ".o": 14,
+        ".exe": 11,
+        ".txt": 11,
+        ".ui": 10,
+        ".c": 9,
+        ".rpt": 8,
+        ".inc": 7,
+        ".layout": 7,
+        ".tdf": 7,
+        ".bmp": 6,
+        ".dev": 6,
+        ".win": 6,
+        ".bdf": 5,
+        ".ipynb": 5,
+        ".vwf": 5,
+        ".csh": 4,
+        ".csv": 4,
+        ".py": 4,
+        ".summary": 4,
+        "(无扩展名)": 3,
+        ".html": 2,
+        ".mid": 2,
+        ".rar": 2,
+        ".rules": 2,
+        ".zeek": 2,
+        ".ai": 1,
+        ".d": 1,
+        ".dat": 1,
+        ".db": 1,
+        ".done": 1,
+        ".jdi": 1,
+        ".mif": 1,
+        ".pas": 1,
+        ".pin": 1,
+        ".pof": 1,
+        ".pro": 1,
+        ".qdf": 1,
+        ".qpf": 1,
+        ".qsf": 1,
+        ".qws": 1,
+        ".smsg": 1,
+        ".sof": 1,
+        ".vsdx": 1,
+        ".zip": 1
+      },
+      "path": "Course-Sharing/网安/SEU-CyberSecurity-courses",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/SEU-CyberSecurity-courses",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/SEU-CyberSecurity-courses/README.md"
+    },
+    {
+      "id": "网安-SEU_553",
+      "name": "SEU_553",
+      "college": "网安",
+      "files": 113,
+      "bytes": 522619,
+      "human_bytes": "510.4 KB",
+      "last_update": "—",
+      "subdirs": [
+        "2010",
+        "2011",
+        "2012",
+        "2013",
+        "2014",
+        "2015",
+        "2016",
+        "2017",
+        "2018",
+        "2019",
+        "东南大学C++期末考试题",
+        "常用函数总结",
+        "计算机学院2019",
+        "部分其他题目总结"
+      ],
+      "exts": {
+        ".cpp": 60,
+        ".h": 22,
+        ".md": 14,
+        ".dat": 7,
+        ".gif": 4,
+        ".txt": 4,
+        ".pdf": 2
+      },
+      "path": "Course-Sharing/网安/SEU_553",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/SEU_553",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/SEU_553/README.md"
+    },
+    {
+      "id": "网安-信息安全",
+      "name": "信息安全",
+      "college": "网安",
+      "files": 15,
+      "bytes": 107281661,
+      "human_bytes": "102.3 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 15
+      },
+      "path": "Course-Sharing/网安/信息安全",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E4%BF%A1%E6%81%AF%E5%AE%89%E5%85%A8/README.md"
+    },
+    {
+      "id": "网安-参考书籍",
+      "name": "参考书籍",
+      "college": "网安",
+      "files": 2378,
+      "bytes": 2741612235,
+      "human_bytes": "2.6 GB",
+      "last_update": "2019-08-08",
+      "subdirs": [
+        "CTF",
+        "初等数论",
+        "密码学",
+        "程序语言"
+      ],
+      "exts": {
+        ".c": 452,
+        ".cpp": 193,
+        ".lc": 177,
+        ".pdf": 129,
+        ".h": 115,
+        ".m": 113,
+        ".txt": 88,
+        ".asm": 87,
+        ".sln": 87,
+        ".vcxproj": 87,
+        ".filters": 86,
+        ".1": 62,
+        "(无扩展名)": 59,
+        ".pbxproj": 57,
+        ".plist": 56,
+        ".mjs": 55,
+        ".tex": 54,
+        ".xcuserstate": 54,
+        ".xcscheme": 53,
+        ".xcworkspacedata": 52,
+        ".pch": 48,
+        ".js": 46,
+        ".hbs": 44,
+        ".yaml": 20,
+        ".json": 17,
+        ".epub": 9,
+        ".sh": 8,
+        ".2": 6,
+        ".in": 5,
+        ".lh": 5,
+        ".xib": 5,
+        ".css": 4,
+        ".inc": 4,
+        ".yml": 4,
+        ".bmp": 3,
+        ".ps1": 3,
+        ".sql": 3,
+        ".scss": 2,
+        ".strings": 2,
+        ".xcbkptlist": 2,
+        ".3": 1,
+        ".4": 1,
+        ".6": 1,
+        ".bad": 1,
+        ".bib": 1,
+        ".cnf": 1,
+        ".example01": 1,
+        ".example02": 1,
+        ".getaddrinfo": 1,
+        ".guess": 1,
+        ".html": 1,
+        ".m4": 1,
+        ".md": 1,
+        ".png": 1,
+        ".rtf": 1,
+        ".siocgifconf": 1,
+        ".solaris": 1,
+        ".sub": 1,
+        ".tar": 1,
+        ".tcpd": 1,
+        ".user": 1,
+        ".xcsettings": 1
+      },
+      "path": "Course-Sharing/网安/参考书籍",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E5%8F%82%E8%80%83%E4%B9%A6%E7%B1%8D",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E5%8F%82%E8%80%83%E4%B9%A6%E7%B1%8D/README.md"
+    },
+    {
+      "id": "网安-网络空间安全数学基础I",
+      "name": "网络空间安全数学基础I",
+      "college": "网安",
+      "files": 3,
+      "bytes": 436649,
+      "human_bytes": "426.4 KB",
+      "last_update": "2019-08-08",
+      "subdirs": [
+        "笔记"
+      ],
+      "exts": {
+        ".pdf": 3
+      },
+      "path": "Course-Sharing/网安/网络空间安全数学基础I",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80I",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80I/README.md"
+    },
+    {
+      "id": "网安-网络空间安全数学基础II",
+      "name": "网络空间安全数学基础II",
+      "college": "网安",
+      "files": 1,
+      "bytes": 1771329,
+      "human_bytes": "1.7 MB",
+      "last_update": "2019-08-08",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 1
+      },
+      "path": "Course-Sharing/网安/网络空间安全数学基础II",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80II",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E7%BD%91%E7%BB%9C%E7%A9%BA%E9%97%B4%E5%AE%89%E5%85%A8%E6%95%B0%E5%AD%A6%E5%9F%BA%E7%A1%80II/README.md"
+    },
+    {
+      "id": "网安-语言课程设计",
+      "name": "语言课程设计",
+      "college": "网安",
+      "files": 2,
+      "bytes": 3662891,
+      "human_bytes": "3.5 MB",
+      "last_update": "2019-08-08",
+      "subdirs": [
+        "课件"
+      ],
+      "exts": {
+        ".chm": 1,
+        ".pptx": 1
+      },
+      "path": "Course-Sharing/网安/语言课程设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E8%AF%AD%E8%A8%80%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E7%BD%91%E5%AE%89/%E8%AF%AD%E8%A8%80%E8%AF%BE%E7%A8%8B%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "计软智-C++",
+      "name": "C++",
+      "college": "计软智",
+      "files": 171,
+      "bytes": 140250268,
+      "human_bytes": "133.8 MB",
+      "last_update": "2023-08-12",
+      "subdirs": [
+        "不同编译器创建并编译C++的方式",
+        "第一学期",
+        "第二学期",
+        "课件",
+        "近年上机题目"
+      ],
+      "exts": {
+        ".cpp": 97,
+        ".pdf": 35,
+        ".doc": 26,
+        ".docx": 6,
+        ".h": 4,
+        ".md": 3
+      },
+      "path": "Course-Sharing/计软智/C++",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/C%2B%2B",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/C%2B%2B/README.md"
+    },
+    {
+      "id": "计软智-IO实验",
+      "name": "IO实验",
+      "college": "计软智",
+      "files": 46,
+      "bytes": 1859844,
+      "human_bytes": "1.8 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "接口",
+        "汇编"
+      ],
+      "exts": {
+        ".asm": 15,
+        ".exe": 15,
+        ".dsn": 7,
+        ".obj": 7,
+        ".doc": 2
+      },
+      "path": "Course-Sharing/计软智/IO实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/IO%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/IO%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "计软智-SEUCSE_undergraduate_materials",
+      "name": "SEUCSE_undergraduate_materials",
+      "college": "计软智",
+      "files": 1027,
+      "bytes": 518925386,
+      "human_bytes": "494.9 MB",
+      "last_update": "—",
+      "subdirs": [
+        "2019-2020-3大一下",
+        "2020-2021-2大二上",
+        "2020-2021-3大二下",
+        "2021-2022-1大三上",
+        "2021-2022-3大三下",
+        "typora-user-images"
+      ],
+      "exts": {
+        ".png": 200,
+        ".pdf": 181,
+        ".jpg": 116,
+        ".md": 110,
+        ".cpp": 73,
+        ".docx": 62,
+        ".txt": 59,
+        ".json": 58,
+        ".py": 57,
+        ".doc": 31,
+        ".m": 20,
+        ".java": 16,
+        ".h": 14,
+        ".pptx": 9,
+        ".xlsx": 5,
+        ".accdb": 4,
+        ".ppt": 4,
+        ".bmp": 2,
+        ".c": 2,
+        ".sql": 2,
+        "(无扩展名)": 1,
+        ".jar": 1
+      },
+      "path": "Course-Sharing/计软智/SEUCSE_undergraduate_materials",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/SEUCSE_undergraduate_materials",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/SEUCSE_undergraduate_materials/README.md"
+    },
+    {
+      "id": "计软智-UML",
+      "name": "UML",
+      "college": "计软智",
+      "files": 29,
+      "bytes": 24552461,
+      "human_bytes": "23.4 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "OOUML2016",
+        "OOUML中文课件2016"
+      ],
+      "exts": {
+        ".ppt": 13,
+        ".pdf": 12,
+        ".docx": 4
+      },
+      "path": "Course-Sharing/计软智/UML",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/UML",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/UML/README.md"
+    },
+    {
+      "id": "计软智-微机原理",
+      "name": "微机原理",
+      "college": "计软智",
+      "files": 30,
+      "bytes": 143736628,
+      "human_bytes": "137.1 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [
+        "exam",
+        "微机试卷",
+        "本地课程资料"
+      ],
+      "exts": {
+        ".pdf": 27,
+        ".md": 3
+      },
+      "path": "Course-Sharing/计软智/微机原理",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E5%BE%AE%E6%9C%BA%E5%8E%9F%E7%90%86/README.md"
+    },
+    {
+      "id": "计软智-微机实验",
+      "name": "微机实验",
+      "college": "计软智",
+      "files": 4,
+      "bytes": 13994184,
+      "human_bytes": "13.3 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 3,
+        ".md": 1
+      },
+      "path": "Course-Sharing/计软智/微机实验",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E5%BE%AE%E6%9C%BA%E5%AE%9E%E9%AA%8C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E5%BE%AE%E6%9C%BA%E5%AE%9E%E9%AA%8C/README.md"
+    },
+    {
+      "id": "计软智-操作系统",
+      "name": "操作系统",
+      "college": "计软智",
+      "files": 5,
+      "bytes": 825776,
+      "human_bytes": "806.4 KB",
+      "last_update": "2019-10-24",
+      "subdirs": [],
+      "exts": {
+        ".docx": 3,
+        ".cpp": 2
+      },
+      "path": "Course-Sharing/计软智/操作系统",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F/README.md"
+    },
+    {
+      "id": "计软智-数据结构",
+      "name": "数据结构",
+      "college": "计软智",
+      "files": 109,
+      "bytes": 93837822,
+      "human_bytes": "89.5 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "作业",
+        "数据结构试卷",
+        "考点(每年都不一样）",
+        "课件"
+      ],
+      "exts": {
+        ".cpp": 32,
+        ".h": 19,
+        ".pptx": 19,
+        ".docx": 16,
+        ".pdf": 13,
+        ".jpg": 7,
+        ".ppt": 2,
+        ".xlsx": 1
+      },
+      "path": "Course-Sharing/计软智/数据结构",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84/README.md"
+    },
+    {
+      "id": "计软智-算法分析与设计",
+      "name": "算法分析与设计",
+      "college": "计软智",
+      "files": 35,
+      "bytes": 9104921,
+      "human_bytes": "8.7 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "作业"
+      ],
+      "exts": {
+        ".h": 12,
+        ".cpp": 8,
+        ".txt": 7,
+        ".pdf": 6,
+        ".tex": 2
+      },
+      "path": "Course-Sharing/计软智/算法分析与设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90%E4%B8%8E%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E7%AE%97%E6%B3%95%E5%88%86%E6%9E%90%E4%B8%8E%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "计软智-计算机组成原理",
+      "name": "计算机组成原理",
+      "college": "计软智",
+      "files": 77,
+      "bytes": 93256422,
+      "human_bytes": "88.9 MB",
+      "last_update": "2020-09-30",
+      "subdirs": [
+        "ppt",
+        "计算机系统组成期末考试试卷及题型",
+        "计组复习",
+        "课件"
+      ],
+      "exts": {
+        ".pdf": 32,
+        ".pptx": 12,
+        ".jpg": 11,
+        ".ppt": 10,
+        ".png": 5,
+        ".doc": 4,
+        ".docx": 3
+      },
+      "path": "Course-Sharing/计软智/计算机组成原理",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BB%84%E6%88%90%E5%8E%9F%E7%90%86/README.md"
+    },
+    {
+      "id": "计软智-计算机网络",
+      "name": "计算机网络",
+      "college": "计软智",
+      "files": 30,
+      "bytes": 110254774,
+      "human_bytes": "105.1 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "吴国新版ppt",
+        "程光版ppt",
+        "计网实验"
+      ],
+      "exts": {
+        ".ppt": 16,
+        ".pdf": 8,
+        ".docx": 3,
+        ".png": 2,
+        ".pkt": 1
+      },
+      "path": "Course-Sharing/计软智/计算机网络",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/README.md"
+    },
+    {
+      "id": "计软智-软件工程",
+      "name": "软件工程",
+      "college": "计软智",
+      "files": 9,
+      "bytes": 12432929,
+      "human_bytes": "11.9 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "软件工程导论"
+      ],
+      "exts": {
+        ".pdf": 7,
+        ".ppt": 1,
+        ".pptx": 1
+      },
+      "path": "Course-Sharing/计软智/软件工程",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E7%A8%8B/README.md"
+    },
+    {
+      "id": "计软智-软件结构与体系设计",
+      "name": "软件结构与体系设计",
+      "college": "计软智",
+      "files": 55,
+      "bytes": 1175920,
+      "human_bytes": "1.1 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "NGDCal-master",
+        "Player"
+      ],
+      "exts": {
+        ".png": 13,
+        ".xml": 13,
+        ".java": 9,
+        ".gradle": 6,
+        ".docx": 5,
+        ".properties": 4,
+        ".pro": 2,
+        "(无扩展名)": 1,
+        ".bat": 1,
+        ".jar": 1
+      },
+      "path": "Course-Sharing/计软智/软件结构与体系设计",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E7%BB%93%E6%9E%84%E4%B8%8E%E4%BD%93%E7%B3%BB%E8%AE%BE%E8%AE%A1",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E8%BD%AF%E4%BB%B6%E7%BB%93%E6%9E%84%E4%B8%8E%E4%BD%93%E7%B3%BB%E8%AE%BE%E8%AE%A1/README.md"
+    },
+    {
+      "id": "计软智-面向对象程序设计(2)",
+      "name": "面向对象程序设计(2)",
+      "college": "计软智",
+      "files": 239,
+      "bytes": 2518146,
+      "human_bytes": "2.4 MB",
+      "last_update": "2019-10-24",
+      "subdirs": [
+        "71115112_余泽晨",
+        "zjd"
+      ],
+      "exts": {
+        ".java": 124,
+        ".cpp": 46,
+        "(无扩展名)": 30,
+        ".h": 29,
+        ".txt": 3,
+        ".o": 2,
+        ".bat": 1,
+        ".cbp": 1,
+        ".depend": 1,
+        ".jar": 1,
+        ".layout": 1
+      },
+      "path": "Course-Sharing/计软智/面向对象程序设计(2)",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%282%29",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E8%AE%A1%E8%BD%AF%E6%99%BA/%E9%9D%A2%E5%90%91%E5%AF%B9%E8%B1%A1%E7%A8%8B%E5%BA%8F%E8%AE%BE%E8%AE%A1%282%29/README.md"
+    },
+    {
+      "id": "通识-选修",
+      "name": "选修",
+      "college": "通识",
+      "files": 1,
+      "bytes": 1833,
+      "human_bytes": "1.8 KB",
+      "last_update": "2018-10-17",
+      "subdirs": [],
+      "exts": {
+        ".md": 1
+      },
+      "path": "Course-Sharing/通识/选修",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E9%80%89%E4%BF%AE",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%80%9A%E8%AF%86/%E9%80%89%E4%BF%AE/README.md"
+    },
+    {
+      "id": "马院-习概",
+      "name": "习概",
+      "college": "马院",
+      "files": 11,
+      "bytes": 61789976,
+      "human_bytes": "58.9 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [],
+      "exts": {
+        ".docx": 5,
+        ".doc": 2,
+        ".pdf": 2,
+        ".pptx": 2
+      },
+      "path": "Course-Sharing/马院/习概",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E4%B9%A0%E6%A6%82",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E4%B9%A0%E6%A6%82/README.md"
+    },
+    {
+      "id": "马院-形势与政策（下）",
+      "name": "形势与政策（下）",
+      "college": "马院",
+      "files": 4,
+      "bytes": 9263467,
+      "human_bytes": "8.8 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [],
+      "exts": {
+        ".docx": 2,
+        ".pdf": 1,
+        ".pptx": 1
+      },
+      "path": "Course-Sharing/马院/形势与政策（下）",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E5%BD%A2%E5%8A%BF%E4%B8%8E%E6%94%BF%E7%AD%96%EF%BC%88%E4%B8%8B%EF%BC%89",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E5%BD%A2%E5%8A%BF%E4%B8%8E%E6%94%BF%E7%AD%96%EF%BC%88%E4%B8%8B%EF%BC%89/README.md"
+    },
+    {
+      "id": "马院-新中国史",
+      "name": "新中国史",
+      "college": "马院",
+      "files": 6,
+      "bytes": 16718405,
+      "human_bytes": "15.9 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [],
+      "exts": {
+        ".pdf": 5,
+        ".docx": 1
+      },
+      "path": "Course-Sharing/马院/新中国史",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E6%96%B0%E4%B8%AD%E5%9B%BD%E5%8F%B2",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E6%96%B0%E4%B8%AD%E5%9B%BD%E5%8F%B2/README.md"
+    },
+    {
+      "id": "马院-毛概",
+      "name": "毛概",
+      "college": "马院",
+      "files": 18,
+      "bytes": 10714247,
+      "human_bytes": "10.2 MB",
+      "last_update": "2023-03-20",
+      "subdirs": [],
+      "exts": {
+        ".png": 9,
+        ".pdf": 7,
+        ".jpg": 1,
+        ".md": 1
+      },
+      "path": "Course-Sharing/马院/毛概",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E6%AF%9B%E6%A6%82",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E6%AF%9B%E6%A6%82/README.md"
+    },
+    {
+      "id": "马院-马原",
+      "name": "马原",
+      "college": "马院",
+      "files": 11,
+      "bytes": 78898460,
+      "human_bytes": "75.2 MB",
+      "last_update": "2024-02-20",
+      "subdirs": [
+        "课件"
+      ],
+      "exts": {
+        ".ppt": 9,
+        ".pptx": 2
+      },
+      "path": "Course-Sharing/马院/马原",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/tree/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E9%A9%AC%E5%8E%9F",
+      "readme_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/Course-Sharing/%E9%A9%AC%E9%99%A2/%E9%A9%AC%E5%8E%9F/README.md"
+    }
+  ],
+  "references": {
+    "unpulled": [
+      {
+        "name": "oneman233/seu-master",
+        "url": "https://github.com/oneman233/seu-master",
+        "license": "无",
+        "status": "未入库",
+        "desc": "README 欢迎分享，但无许可证"
+      },
+      {
+        "name": "ChangWinde/SouthEastUniversity",
+        "url": "https://github.com/ChangWinde/SouthEastUniversity",
+        "license": "无",
+        "status": "未入库",
+        "desc": "README 分享，但无许可证"
+      },
+      {
+        "name": "Kamichanw/SEU-Course-Homework",
+        "url": "https://github.com/Kamichanw/SEU-Course-Homework",
+        "license": "无",
+        "status": "未入库",
+        "desc": "README 提供作业参考，但无许可证"
+      },
+      {
+        "name": "npubird/KnowledgeGraphCourse",
+        "url": "https://github.com/npubird/KnowledgeGraphCourse",
+        "license": "无",
+        "status": "未入库",
+        "desc": "课程课件，无许可证"
+      },
+      {
+        "name": "Golevka2001/Experiments-and-Homework-in-SEU",
+        "url": "https://github.com/Golevka2001/Experiments-and-Homework-in-SEU",
+        "license": "无",
+        "status": "未入库",
+        "desc": "README 表示为参考资料，但无许可证"
+      },
+      {
+        "name": "JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+        "url": "https://github.com/JimmyChenkk/Southeast-University-School-of-Automation-and-Control-Science-course-resource",
+        "license": "无",
+        "status": "未入库",
+        "desc": "共享课程资料，但部分材料 README 明确限制传播"
+      },
+      {
+        "name": "tangsongyunhai/southeast_university_automation_lab_course_resources",
+        "url": "https://github.com/tangsongyunhai/southeast_university_automation_lab_course_resources",
+        "license": "无",
+        "status": "未入库",
+        "desc": "README 分享实验报告，但无许可证"
+      },
+      {
+        "name": "TartyKisser/SEU-AI_Labwork",
+        "url": "https://github.com/TartyKisser/SEU-AI_Labwork",
+        "license": "无",
+        "status": "未入库",
+        "desc": "个人课程内容，无许可证"
+      },
+      {
+        "name": "npubird/softwaretesting",
+        "url": "https://github.com/npubird/softwaretesting",
+        "license": "无",
+        "status": "未入库",
+        "desc": "课程课件，无许可证"
+      },
+      {
+        "name": "JunlinWu-R/SEU-sophomore-2026",
+        "url": "https://github.com/JunlinWu-R/SEU-sophomore-2026",
+        "license": "无",
+        "status": "未入库",
+        "desc": "个人归档，README 愿供参考，但无许可证"
+      },
+      {
+        "name": "z0gSh1u/typed-webgl",
+        "url": "https://github.com/z0gSh1u/typed-webgl",
+        "license": "无",
+        "status": "未入库",
+        "desc": "图形学实验，无许可证"
+      },
+      {
+        "name": "WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+        "url": "https://github.com/WellYLe/Source-of-Southeast-University-Cyber-Science-and-Law",
+        "license": "MIT",
+        "status": "未入库",
+        "desc": "README 明确“法学院禁止传播”"
+      },
+      {
+        "name": "KevinZhou6/Computer-Graphics",
+        "url": "https://github.com/KevinZhou6/Computer-Graphics",
+        "license": "无",
+        "status": "未入库",
+        "desc": "图形学实验/教程，无许可证"
+      },
+      {
+        "name": "taro3y6947/Integrated-Circuit-Academy-review-database",
+        "url": "https://github.com/taro3y6947/Integrated-Circuit-Academy-review-database",
+        "license": "无",
+        "status": "未入库",
+        "desc": "无 README、无许可证"
+      },
+      {
+        "name": "open-courseware-cn/seu-cs-courseware",
+        "url": "https://github.com/open-courseware-cn/seu-cs-courseware",
+        "license": "无",
+        "status": "未入库",
+        "desc": "无 README、无许可证"
+      }
+    ],
+    "tools": [
+      {
+        "name": "SEU-Master-LaTeX-Template",
+        "url": "https://github.com/WCY-dt/SEU-Master-LaTeX-Template",
+        "desc": "硕士论文 LaTeX 模板。"
+      },
+      {
+        "name": "SEU-Auth",
+        "url": "https://github.com/Golevka2001/SEU-Auth",
+        "desc": "新版身份认证登录流程参考。"
+      },
+      {
+        "name": "SEU-Beamer-Slide",
+        "url": "https://github.com/TouchFishPioneer/SEU-Beamer-Slide",
+        "desc": "东南大学 Beamer 幻灯片模板。"
+      },
+      {
+        "name": "seu-bachelor-thesis-2022",
+        "url": "https://github.com/SuikaXhq/seu-bachelor-thesis-2022",
+        "desc": "本科毕业设计 XeLaTeX 模板（GPL-3.0）。"
+      },
+      {
+        "name": "seu-handbook-skill",
+        "url": "https://github.com/Andiii208/seu-handbook-skill",
+        "desc": "大学生手册 Agent Skill（MIT）。"
+      },
+      {
+        "name": "seu_utils",
+        "url": "https://github.com/harkerhand/seu_utils",
+        "desc": "东南大学学生工具集合。"
+      }
+    ],
+    "urls": [
+      {
+        "name": "seucseweb.github.io",
+        "url": "https://seucseweb.github.io/",
+        "desc": "计软智常用网址导航。"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "name": "preminstrel/awesome-seu",
+      "url": "https://github.com/preminstrel/awesome-seu",
+      "archive": "Course-Sharing/教务处/来源说明/awesome-seu",
+      "last_update": "2023-03-20"
+    },
+    {
+      "name": "himetuki/SEU-Learning-Materials",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials",
+      "archive": "Course-Sharing/教务处/来源说明/SEU_In_Books",
+      "last_update": "2024-02-21",
+      "branches": 3,
+      "original_name": "himetuki/SEU_In_Books"
+    },
+    {
+      "name": "zjdx1998/seucourseshare",
+      "url": "https://github.com/zjdx1998/seucourseshare",
+      "archive": "Course-Sharing/教务处/来源说明/seucourseshare",
+      "last_update": "2020-09-30",
+      "branches": 10
+    },
+    {
+      "name": "Release 2024-02-20",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip",
+      "archive": "Course-Sharing/教务处/来源说明/Release-2024-02-20",
+      "last_update": "2024-02-20",
+      "assets": [
+        "SEU-SME-2-a.zip",
+        "SEU-SME-2-b.zip"
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "name": "最新课程分类分发包",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/releases/latest",
+      "note": "按授课分类打包的课程资料 Release。"
+    },
+    {
+      "name": "Release 2024-02-20",
+      "url": "https://github.com/himetuki/SEU-Learning-Materials/releases/tag/zip",
+      "note": "机械大二上/下补充资料（a/b zip），已解压去重入库。",
+      "assets": [
+        {
+          "name": "SEU-SME-2-a.zip",
+          "size": "1,665,240,988 B",
+          "desc": "机械大二上（a）"
+        },
+        {
+          "name": "SEU-SME-2-b.zip",
+          "size": "1,886,062,405 B",
+          "desc": "机械大二下（b）"
+        }
+      ]
+    }
+  ],
+  "license": {
+    "name": "AGPL-3.0",
+    "url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE",
+    "scope_url": "https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE-SCOPE.md",
+    "summary": "维护者原创内容按 AGPL-3.0；GPL3、CC0、无许可证及第三方资料按 LICENSE-SCOPE 分别适用。"
+  }
+}

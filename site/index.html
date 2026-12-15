@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SEU-Learning-Materials：东南大学课程资料与学习资源索引，按授课学院整理课程资料、实验课程与复习资源。">
+  <title>SEU-Learning-Materials · 东南大学课程资料</title>
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="SEU-Learning-Materials 首页">
+        <span class="brand-mark" aria-hidden="true">SEU</span>
+        <span class="brand-text">
+          <strong>SEU-Learning-Materials</strong>
+          <small>东南大学课程资料与学习资源</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#courses">课程目录</a>
+        <a href="#references">外部资源</a>
+        <a href="#about">关于</a>
+        <a class="nav-external" href="https://github.com/himetuki/SEU-Learning-Materials" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="shell hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">东南大学 · 课程资料索引</p>
+          <h1>把一门课的<br><em>资料</em>，放到它该在的地方。</h1>
+          <p class="lede">按授课学院整理的课程资料、实验课程、复习资料与学习资源索引。每一门课一个位置，来源清楚，持续补充。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#courses">浏览课程目录</a>
+            <a class="button button-ghost" href="https://github.com/himetuki/SEU-Learning-Materials" target="_blank" rel="noopener noreferrer">查看 GitHub 仓库 <span aria-hidden="true">↗</span></a>
+          </div>
+          <p class="hero-note">本站内容直接由仓库现有索引生成，不虚构课程，不引入追踪脚本。</p>
+        </div>
+
+        <aside class="stat-card" aria-label="仓库统计">
+          <div class="stat-card-head">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>仓库概览</span>
+          </div>
+          <dl class="stat-grid">
+            <div>
+              <dt>授课分类</dt>
+              <dd data-stat="categories">17</dd>
+            </div>
+            <div>
+              <dt>课程 / 项目</dt>
+              <dd data-stat="courses">112</dd>
+            </div>
+            <div>
+              <dt>资料文件</dt>
+              <dd data-stat="files">8,087</dd>
+            </div>
+            <div>
+              <dt>资料体积</dt>
+              <dd class="stat-size" data-stat="bytes">11.7 GB</dd>
+            </div>
+          </dl>
+          <p class="stat-foot">数据来源：<code>manifest.json</code> / <code>tool-chains/data/catalog.json</code></p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Course index</p>
+            <h2>课程目录</h2>
+            <p class="section-desc">按授课学院浏览。点击课程卡片查看文件数、更新时间和仓库路径。</p>
+          </div>
+          <label class="search-field">
+            <span class="sr-only">搜索课程</span>
+            <input id="course-search" type="search" placeholder="搜索课程、学院或子目录…" autocomplete="off">
+            <kbd aria-hidden="true">/</kbd>
+          </label>
+        </div>
+
+        <div class="category-scroller" aria-label="按授课分类筛选">
+          <div class="category-chips" id="category-chips" role="group"></div>
+        </div>
+
+        <div class="result-meta">
+          <p id="result-count" aria-live="polite">正在读取课程索引…</p>
+          <label class="sort-control">
+            <span>排序</span>
+            <select id="course-sort">
+              <option value="category">按学院</option>
+              <option value="updated">按更新时间</option>
+              <option value="files">按文件数</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="course-grid" id="course-grid" aria-live="polite"></div>
+        <p class="empty-state" id="empty-state" hidden>没有找到匹配的课程。可以换一个关键词，或选择“全部”。</p>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="references">
+      <div class="shell">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">References</p>
+            <h2>外部资源</h2>
+            <p class="section-desc">工具、模板、网址与尚未入库的项目，均保留原始出处链接。</p>
+          </div>
+        </div>
+
+        <div class="reference-columns">
+          <article class="panel">
+            <div class="panel-head">
+              <h3>工具、脚本与模板</h3>
+              <span class="count-badge" id="tool-count"></span>
+            </div>
+            <ul class="link-list" id="tool-list"></ul>
+          </article>
+          <article class="panel">
+            <div class="panel-head">
+              <h3>常用网址</h3>
+              <span class="count-badge" id="url-count"></span>
+            </div>
+            <ul class="link-list" id="url-list"></ul>
+          </article>
+        </div>
+
+        <details class="unpulled-panel">
+          <summary>
+            <span>其他未入库课程项目</span>
+            <span class="count-badge" id="unpulled-count"></span>
+          </summary>
+          <div class="unpulled-grid" id="unpulled-list"></div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="shell about-grid">
+        <div class="about-copy">
+          <p class="eyebrow">About</p>
+          <h2>关于这个仓库</h2>
+          <p>SEU-Learning-Materials 整理东南大学课程资料与学习资源，按授课学院归类；第三方项目保留独立目录与出处，不把不同来源的内容混在一起。</p>
+          <p>仓库原名为 <code>SEU_In_Books</code>，该名称仅作为历史来源保留在归档说明中；当前仓库名为 <strong>SEU-Learning-Materials</strong>。</p>
+          <div class="about-actions">
+            <a class="text-link" href="https://github.com/himetuki/SEU-Learning-Materials" target="_blank" rel="noopener noreferrer">GitHub 仓库 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE-SCOPE.md" target="_blank" rel="noopener noreferrer">许可证适用范围 <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="https://github.com/himetuki/SEU-Learning-Materials/releases" target="_blank" rel="noopener noreferrer">全部 Release <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+
+        <aside class="release-panel" aria-label="发布与许可">
+          <div class="panel-head">
+            <h3>发布与许可</h3>
+          </div>
+          <div id="release-list" class="release-list"></div>
+          <div class="license-note">
+            <p class="license-title">AGPL-3.0 <span>（原创部分）</span></p>
+            <p>维护者原创内容按 AGPL-3.0 授权；第三方项目、GPL3、CC0 与无许可证资料分别按其原始状态处理。详见仓库 <a href="https://github.com/himetuki/SEU-Learning-Materials/blob/master/LICENSE-SCOPE.md" target="_blank" rel="noopener noreferrer">LICENSE-SCOPE</a>。</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p><strong>SEU-Learning-Materials</strong> · 东南大学课程资料与学习资源索引</p>
+      <p class="footer-meta">静态站点 · 无账号 · 无第三方追踪 · <a href="https://github.com/himetuki/SEU-Learning-Materials" target="_blank" rel="noopener noreferrer">GitHub</a></p>
+    </div>
+  </footer>
+
+  <dialog id="course-dialog" class="course-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-inner">
+      <button class="dialog-close" id="dialog-close" type="button" aria-label="关闭课程详情">×</button>
+      <p class="eyebrow" id="dialog-college"></p>
+      <h2 id="dialog-title"></h2>
+      <dl class="dialog-stats" id="dialog-stats"></dl>
+      <div class="dialog-section">
+        <h3>子目录</h3>
+        <p id="dialog-subdirs" class="dialog-text"></p>
+      </div>
+      <div class="dialog-section">
+        <h3>文件类型</h3>
+        <p id="dialog-exts" class="dialog-text"></p>
+      </div>
+      <div class="dialog-actions">
+        <a id="dialog-readme" class="button button-primary" href="#" target="_blank" rel="noopener noreferrer">查看课程 README <span aria-hidden="true">↗</span></a>
+        <a id="dialog-repo" class="button button-ghost" href="#" target="_blank" rel="noopener noreferrer">在 GitHub 打开目录 <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+  </dialog>
+
+  <noscript>
+    <div class="noscript">本站需要 JavaScript 读取课程索引。你也可以直接访问 <a href="https://github.com/himetuki/SEU-Learning-Materials">GitHub 仓库</a>。</div>
+  </noscript>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
