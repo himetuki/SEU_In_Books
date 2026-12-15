@@ -50,6 +50,15 @@
   --theme-transition-duration: 460ms;
   --theme-transition-easing: cubic-bezier(0.22, 1, 0.36, 1);
   --theme-circle-radius: 150vmax;
+  --category-list-gap: 8px;
+  --category-list-padding-block: 4px;
+  --category-chip-padding-x: 12px;
+  --jelly-press-scale: 0.96;
+  --jelly-release-scale: 1.025;
+  --jelly-settle-scale: 0.992;
+  --jelly-press-duration: 90ms;
+  --jelly-duration: 420ms;
+  --jelly-easing: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 :root[data-theme="light"],
@@ -625,17 +634,21 @@ h1 em::after {
 }
 
 .category-scroller {
-  margin: 0 -4px;
-  padding: 4px 4px 8px;
-  overflow-x: auto;
-  scrollbar-width: thin;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: var(--category-list-padding-block, 4px) 0;
+  overflow: visible;
 }
 
 .category-chips {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
-  min-width: max-content;
+  align-items: center;
+  gap: var(--category-list-gap, 8px);
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
   padding: 2px 0;
 }
 
@@ -643,14 +656,17 @@ h1 em::after {
   display: inline-flex;
   align-items: center;
   gap: 7px;
+  flex: 0 0 auto;
+  max-width: 100%;
   min-height: 36px;
-  padding: 6px 12px;
+  padding: 6px var(--category-chip-padding-x, 12px);
   border: 1px solid var(--line);
   border-radius: 999px;
   background: var(--chip-bg);
   color: var(--muted);
   font-size: 13px;
   line-height: 1;
+  white-space: nowrap;
   transition: background-color 0.18s ease, border-color 0.18s ease, color 0.18s ease;
 }
 
@@ -1266,6 +1282,32 @@ h1 em::after {
   margin-top: 26px;
 }
 
+/* Jelly press/release feedback: visual-only scale, no layout change */
+
+.is-jelly-pressed {
+  scale: var(--jelly-press-scale, 0.96);
+  transition: scale var(--jelly-press-duration, 90ms) ease-out;
+}
+
+.is-jelly-released {
+  animation: jelly-rebound var(--jelly-duration, 420ms) var(--jelly-easing, cubic-bezier(0.22, 1, 0.36, 1));
+}
+
+@keyframes jelly-rebound {
+  0% {
+    scale: var(--jelly-press-scale, 0.96);
+  }
+  38% {
+    scale: var(--jelly-release-scale, 1.025);
+  }
+  70% {
+    scale: var(--jelly-settle-scale, 0.992);
+  }
+  100% {
+    scale: 1;
+  }
+}
+
 /* Theme transition: View Transitions + fallback ripple */
 
 ::view-transition-old(root),
@@ -1436,5 +1478,12 @@ h1 em::after {
 
   .theme-ripple {
     animation: none;
+  }
+
+  .is-jelly-pressed,
+  .is-jelly-released {
+    scale: 1;
+    animation: none;
+    transition: none;
   }
 }

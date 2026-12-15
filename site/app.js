@@ -103,6 +103,58 @@ function toggleTheme(event) {
   runThemeRipple(next, x, y, radius);
 }
 
+
+const JELLY_SELECTOR = 'button, a[href], summary, select, input[type="search"]';
+const JELLY_REDUCED_QUERY = "(prefers-reduced-motion: reduce)";
+let jellyActive = null;
+
+function jellyTarget(event) {
+  const target = event.target;
+  return target instanceof Element ? target.closest(JELLY_SELECTOR) : null;
+}
+
+function startJelly(element) {
+  if (!element || element.matches("[disabled]")) return;
+  if (window.matchMedia(JELLY_REDUCED_QUERY).matches) return;
+  if (jellyActive === element) return;
+  if (jellyActive) releaseJelly(jellyActive);
+  element.classList.remove("is-jelly-released");
+  element.classList.add("is-jelly-pressed");
+  jellyActive = element;
+}
+
+function releaseJelly(element) {
+  if (!element || element !== jellyActive) return;
+  element.classList.remove("is-jelly-pressed");
+  element.classList.add("is-jelly-released");
+  jellyActive = null;
+  element.addEventListener("animationend", () => element.classList.remove("is-jelly-released"), { once: true });
+}
+
+function initJelly() {
+  document.addEventListener("pointerdown", (event) => {
+    if (event.pointerType === "mouse" && event.button !== 0) return;
+    startJelly(jellyTarget(event));
+  }, true);
+  document.addEventListener("pointerup", () => {
+    if (jellyActive) releaseJelly(jellyActive);
+  }, true);
+  document.addEventListener("pointercancel", () => {
+    if (jellyActive) {
+      jellyActive.classList.remove("is-jelly-pressed");
+      jellyActive = null;
+    }
+  }, true);
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    startJelly(jellyTarget(event));
+  });
+  document.addEventListener("keyup", (event) => {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    if (jellyActive) releaseJelly(jellyActive);
+  });
+}
+
 function initTheme() {
   let saved = null;
   try {
@@ -330,4 +382,5 @@ async function init() {
 }
 
 initTheme();
+initJelly();
 init();
