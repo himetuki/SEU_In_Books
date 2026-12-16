@@ -12,8 +12,8 @@
     "courses": 265,
     "internal_courses": 112,
     "external_courses": 153,
-    "files": 8107,
-    "bytes": 12566000656,
+    "files": 8119,
+    "bytes": 12568456669,
     "human_bytes": "11.7 GB"
   },
   "categories": [
@@ -44,8 +44,8 @@
     {
       "name": "机械",
       "courses": 31,
-      "files": 1406,
-      "last_update": "2026-12-14"
+      "files": 1418,
+      "last_update": "2026-12-16"
     },
     {
       "name": "法学院",
@@ -1170,10 +1170,10 @@
       "id": "机械-机械制造工艺课程设计",
       "name": "机械制造工艺课程设计",
       "college": "机械",
-      "files": 117,
-      "bytes": 31563301,
-      "human_bytes": "30.1 MB",
-      "last_update": "2026-12-13",
+      "files": 129,
+      "bytes": 34019314,
+      "human_bytes": "32.4 MB",
+      "last_update": "2026-12-16",
       "subdirs": [
         "2025暑假教学任务等多个项目",
         "其他工序",
@@ -1182,7 +1182,8 @@
       ],
       "exts": {
         ".dwg": 73,
-        ".doc": 37,
+        ".doc": 40,
+        ".pdf": 9,
         ".ppt": 3,
         ".docx": 1,
         ".jpg": 1,

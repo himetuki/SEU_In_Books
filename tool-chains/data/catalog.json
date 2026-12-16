@@ -2,8 +2,8 @@
   "root": "Course-Sharing",
   "totals": {
     "dirs": 112,
-    "files": 8107,
-    "bytes": 12566000656
+    "files": 8119,
+    "bytes": 12568456669
   },
   "categories": [
     "外国语",
@@ -520,12 +520,13 @@
     {
       "college": "机械",
       "name": "机械制造工艺课程设计",
-      "files": 117,
-      "bytes": 31563301,
-      "human_bytes": "30.1 MB",
+      "files": 129,
+      "bytes": 34019314,
+      "human_bytes": "32.4 MB",
       "exts": {
         ".dwg": 73,
-        ".doc": 37,
+        ".doc": 40,
+        ".pdf": 9,
         ".ppt": 3,
         ".docx": 1,
         ".jpg": 1,
